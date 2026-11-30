@@ -12,19 +12,21 @@ Each church page sets out a tradition's teaching, cites its own catechisms, conf
 
 ### Church families
 
+This list follows the World Council of Churches' list of church families, which brings together single worldwide churches, such as the Catholic Church and the Seventh-day Adventist Church, families of separate churches, such as the Lutheran and Baptist churches, and churches grouped by how they arose, such as the United and uniting churches and the African Instituted Churches ([World Council of Churches, Church families](https://www.oikoumene.org/church-families)). The pages are listed in alphabetical order.
+
+- [The Anabaptist churches](anabaptist.md): the Mennonite, Amish, Hutterite and Brethren churches, believers' baptism, following Jesus, peace and nonresistance, truth without oaths, and mutual aid.
+- [The Anglican churches](anglican.md): the Church of England and the Anglican Communion, Scripture, the creeds, the sacraments and the historic episcopate, the Book of Common Prayer and the Thirty-Nine Articles.
+- [The Baptist churches](baptist.md): Scripture as final authority, believers' baptism, the gathered local church and its freedom, the priesthood of all believers, and religious liberty.
 - [The Catholic Church](catholic.md): Scripture and Tradition with the teaching office, the seven sacraments, Mary and the saints, grace and justification, and Catholic social teaching.
 - [The Eastern Orthodox churches](eastern-orthodox.md): Holy Tradition, the seven ecumenical councils, deification (theosis), the Divine Liturgy and the holy mysteries, icons, prayer and fasting.
-- [The Oriental Orthodox churches](oriental-orthodox.md): the Coptic, Syriac, Armenian, Ethiopian, Eritrean and Malankara churches, the first three councils, the one incarnate nature of Christ, the liturgy, fasting and monasticism.
 - [The Lutheran churches](lutheran.md): Scripture as rule and norm, justification by grace through faith, Word and sacraments, the Book of Concord and Luther's catechisms.
-- [The Reformed and Presbyterian churches](reformed.md): Scripture as the only rule of faith and life, the Reformed confessions and catechisms, God's sovereignty and grace, government by elders, and the church's public witness.
-- [The Anglican churches](anglican.md): the Church of England and the Anglican Communion, Scripture, the creeds, the sacraments and the historic episcopate, the Book of Common Prayer and the Thirty-Nine Articles.
 - [The Methodist churches](methodist.md): the Wesleys' movement, Scripture with tradition, reason and experience, grace for all, holiness and Christian perfection, the General Rules and social holiness.
-- [The Baptist churches](baptist.md): Scripture as final authority, believers' baptism, the gathered local church and its freedom, the priesthood of all believers, and religious liberty.
+- [The Oriental Orthodox churches](oriental-orthodox.md): the Coptic, Syriac, Armenian, Ethiopian, Eritrean and Malankara churches, the first three councils, the one incarnate nature of Christ, the liturgy, fasting and monasticism.
 - [The Pentecostal and charismatic churches](pentecostal.md): the experience of the Holy Spirit, baptism in the Spirit and its gifts, divine healing, holiness and mission, and the charismatic renewal in older churches.
-- [The Anabaptist churches](anabaptist.md): the Mennonite, Amish, Hutterite and Brethren churches, believers' baptism, following Jesus, peace and nonresistance, truth without oaths, and mutual aid.
+- [The Reformed and Presbyterian churches](reformed.md): Scripture as the only rule of faith and life, the Reformed confessions and catechisms, God's sovereignty and grace, government by elders, and the church's public witness.
 - [The Religious Society of Friends (Quakers)](quaker.md): yearly meetings from George Fox's movement, unprogrammed and programmed worship, the Inward Light, Christ and Scripture, no outward sacraments, discernment in the meeting, and the testimonies to peace, truth, equality and simplicity.
-- [The Stone-Campbell churches](stone-campbell.md): the Churches of Christ, the Christian Churches and Churches of Christ, and the Christian Church (Disciples of Christ), the Bible without creeds, Christian unity, believers' baptism by immersion, the Lord's Supper every Sunday, and congregations led by elders.
 - [The Seventh-day Adventist Church](adventist.md): one world church from the Advent movement of the 1840s, the Bible as its only creed and the 28 Fundamental Beliefs, the seventh-day Sabbath, Christ's return, the gift of prophecy in Ellen G. White's ministry, and health and religious liberty.
+- [The Stone-Campbell churches](stone-campbell.md): the Churches of Christ, the Christian Churches and Churches of Christ, and the Christian Church (Disciples of Christ), the Bible without creeds, Christian unity, believers' baptism by immersion, the Lord's Supper every Sunday, and congregations led by elders.
 - [The United and uniting churches](united.md): churches formed by uniting Lutheran, Reformed and other traditions, such as the United churches in Germany, the Church of South India and the Uniting Church in Australia, their bases of union, the Leuenberg Agreement and church fellowship.
 
 Many other churches still need pages, including the Salvation Army, the Moravian Church and the many independent churches, such as the African-initiated churches.

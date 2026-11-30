@@ -202,7 +202,7 @@ Fill in the empty scores, then run it again. Lists must be tight (no blank lines
 
 1. Copy [`traditions/_template.md`](traditions/_template.md) for a church family, or [`traditions/_movement-template.md`](traditions/_movement-template.md) for a movement across the churches, to `traditions/<name>.md`.
 2. Fill it in following [Church pages](#church-pages) or [Movement pages](#movement-pages) above.
-3. Add it to [traditions/README.md](traditions/README.md), under "Church families" or "Movements across the churches", and to the root [README.md](README.md).
+3. Add it to [traditions/README.md](traditions/README.md), under "Church families" or "Movements across the churches", and to the root [README.md](README.md). Church families are listed in alphabetical order, ignoring "The".
 
 **A Bible book page**:
 
