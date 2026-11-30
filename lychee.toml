@@ -38,6 +38,10 @@ exclude = [
   # article exists (Crossref record for doi:10.1111/rec3.70053, checked 2026-11-30). The source
   # re-check (.claude/skills/reverify-sources) covers it.
   '^https://compass\.onlinelibrary\.wiley\.com/',
+  # ProgressiveChristianity.org answers automated requests with HTTP 403 (a Cloudflare bot check),
+  # though its pages load in a browser (checked 2026-11-30). The source re-check
+  # (.claude/skills/reverify-sources) covers it.
+  '^https://progressivechristianity\.org/',
   # This repository's own website. It's deployed after this check runs, and the strict
   # site build (.github/workflows/site.yml) already checks its links.
   '^https://depuschm\.github\.io/christian-guidelines/',

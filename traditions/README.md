@@ -33,7 +33,9 @@ These pages describe a tendency, not an organised church: they draw on scholarsh
 - [The evangelical movement](evangelical.md): the movement from the eighteenth-century revivals, its marks of conversion, activism, the Bible and the cross, its statements such as the Lausanne Covenant, and its range from Reformed to charismatic and from conservative to open.
 - [Post-evangelicalism](post-evangelical.md): a loose tendency of people who come from the evangelical movement and keep some of its convictions while leaving or reshaping its identity and institutions, and how it differs from ex-evangelicalism and progressive Christianity.
 
-Progressive Christianity is planned next. The charismatic movement, which runs through many churches, is described for now on the page on [the Pentecostal and charismatic churches](pentecostal.md).
+- [Progressive Christianity](progressive.md): a tendency, mainly in English-speaking Protestant churches, that reads the faith in the light of modern scholarship and science, puts following Jesus and justice before doctrine, and seeks inclusion, with its networks' own statements, how it differs from progressive evangelicals, and its critics.
+
+The charismatic movement, which runs through many churches, is described for now on the page on [the Pentecostal and charismatic churches](pentecostal.md).
 
 ## Adding a church tradition
 

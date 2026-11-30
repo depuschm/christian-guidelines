@@ -23,6 +23,7 @@ When a page introduces an abbreviation that readers may not know, add a row here
 | NIV | New International Version, the most widely used evangelical translation of the Bible | [The Bible](bible/README.md) |
 | NRSVUE | New Revised Standard Version Updated Edition (2021), an ecumenical scholarly translation of the Bible that includes the deuterocanon | [The Bible](bible/README.md) |
 | NSPCC | National Society for the Prevention of Cruelty to Children, a UK children's charity that runs a helpline for anyone worried about a child | [Safeguarding](specific/safeguarding/README.md) |
+| PCN | Progressive Christianity Network Britain, a network of local groups across Britain for Christians who call themselves progressive | [Progressive Christianity](traditions/progressive.md) |
 | SBL | Society of Biblical Literature, the largest scholarly society for the study of the Bible | [The Bible](bible/README.md) |
 | SBLGNT | SBL Greek New Testament, a free critical edition of the New Testament in Greek | [The Bible](bible/README.md) |
 | UEK | Union of Evangelical Churches, the grouping of United and other regional churches within the Protestant Church in Germany (EKD) | [The United and uniting churches](traditions/united.md) |
