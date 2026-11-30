@@ -30,6 +30,10 @@ exclude = [
   # though the pages load from elsewhere after a short pause (checked 2026-11-24). The source
   # re-check (.claude/skills/reverify-sources) covers them.
   '^https://(bible|www)\.usccb\.org/',
+  # Hymnary.org answers automated requests with HTTP 403 (a bot check) since late November 2026,
+  # though its pages load in a browser (checked 2026-11-30). The source re-check
+  # (.claude/skills/reverify-sources) covers it.
+  '^https://hymnary\.org/',
   # This repository's own website. It's deployed after this check runs, and the strict
   # site build (.github/workflows/site.yml) already checks its links.
   '^https://depuschm\.github\.io/christian-guidelines/',
@@ -43,6 +47,7 @@ exclude = [
 exclude_path = [
   '(^|/)specific/_template/',
   '(^|/)traditions/_template\.md',
+  '(^|/)traditions/_movement-template\.md',
   '(^|/)bible/_template\.md',
   # The generated website (scripts/build_site.py), when built locally.
   '(^|/)build/',

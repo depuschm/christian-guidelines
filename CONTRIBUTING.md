@@ -99,6 +99,21 @@ Pages in `traditions/` describe what a church or family of churches teaches and 
 - **Differences within the tradition**: where churches or movements within the tradition differ, each with a source.
 - **Tutorials and further reading.**
 
+A church page describes what a church officially teaches, not what every member believes, and says so where it matters.
+
+### Movement pages
+
+Some traditions aren't churches but movements that run across them, such as the evangelical or charismatic movements ([ADR-0010](docs/decisions/0010-distinguish-church-families-from-movements.md)). They have no membership and no official teaching. Copy [`traditions/_movement-template.md`](traditions/_movement-template.md), which uses these sections:
+
+- **Overview** (prose): what the movement is and how scholars define it, where it began, and in which churches it is found. Say first that it is a tendency, not an organised church.
+- **Adopted references**: scholarly overviews, and statements the movement itself widely uses.
+- **Characteristic convictions**: a table with one row per conviction that scholars or the movement's own statements name as typical: what people in the movement typically hold, attributed, the related rule IDs, and the source.
+- **In the churches**: which church families the movement is found in, linking their pages.
+- **Differences within the movement**: its strands and where they differ, each with a source.
+- **Tutorials and further reading.**
+
+Never use a movement's name as a label for people who don't use it of themselves, and never present one strand as the whole movement.
+
 ### Writing about Scripture and the churches
 
 Write about every church, and about Scripture, in the same neutral voice:
@@ -183,11 +198,11 @@ Fill in the empty scores, then run it again. Lists must be tight (no blank lines
 3. Add the area to [specific/README.md](specific/README.md) and the root [README.md](README.md).
 4. Give it a sidebar icon for the website in `NAV_ICONS` in [scripts/build_site.py](scripts/build_site.py), from the Lucide set that Zensical bundles.
 
-**A church tradition**:
+**A church tradition or a movement**:
 
-1. Copy [`traditions/_template.md`](traditions/_template.md) to `traditions/<tradition>.md`.
-2. Fill it in following [Church pages](#church-pages) above.
-3. Add it to [traditions/README.md](traditions/README.md) and the root [README.md](README.md).
+1. Copy [`traditions/_template.md`](traditions/_template.md) for a church family, or [`traditions/_movement-template.md`](traditions/_movement-template.md) for a movement across the churches, to `traditions/<name>.md`.
+2. Fill it in following [Church pages](#church-pages) or [Movement pages](#movement-pages) above.
+3. Add it to [traditions/README.md](traditions/README.md), under "Church families" or "Movements across the churches", and to the root [README.md](README.md).
 
 **A Bible book page**:
 
