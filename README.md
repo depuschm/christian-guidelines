@@ -94,7 +94,7 @@ Each church family is described in its own terms, from its own teaching document
 
 [The Catholic Church](traditions/catholic.md) · [The Eastern Orthodox churches](traditions/eastern-orthodox.md) · [The Oriental Orthodox churches](traditions/oriental-orthodox.md) · [The Lutheran churches](traditions/lutheran.md) · [The Reformed and Presbyterian churches](traditions/reformed.md) · [The Anglican churches](traditions/anglican.md) · [The Methodist churches](traditions/methodist.md) · [The Baptist churches](traditions/baptist.md) · [The Pentecostal and charismatic churches](traditions/pentecostal.md) · [The Anabaptist churches](traditions/anabaptist.md) · [The United and uniting churches](traditions/united.md)
 
-Movements across the churches: [The evangelical movement](traditions/evangelical.md) · [Post-evangelicalism](traditions/post-evangelical.md)
+Movements across the churches: [The evangelical movement](traditions/evangelical.md) · [Post-evangelicalism](traditions/post-evangelical.md) · [Progressive Christianity](traditions/progressive.md)
 
 Many other churches still need pages. See [traditions/README.md](traditions/README.md).
 
@@ -144,7 +144,7 @@ Tools that read [`AGENTS.md`](AGENTS.md) or support Agent Skills can use the `sk
 2. **General topics and church pages** (done): eighteen topics, from the creeds to discernment, with 106 rules, a reading list, and ten church pages (Catholic, Eastern Orthodox, Oriental Orthodox, Lutheran, Reformed, Anglican, Methodist, Baptist, Pentecostal, Anabaptist).
 3. **Bible book pages** (done): a page for every book of the Bible, 81 in all: the 39 books of the Old Testament, the 27 of the New Testament and the 15 books and additions of the deuterocanon.
 4. **Areas of life, more skills and evals** (done): eleven areas of life, from church leadership and safeguarding to education, the arts and mission abroad, and six skills with their evals.
-5. **Movements and more churches** (in progress): pages for movements that run across the churches ([ADR-0010](docs/decisions/0010-distinguish-church-families-from-movements.md)), so far [the evangelical movement](traditions/evangelical.md) and [post-evangelicalism](traditions/post-evangelical.md), and for more church families, so far [the United and uniting churches](traditions/united.md). Progressive Christianity and churches such as the Quakers, the Seventh-day Adventists and the Churches of Christ are next.
+5. **Movements and more churches** (in progress): pages for movements that run across the churches ([ADR-0010](docs/decisions/0010-distinguish-church-families-from-movements.md)), so far [the evangelical movement](traditions/evangelical.md), [post-evangelicalism](traditions/post-evangelical.md) and [progressive Christianity](traditions/progressive.md), and for more church families, so far [the United and uniting churches](traditions/united.md). Churches such as the Quakers, the Seventh-day Adventists and the Churches of Christ are next.
 
 Other next steps are to run the evals against real models, re-verify the oldest sources each year, and add areas and pages as they are asked for: suggest one by opening an issue.
 
