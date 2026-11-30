@@ -96,7 +96,7 @@ Each church family is described in its own terms, from its own teaching document
 
 Movements across the churches: [The evangelical movement](traditions/evangelical.md) · [Post-evangelicalism](traditions/post-evangelical.md) · [Progressive Christianity](traditions/progressive.md)
 
-Many other churches still need pages. See [traditions/README.md](traditions/README.md).
+How large each church family and movement is, and what share of the world's Christians it represents, is compared in [How large are the churches?](traditions/README.md#how-large-are-the-churches). Many other churches still need pages. See [traditions/README.md](traditions/README.md).
 
 ## Checklists
 
