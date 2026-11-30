@@ -5,7 +5,7 @@ Every source linked from the guidelines, grouped by score. The criteria are in [
 
 This file is generated from [sources.csv](sources.csv) by `python3 scripts/rank.py fix`. Change scores in the CSV, not here.
 
-Bible passages aren't listed: the guidelines link 5322 passages, each to the same public domain edition,
+Bible passages aren't listed: the guidelines link 5339 passages, each to the same public domain edition,
 the [World English Bible British Edition with Deuterocanon](https://ebible.org/eng-webbe/) ([ADR-0009](docs/decisions/0009-quote-and-link-one-public-domain-translation.md)).
 Each counts as a source with score 7, and `python3 scripts/bible_refs.py check` checks that every reference links to the right chapter and verse.
 
@@ -36,7 +36,7 @@ Each counts as a source with score 7, and `python3 scripts/bible_refs.py check` 
 
 ## Recommended (6–8)
 
-2137 sources.
+2193 sources.
 
 | Score | Source | Used in | Verified |
 | --- | --- | --- | --- |
@@ -45,6 +45,7 @@ Each counts as a source with score 7, and `python3 scripts/bible_refs.py check` 
 | 8 | [BookOfConcord.org, Formula of Concord: Epitome](https://bookofconcord.org/epitome/) | [general/scripture](general/scripture.md) | 2026-11-23 |
 | 8 | [BookOfConcord.org, Luther's Small Catechism](https://bookofconcord.org/small-catechism/) | [traditions/lutheran](traditions/lutheran.md) | 2026-11-23 |
 | 8 | [BookOfConcord.org, The Augsburg Confession](https://bookofconcord.org/augsburg-confession/) | [traditions/lutheran](traditions/lutheran.md) | 2026-11-23 |
+| 8 | [Britain Yearly Meeting, Quaker faith & practice (fifth edition)](https://qfp.quaker.org.uk/) | [traditions/quaker](traditions/quaker.md) | 2026-11-30 |
 | 8 | [CHARIS, About CHARIS](https://www.charis.international/en/about-charis/) | [traditions/pentecostal](traditions/pentecostal.md) | 2026-11-23 |
 | 8 | [Christian Church (Disciples of Christ), The Design of the Christian Church (Disciples of Christ)](https://disciples.org/our-identity/the-design/) | [traditions/stone-campbell](traditions/stone-campbell.md) | 2026-11-30 |
 | 8 | [Christian Reformed Church in North America, Belgic Confession](https://www.crcna.org/welcome/beliefs/confessions/belgic-confession) | [bible/deuterocanon/1-maccabees](bible/deuterocanon/1-maccabees.md), [traditions/reformed](traditions/reformed.md) | 2026-11-23 |
@@ -69,7 +70,9 @@ Each counts as a source with score 7, and `python3 scripts/bible_refs.py check` 
 | 8 | [English Language Liturgical Consultation, The Lord's Prayer](https://www.englishtexts.org/the-lords-prayer) | [general/prayer](general/prayer.md) | 2026-11-23 |
 | 8 | [Ethiopian Orthodox Tewahedo Church, The Faith of the Church](https://www.ethiopianorthodox.org/english/dogma/faith.html) | [traditions/oriental-orthodox](traditions/oriental-orthodox.md) | 2026-11-23 |
 | 8 | [Evangelical Church in Germany, The Barmen Declaration (text)](https://www.ekd.de/en/The-Barmen-Declaration-303.htm) | [general/public-life](general/public-life.md), [specific/politics](specific/politics/README.md), [traditions/reformed](traditions/reformed.md), [traditions/united](traditions/united.md) | 2026-11-23 |
+| 8 | [Evangelical Friends Church International, Statement of Faith](https://efc-international.org/statement-of-faith/) | [traditions/quaker](traditions/quaker.md) | 2026-11-30 |
 | 8 | [Evangelical Lutheran Church in America, Suicide Prevention (social message, 1999, updated 2021)](https://cdn.elca.org/cdn/wp-content/uploads/Suicide_PreventionSM.pdf) | [general/suffering](general/suffering.md) | 2026-11-23 |
+| 8 | [Friends United Meeting, Authorized Declaration of Faith, with the Richmond Declaration of Faith of 1887 (1922, reprinted 1974)](https://cdn.prod.website-files.com/5bef0b46b2013a6eedb84ef7/5c784f0e4f58afd0958bd1af_Friends...One%20in%20the%20Spirit%201974.pdf) | [general/worship](general/worship.md), [traditions/quaker](traditions/quaker.md) | 2026-11-30 |
 | 8 | [Holy and Great Council of the Orthodox Church, Encyclical](https://www.holycouncil.org/encyclical-holy-council) | [general/creation](general/creation.md), [general/mission](general/mission.md), [traditions/eastern-orthodox](traditions/eastern-orthodox.md) | 2026-11-23 |
 | 8 | [Holy and Great Council of the Orthodox Church, Official Documents](https://www.holycouncil.org/official-documents) | [traditions/eastern-orthodox](traditions/eastern-orthodox.md) | 2026-11-23 |
 | 8 | [Holy and Great Council of the Orthodox Church, The Mission of the Orthodox Church in Today's World](https://www.holycouncil.org/mission-orthodox-church-todays-world) | [general/justice](general/justice.md), [general/mission](general/mission.md), [general/public-life](general/public-life.md), [specific/missions](specific/missions/README.md) | 2026-11-23 |
@@ -119,6 +122,7 @@ Each counts as a source with score 7, and `python3 scripts/bible_refs.py check` 
 | 8 | [St Andrews Encyclopaedia of Theology, Paul Oslington, Economics](https://www.saet.ac.uk/Christianity/Economics) | [general/money](general/money.md), [specific/workplace](specific/workplace/README.md) | 2026-11-23 |
 | 8 | [St Andrews Encyclopaedia of Theology, Philip Alexander, Sabbath in the Christian Tradition](https://www.saet.ac.uk/Christianity/Sabbath) | [general/work](general/work.md), [general/worship](general/worship.md) | 2026-11-23 |
 | 8 | [St Andrews Encyclopaedia of Theology, Prayer (Marcel Sarot)](https://www.saet.ac.uk/Christianity/Prayer) | [general/prayer](general/prayer.md) | 2026-11-23 |
+| 8 | [St Andrews Encyclopaedia of Theology, Quaker Theology (Rachel Muers)](https://www.saet.ac.uk/Christianity/QuakerTheology) | [traditions/quaker](traditions/quaker.md) | 2026-11-30 |
 | 8 | [St Andrews Encyclopaedia of Theology, Razvan Porumb, Orthodox Pastoral Theology](https://www.saet.ac.uk/Christianity/OrthodoxPastoralTheology) | [specific/church-leadership](specific/church-leadership/README.md), [traditions/eastern-orthodox](traditions/eastern-orthodox.md) | 2026-11-23 |
 | 8 | [St Andrews Encyclopaedia of Theology, Reconciliation (Risto Saarinen)](https://www.saet.ac.uk/Christianity/Reconciliation) | [general/repentance](general/repentance.md) | 2026-11-23 |
 | 8 | [St Andrews Encyclopaedia of Theology, Suffering (Kelly M. Kapic)](https://www.saet.ac.uk/Christianity/Suffering) | [general/suffering](general/suffering.md) | 2026-11-23 |
@@ -407,14 +411,28 @@ Each counts as a source with score 7, and `python3 scripts/bible_refs.py check` 
 | 7 | [BookOfConcord.org, The Ecumenical Creeds](https://bookofconcord.org/ecumenical-creeds/) | [general/beliefs](general/beliefs.md), [traditions/lutheran](traditions/lutheran.md) | 2026-11-23 |
 | 7 | [BookOfConcord.org, Treatise on the Power and Primacy of the Pope](https://bookofconcord.org/power-and-primacy/treatise-compiled-at-smalcald/) | [bible/new-testament/matthew](bible/new-testament/matthew.md) | 2026-11-24 |
 | 7 | [BookOfConcord.org, Treatise on the Power and Primacy of the Pope: Of the Power and Jurisdiction of Bishops](https://bookofconcord.org/power-and-primacy/power-and-jurisdiction-of-bishops/) | [bible/new-testament/1-peter](bible/new-testament/1-peter.md) | 2026-11-24 |
-| 7 | [Britain Yearly Meeting, Quaker faith & practice, 1.02: Advices and queries](https://qfp.quaker.org.uk/passage/1-02/) | [general/discernment](general/discernment.md) | 2026-11-23 |
-| 7 | [Britain Yearly Meeting, Quaker faith & practice, 12.23: Meetings for clearness](https://qfp.quaker.org.uk/passage/12-23/) | [general/discernment](general/discernment.md) | 2026-11-23 |
+| 7 | [Britain Yearly Meeting, Quaker faith & practice, 1.01: Advices and queries, introduction](https://qfp.quaker.org.uk/passage/1-01/) | [traditions/quaker](traditions/quaker.md) | 2026-11-30 |
+| 7 | [Britain Yearly Meeting, Quaker faith & practice, 1.02: Advices and queries](https://qfp.quaker.org.uk/passage/1-02/) | [general/discernment](general/discernment.md), [traditions/quaker](traditions/quaker.md) | 2026-11-23 |
+| 7 | [Britain Yearly Meeting, Quaker faith & practice, 12.23: Meetings for clearness](https://qfp.quaker.org.uk/passage/12-23/) | [general/discernment](general/discernment.md), [traditions/quaker](traditions/quaker.md) | 2026-11-23 |
 | 7 | [Britain Yearly Meeting, Quaker faith & practice, 12.24: Meetings for clearness](https://qfp.quaker.org.uk/passage/12-24/) | [general/discernment](general/discernment.md) | 2026-11-23 |
-| 7 | [Britain Yearly Meeting, Quaker faith & practice, 20.48](https://qfp.quaker.org.uk/passage/20-48/) | [general/speech](general/speech.md) | 2026-11-23 |
-| 7 | [Britain Yearly Meeting, Quaker faith & practice, 24.04](https://qfp.quaker.org.uk/passage/24-04/) | [general/love](general/love.md), [general/work](general/work.md) | 2026-11-23 |
+| 7 | [Britain Yearly Meeting, Quaker faith & practice, 19.01: A gathered people](https://qfp.quaker.org.uk/passage/19-01/) | [traditions/quaker](traditions/quaker.md) | 2026-11-30 |
+| 7 | [Britain Yearly Meeting, Quaker faith & practice, 19.02: A gathered people](https://qfp.quaker.org.uk/passage/19-02/) | [traditions/quaker](traditions/quaker.md) | 2026-11-30 |
+| 7 | [Britain Yearly Meeting, Quaker faith & practice, 19.25: The Light](https://qfp.quaker.org.uk/passage/19-25/) | [traditions/quaker](traditions/quaker.md) | 2026-11-30 |
+| 7 | [Britain Yearly Meeting, Quaker faith & practice, 19.31: The Light](https://qfp.quaker.org.uk/passage/19-31/) | [traditions/quaker](traditions/quaker.md) | 2026-11-30 |
+| 7 | [Britain Yearly Meeting, Quaker faith & practice, 20.48](https://qfp.quaker.org.uk/passage/20-48/) | [general/speech](general/speech.md), [traditions/quaker](traditions/quaker.md) | 2026-11-23 |
+| 7 | [Britain Yearly Meeting, Quaker faith & practice, 24.04](https://qfp.quaker.org.uk/passage/24-04/) | [general/love](general/love.md), [general/work](general/work.md), [traditions/quaker](traditions/quaker.md) | 2026-11-23 |
+| 7 | [Britain Yearly Meeting, Quaker faith & practice, 27.28: The Bible](https://qfp.quaker.org.uk/passage/27-28/) | [traditions/quaker](traditions/quaker.md) | 2026-11-30 |
+| 7 | [Britain Yearly Meeting, Quaker faith & practice, 27.34: The Bible](https://qfp.quaker.org.uk/passage/27-34/) | [traditions/quaker](traditions/quaker.md) | 2026-11-30 |
+| 7 | [Britain Yearly Meeting, Quaker faith & practice, 27.35: Priesthood](https://qfp.quaker.org.uk/passage/27-35/) | [traditions/quaker](traditions/quaker.md) | 2026-11-30 |
+| 7 | [Britain Yearly Meeting, Quaker faith & practice, 27.38: Sacraments](https://qfp.quaker.org.uk/passage/27-38/) | [general/worship](general/worship.md), [traditions/quaker](traditions/quaker.md) | 2026-11-30 |
+| 7 | [Britain Yearly Meeting, Quaker faith & practice, 27.39: Sacraments](https://qfp.quaker.org.uk/passage/27-39/) | [general/worship](general/worship.md), [traditions/quaker](traditions/quaker.md) | 2026-11-30 |
+| 7 | [Britain Yearly Meeting, Quaker faith & practice, 3.02: The sense of the meeting](https://qfp.quaker.org.uk/passage/3-02/) | [traditions/quaker](traditions/quaker.md) | 2026-11-30 |
+| 7 | [Britain Yearly Meeting, Quaker faith & practice, 3.06: The sense of the meeting](https://qfp.quaker.org.uk/passage/3-06/) | [traditions/quaker](traditions/quaker.md) | 2026-11-30 |
+| 7 | [Britain Yearly Meeting, Quaker faith & practice, chapter 1: Advices and queries](https://qfp.quaker.org.uk/chapter/1/) | [traditions/quaker](traditions/quaker.md) | 2026-11-30 |
 | 7 | [Cambridge University Press, Kelsey Hanson Woodruff, Outposts in the Wilderness, note 5: the terms post-evangelical and ex-evangelical](https://www.cambridge.org/core/journals/religion-and-american-culture/article/outposts-in-the-wilderness-postevangelical-feminist-communities-on-digital-media-20042024/8FC83C7256363337A25D50945893EF47#en5) | [traditions/post-evangelical](traditions/post-evangelical.md) | 2026-11-30 |
 | 7 | [Cambridge University Press, Kelsey Hanson Woodruff, Outposts in the Wilderness: Benefits and Limitations of Digital Communities](https://www.cambridge.org/core/journals/religion-and-american-culture/article/outposts-in-the-wilderness-postevangelical-feminist-communities-on-digital-media-20042024/8FC83C7256363337A25D50945893EF47#sec7) | [traditions/post-evangelical](traditions/post-evangelical.md) | 2026-11-30 |
 | 7 | [Cambridge University Press, Kelsey Hanson Woodruff, Outposts in the Wilderness: Post-Evangelical Feminist Communities on Digital Media, 2004–2024 (Religion and American Culture, 2025)](https://www.cambridge.org/core/journals/religion-and-american-culture/article/outposts-in-the-wilderness-postevangelical-feminist-communities-on-digital-media-20042024/8FC83C7256363337A25D50945893EF47) | [traditions/post-evangelical](traditions/post-evangelical.md), [traditions/progressive](traditions/progressive.md) | 2026-11-30 |
+| 7 | [Caring Magazine (The Salvation Army), International Spiritual Life Commission Report](https://caringmagazine.org/international-spiritual-life-commission-report/) | [general/worship](general/worship.md) | 2026-11-30 |
 | 7 | [Caritas Australia, Ethical Storytelling Guidelines](https://caritas.org.au/media/bwdnpvcv/ethical-storytelling-guidelines_final.pdf) | [specific/missions](specific/missions/README.md) | 2026-11-25 |
 | 7 | [Catholic Bishops' Conference of England and Wales, Catholic Church issues Guidelines for Catholics on Organ Donation following change in the law (2020)](https://www.cbcew.org.uk/organ-donation-guidelines-200520/) | [specific/healthcare](specific/healthcare/README.md) | 2026-11-25 |
 | 7 | [Catholic Bishops' Conference of England and Wales, Congregation for Divine Worship, Let us return to the Eucharist with joy! (2020, PDF)](https://www.cbcew.org.uk/wp-content/uploads/sites/3/2020/09/card-sarah-return-to-eucharist-with-joy.pdf) | [specific/online](specific/online/README.md) | 2026-11-25 |
@@ -553,6 +571,7 @@ Each counts as a source with score 7, and `python3 scripts/bible_refs.py check` 
 | 7 | [Evangelical Church in Germany, Protestant Church in Germany](https://www.ekd.de/en/EKD-98.htm) | [traditions/united](traditions/united.md) | 2026-11-30 |
 | 7 | [Evangelical Church in Germany, Short history](https://www.ekd.de/en/Short-history-267.htm) | [traditions/united](traditions/united.md) | 2026-11-30 |
 | 7 | [Evangelical Church in Germany, The Barmen Declaration (history)](https://www.ekd.de/en/The-Barmen-Declaration-133.htm) | [traditions/reformed](traditions/reformed.md), [traditions/united](traditions/united.md) | 2026-11-23 |
+| 7 | [Evangelical Friends Church International, Home](https://efc-international.org/) | [traditions/quaker](traditions/quaker.md) | 2026-11-30 |
 | 7 | [Evangelical Lutheran Church in America, Our Calling in Education (social statement, 2007)](https://cdn.elca.org/cdn/wp-content/uploads/EducationSS.pdf) | [specific/education](specific/education/README.md) | 2026-11-25 |
 | 7 | [Evangelical Lutheran Church in America, Principles for Worship (2002)](https://elcamediaresources.blob.core.windows.net/cdn/wp-content/uploads/Principles_for_Worship.pdf) | [specific/arts](specific/arts/README.md) | 2026-11-25 |
 | 7 | [Evangelical Lutheran Church in America, Sufficient, Sustainable Livelihood for All (social statement on economic life, 1999)](https://cdn.elca.org/cdn/wp-content/uploads/Economic_LifeSS.pdf) | [specific/workplace](specific/workplace/README.md) | 2026-11-25 |
@@ -562,6 +581,11 @@ Each counts as a source with score 7, and `python3 scripts/bible_refs.py check` 
 | 7 | [EWTN, General Instruction of the Liturgy of the Hours (1971)](https://www.ewtn.com/catholicism/library/general-instruction-on-the-liturgy-of-the-hours-28969) | [bible/old-testament/psalms](bible/old-testament/psalms.md) | 2026-11-24 |
 | 7 | [Fortress Press, Demetrius K. Williams, "No Longer as a Slave": Reading the Interpretation History of Paul's Epistle to Philemon (Onesimus Our Brother, 2012, sample chapter)](https://ms.augsburgfortress.org/downloads/9780800663414Chapter1.pdf) | [bible/new-testament/philemon](bible/new-testament/philemon.md) | 2026-11-24 |
 | 7 | [Free Methodist Church USA, A Biblical Understanding of Women in Church Leadership](https://fmcusa.org/wp-content/uploads/FMCUSA_A-Biblical-Understanding-of-Women-in-Church-Leadership.pdf) | [bible/old-testament/joel](bible/old-testament/joel.md), [bible/old-testament/judges](bible/old-testament/judges.md) | 2026-11-24 |
+| 7 | [Friends General Conference, About Friends General Conference](https://www.fgcquaker.org/about/) | [traditions/quaker](traditions/quaker.md) | 2026-11-30 |
+| 7 | [Friends United Meeting, About Friends](https://www.friendsunitedmeeting.org/about-friends/about-friends) | [traditions/quaker](traditions/quaker.md) | 2026-11-30 |
+| 7 | [Friends United Meeting, About FUM](https://www.friendsunitedmeeting.org/about-us/aboutus) | [traditions/quaker](traditions/quaker.md) | 2026-11-30 |
+| 7 | [Friends World Committee for Consultation, Finding Quakers Around the World (map, 2017)](https://fwcc.world/wp-content/uploads/2022/03/fwccworldmap2017.pdf) | [traditions/quaker](traditions/quaker.md) | 2026-11-30 |
+| 7 | [Friends World Committee for Consultation, Mission & History](https://fwcc.world/about-us/mission-history/) | [traditions/quaker](traditions/quaker.md) | 2026-11-30 |
 | 7 | [GAFCON, The Jerusalem Statement](https://gafcon.org/about/the-jerusalem-statement/) | [traditions/anglican](traditions/anglican.md) | 2026-11-23 |
 | 7 | [German History in Documents and Images, Martin Luther's "Tower Experience" (1545)](https://germanhistorydocs.org/en/from-the-reformations-to-the-thirty-years-war-1500-1648/ghdi:document-4232) | [bible/old-testament/habakkuk](bible/old-testament/habakkuk.md) | 2026-11-24 |
 | 7 | [Hanover Historical Texts Project, Council of Trent, Session IV: Decree concerning the Canonical Scriptures](https://history.hanover.edu/texts/trent/ct04.html) | [bible](bible/README.md), [bible/deuterocanon/1-esdras](bible/deuterocanon/1-esdras.md), [bible/deuterocanon/1-maccabees](bible/deuterocanon/1-maccabees.md), [bible/deuterocanon/2-esdras](bible/deuterocanon/2-esdras.md), [bible/deuterocanon/2-maccabees](bible/deuterocanon/2-maccabees.md), [bible/deuterocanon/3-maccabees](bible/deuterocanon/3-maccabees.md), [bible/deuterocanon/4-maccabees](bible/deuterocanon/4-maccabees.md), [bible/deuterocanon/baruch](bible/deuterocanon/baruch.md), [bible/deuterocanon/daniel-greek](bible/deuterocanon/daniel-greek.md), [bible/deuterocanon/esther-greek](bible/deuterocanon/esther-greek.md), [bible/deuterocanon/judith](bible/deuterocanon/judith.md), [bible/deuterocanon/prayer-of-manasseh](bible/deuterocanon/prayer-of-manasseh.md), [bible/deuterocanon/psalm-151](bible/deuterocanon/psalm-151.md), [bible/deuterocanon/sirach](bible/deuterocanon/sirach.md), [bible/deuterocanon/tobit](bible/deuterocanon/tobit.md), [bible/deuterocanon/wisdom-of-solomon](bible/deuterocanon/wisdom-of-solomon.md), [bible/old-testament/esther](bible/old-testament/esther.md) | 2026-11-23 |
@@ -717,7 +741,12 @@ Each counts as a source with score 7, and `python3 scripts/bible_refs.py check` 
 | 7 | [New Advent, Thomas Aquinas, Summa Theologiae, II-II, Question 110, Article 3: Whether every lie is a sin](https://www.newadvent.org/summa/3110.htm#article3) | [bible/deuterocanon/judith](bible/deuterocanon/judith.md) | 2026-11-25 |
 | 7 | [New Advent, Thomas Aquinas, Summa Theologiae, II-II, Question 40, Article 4: Whether it is lawful to fight on holy days](https://www.newadvent.org/summa/3040.htm#article4) | [bible/deuterocanon/1-maccabees](bible/deuterocanon/1-maccabees.md) | 2026-11-25 |
 | 7 | [New Advent, Thomas Aquinas, Summa Theologiae, II-II, Question 64, Article 5: Whether it is lawful to kill oneself](https://www.newadvent.org/summa/3064.htm#article5) | [bible/deuterocanon/2-maccabees](bible/deuterocanon/2-maccabees.md) | 2026-11-25 |
+| 7 | [New York Yearly Meeting, Faith and Practice: Historical statement, Divisions in the Society](https://www.nyym.org/faith-and-practice-faith-historical-statement-divisions) | [traditions/quaker](traditions/quaker.md) | 2026-11-30 |
+| 7 | [New York Yearly Meeting, Faith and Practice: Historical statement, Quaker Groups](https://www.nyym.org/faith-and-practice-faith-historical-statement-quaker-groups) | [traditions/quaker](traditions/quaker.md) | 2026-11-30 |
+| 7 | [New York Yearly Meeting, Faith and Practice: Historical statement, Reunion](https://www.nyym.org/faith-and-practice-faith-historical-statement-reunion) | [traditions/quaker](traditions/quaker.md) | 2026-11-30 |
+| 7 | [New York Yearly Meeting, Faith and Practice: Historical statement, The Founding](https://www.nyym.org/faith-and-practice-faith-historical-statement-founding) | [traditions/quaker](traditions/quaker.md) | 2026-11-30 |
 | 7 | [NYU Press, Rebekka King, The New Heretics: Skepticism, Secularism, and Progressive Christianity (2023)](https://nyupress.org/9781479822065/the-new-heretics/) | [traditions/progressive](traditions/progressive.md) | 2026-11-30 |
+| 7 | [Ohio Yearly Meeting (Conservative), Conservative Explained](https://ohioyearlymeeting.org/conservative/) | [traditions/quaker](traditions/quaker.md) | 2026-11-30 |
 | 7 | [Open Yale Courses, Christine Hayes, Introduction to the Old Testament (Hebrew Bible) (RLST 145)](https://oyc.yale.edu/religious-studies/rlst-145) | [general/reading-list](general/reading-list.md) | 2026-11-23 |
 | 7 | [Open Yale Courses, Christine Hayes, Introduction to the Old Testament, Lecture 13: The Deuteronomistic History: Prophets and Kings (1 and 2 Samuel)](https://oyc.yale.edu/religious-studies/rlst-145/lecture-13) | [bible/old-testament/2-samuel](bible/old-testament/2-samuel.md) | 2026-11-24 |
 | 7 | [Open Yale Courses, Christine Hayes, Introduction to the Old Testament, Lecture 14: The Deuteronomistic History: Response to Catastrophe (1 and 2 Kings)](https://oyc.yale.edu/religious-studies/rlst-145/lecture-14) | [bible/old-testament/1-kings](bible/old-testament/1-kings.md), [bible/old-testament/2-kings](bible/old-testament/2-kings.md) | 2026-11-24 |
@@ -841,6 +870,9 @@ Each counts as a source with score 7, and `python3 scripts/bible_refs.py check` 
 | 7 | [ProgressiveChristianity.org, Our History](https://progressivechristianity.org/our-history/) | [traditions/progressive](traditions/progressive.md) | 2026-11-30 |
 | 7 | [Project MUSE, Brantley W. Gasaway, Progressive Evangelicals and the Pursuit of Social Justice (2014)](https://muse.jhu.edu/book/35166) | [traditions/progressive](traditions/progressive.md) | 2026-11-30 |
 | 7 | [Project MUSE, David R. Swartz, Moral Minority: The Evangelical Left in an Age of Conservatism (2012)](https://muse.jhu.edu/book/17361) | [traditions/progressive](traditions/progressive.md) | 2026-11-30 |
+| 7 | [Quakers in Britain, Equality](https://www.quaker.org.uk/faith/our-values/equality) | [traditions/quaker](traditions/quaker.md) | 2026-11-30 |
+| 7 | [Quakers in Britain, Quakers and LGBTQ+ inclusion](https://www.quaker.org.uk/faith/quaker-life/quakers-and-lgbt-inclusion) | [traditions/quaker](traditions/quaker.md) | 2026-11-30 |
+| 7 | [Quakers in Britain, Quakers and marriage equality](https://www.quaker.org.uk/faith/our-history/marriage-equality) | [traditions/quaker](traditions/quaker.md) | 2026-11-30 |
 | 7 | [Reformed Presbyterian Church of North America, Convictions](https://reformedpresbyterian.org/convictions) | [bible/old-testament/psalms](bible/old-testament/psalms.md) | 2026-11-24 |
 | 7 | [Refuge, National Domestic Abuse Helpline](https://www.nationaldahelpline.org.uk/) | [specific/marriage](specific/marriage/README.md) | 2026-11-25 |
 | 7 | [Russian Orthodox Church, Bases of the Social Concept, XIV: Secular science, culture and education](https://old.mospat.ru/en/documents/social-concepts/xiv/) | [specific/arts](specific/arts/README.md), [specific/education](specific/education/README.md) | 2026-11-25 |
@@ -849,6 +881,7 @@ Each counts as a source with score 7, and `python3 scripts/bible_refs.py check` 
 | 7 | [Russian Orthodox Church, Department for External Church Relations, Bases of the Social Concept, VI: Labour and its fruits](https://old.mospat.ru/en/documents/social-concepts/vi/) | [specific/workplace](specific/workplace/README.md) | 2026-11-25 |
 | 7 | [Russian Orthodox Church, Department for External Church Relations, Bases of the Social Concept, XII: Problems of bioethics](https://old.mospat.ru/en/documents/social-concepts/xii/) | [general/family](general/family.md), [general/suffering](general/suffering.md), [specific/healthcare](specific/healthcare/README.md) | 2026-11-23 |
 | 7 | [Russian Orthodox Church, Department for External Church Relations, Bases of the Social Concept, XV: Church and mass media](https://old.mospat.ru/en/documents/social-concepts/xv/) | [specific/online](specific/online/README.md) | 2026-11-25 |
+| 7 | [Salvationist, Holy Communion explained](https://www.salvationist.org.uk/articles/holy-communion-explained) | [general/worship](general/worship.md) | 2026-11-30 |
 | 7 | [Samaritans, Contact a Samaritan](https://www.samaritans.org/how-we-can-help/contact-samaritan/) | [specific/healthcare](specific/healthcare/README.md) | 2026-11-25 |
 | 7 | [Sefaria, Amos](https://www.sefaria.org/Amos) | [bible/old-testament/amos](bible/old-testament/amos.md) | 2026-11-24 |
 | 7 | [Sefaria, Bava Batra 14b:11 (the order of the Writings)](https://www.sefaria.org/Bava_Batra.14b.11) | [bible/old-testament/1-chronicles](bible/old-testament/1-chronicles.md), [bible/old-testament/daniel](bible/old-testament/daniel.md) | 2026-11-24 |
@@ -1036,6 +1069,20 @@ Each counts as a source with score 7, and `python3 scripts/bible_refs.py check` 
 | 7 | [St Andrews Encyclopaedia of Theology, Philip Alexander, Sabbath in the Christian Tradition, 4.1: Are Christians obliged to observe Sabbath?](https://www.saet.ac.uk/Christianity/Sabbath#section4.1) | [general/worship](general/worship.md) | 2026-11-23 |
 | 7 | [St Andrews Encyclopaedia of Theology, Prayer, 4.4: Lamentation and thanksgiving](https://www.saet.ac.uk/Christianity/Prayer#section4.4) | [general/prayer](general/prayer.md) | 2026-11-23 |
 | 7 | [St Andrews Encyclopaedia of Theology, Prayer, 8.1: Prayer within ecumenical relationships](https://www.saet.ac.uk/Christianity/Prayer#section8.1) | [general/prayer](general/prayer.md) | 2026-11-23 |
+| 7 | [St Andrews Encyclopaedia of Theology, Quaker Theology, 1.1](https://www.saet.ac.uk/Christianity/QuakerTheology#section1.1) | [traditions/quaker](traditions/quaker.md) | 2026-11-30 |
+| 7 | [St Andrews Encyclopaedia of Theology, Quaker Theology, 1.2](https://www.saet.ac.uk/Christianity/QuakerTheology#section1.2) | [traditions/quaker](traditions/quaker.md) | 2026-11-30 |
+| 7 | [St Andrews Encyclopaedia of Theology, Quaker Theology, 1.3](https://www.saet.ac.uk/Christianity/QuakerTheology#section1.3) | [traditions/quaker](traditions/quaker.md) | 2026-11-30 |
+| 7 | [St Andrews Encyclopaedia of Theology, Quaker Theology, 2.1](https://www.saet.ac.uk/Christianity/QuakerTheology#section2.1) | [traditions/quaker](traditions/quaker.md) | 2026-11-30 |
+| 7 | [St Andrews Encyclopaedia of Theology, Quaker Theology, 2.2](https://www.saet.ac.uk/Christianity/QuakerTheology#section2.2) | [traditions/quaker](traditions/quaker.md) | 2026-11-30 |
+| 7 | [St Andrews Encyclopaedia of Theology, Quaker Theology, 2.3.2](https://www.saet.ac.uk/Christianity/QuakerTheology#section2.3.2) | [traditions/quaker](traditions/quaker.md) | 2026-11-30 |
+| 7 | [St Andrews Encyclopaedia of Theology, Quaker Theology, 2.4](https://www.saet.ac.uk/Christianity/QuakerTheology#section2.4) | [traditions/quaker](traditions/quaker.md) | 2026-11-30 |
+| 7 | [St Andrews Encyclopaedia of Theology, Quaker Theology, 3.2](https://www.saet.ac.uk/Christianity/QuakerTheology#section3.2) | [general/worship](general/worship.md), [traditions/quaker](traditions/quaker.md) | 2026-11-30 |
+| 7 | [St Andrews Encyclopaedia of Theology, Quaker Theology, 3.3](https://www.saet.ac.uk/Christianity/QuakerTheology#section3.3) | [traditions/quaker](traditions/quaker.md) | 2026-11-30 |
+| 7 | [St Andrews Encyclopaedia of Theology, Quaker Theology, 3.4](https://www.saet.ac.uk/Christianity/QuakerTheology#section3.4) | [traditions/quaker](traditions/quaker.md) | 2026-11-30 |
+| 7 | [St Andrews Encyclopaedia of Theology, Quaker Theology, 4.2](https://www.saet.ac.uk/Christianity/QuakerTheology#section4.2) | [traditions/quaker](traditions/quaker.md) | 2026-11-30 |
+| 7 | [St Andrews Encyclopaedia of Theology, Quaker Theology, 4.3](https://www.saet.ac.uk/Christianity/QuakerTheology#section4.3) | [traditions/quaker](traditions/quaker.md) | 2026-11-30 |
+| 7 | [St Andrews Encyclopaedia of Theology, Quaker Theology, 4.4](https://www.saet.ac.uk/Christianity/QuakerTheology#section4.4) | [traditions/quaker](traditions/quaker.md) | 2026-11-30 |
+| 7 | [St Andrews Encyclopaedia of Theology, Quaker Theology, 4.5](https://www.saet.ac.uk/Christianity/QuakerTheology#section4.5) | [traditions/quaker](traditions/quaker.md) | 2026-11-30 |
 | 7 | [St Andrews Encyclopaedia of Theology, Queer Theology, 4.1: Troubling texts, queer negotiation of the 'texts of terror'](https://www.saet.ac.uk/Christianity/QueerTheology#section4.1) | [bible/old-testament/leviticus](bible/old-testament/leviticus.md) | 2026-11-24 |
 | 7 | [St Andrews Encyclopaedia of Theology, Queer Theology, 6.1: Same-sex marriage](https://www.saet.ac.uk/Christianity/QueerTheology#section6.1) | [general/family](general/family.md) | 2026-11-23 |
 | 7 | [St Andrews Encyclopaedia of Theology, Suffering, 3.1: Philosophical speculations and ecclesial responses](https://www.saet.ac.uk/Christianity/Suffering#section3.1) | [general/suffering](general/suffering.md) | 2026-11-23 |
@@ -1863,6 +1910,11 @@ Each counts as a source with score 7, and `python3 scripts/bible_refs.py check` 
 | 6 | [Evangelical Lutheran Church in America, Receive with Thanksgiving! A Congregational Study on Economic Life (2002)](https://cdn.elca.org/cdn/wp-content/uploads/Economic_LifeSS_Study_Guide.pdf) | [specific/workplace](specific/workplace/README.md) | 2026-11-25 |
 | 6 | [Fourth Century Christianity (Wisconsin Lutheran College), Ambrose, On Naboth](https://www.fourthcentury.com/ambrose-on-naboth/) | [bible/old-testament/1-kings](bible/old-testament/1-kings.md) | 2026-11-24 |
 | 6 | [Fourth Century Christianity (Wisconsin Lutheran College), Jerome's Preface to the Book of Tobit](https://www.fourthcentury.com/jeromes-preface-to-the-book-of-tobias-c-a-d-407/) | [bible/deuterocanon/tobit](bible/deuterocanon/tobit.md) | 2026-11-25 |
+| 6 | [Friends General Conference, About Quakers](https://www.fgcquaker.org/quakerism/) | [traditions/quaker](traditions/quaker.md) | 2026-11-30 |
+| 6 | [Friends United Meeting, Frequently Asked Questions](https://www.friendsunitedmeeting.org/about-friends/faqs) | [traditions/quaker](traditions/quaker.md) | 2026-11-30 |
+| 6 | [Friends World Committee for Consultation, Glossary of Quaker terms](https://fwcc.world/learn/glossary-of-quaker-terms/) | [traditions/quaker](traditions/quaker.md) | 2026-11-30 |
+| 6 | [Friends World Committee for Consultation, Quaker tradition & practice](https://fwcc.world/learn/quaker-tradition-practice/) | [traditions/quaker](traditions/quaker.md) | 2026-11-30 |
+| 6 | [Friends World Committee for Consultation, Section of the Americas, Explore](https://fwccamericas.org/explore) | [traditions/quaker](traditions/quaker.md) | 2026-11-30 |
 | 6 | [Galaxie Software, Michael J. Kruger, The Authenticity of 2 Peter (Journal of the Evangelical Theological Society 42:4, 1999, opening pages)](https://www.galaxie.com/article/jets42-4-04) | [bible/new-testament/2-peter](bible/new-testament/2-peter.md) | 2026-11-24 |
 | 6 | [Global Methodist Church, Our Beliefs & Governance](https://www.globalmethodist.org/our-beliefs---governance) | [traditions/methodist](traditions/methodist.md) | 2026-11-23 |
 | 6 | [Heritage of the Coptic Orthodox Church, Saturday of Light](https://copticheritage.org/17-saturday-of-light/) | [bible/deuterocanon/psalm-151](bible/deuterocanon/psalm-151.md) | 2026-11-25 |
@@ -2011,6 +2063,10 @@ Each counts as a source with score 7, and `python3 scripts/bible_refs.py check` 
 | 6 | [Pew Research Center, Spirit and Power: Glossary of Terms](https://www.pewresearch.org/religion/2006/10/05/spirit-and-power-a-10-country-survey-of-pentecostals2/) | [traditions/pentecostal](traditions/pentecostal.md) | 2026-11-23 |
 | 6 | [Premier Christianity, Dave Tomlinson: Bad Christian (interview, 2014)](https://www.premierchristianity.com/home/dave-tomlinson-bad-christian/2271.article) | [traditions/post-evangelical](traditions/post-evangelical.md) | 2026-11-30 |
 | 6 | [Presbyterian Church (U.S.A.), Presbyterian News Service, General Assembly adopts wide range of social justice issues (2012)](https://old.pcusa.org/news/2012/7/6/general-assembly-adopts-wide-range-social-justice-/) | [bible/old-testament/proverbs](bible/old-testament/proverbs.md) | 2026-11-24 |
+| 6 | [Quakers in Britain, How Quakers worship](https://www.quaker.org.uk/faith/our-faith/how-quakers-worship) | [traditions/quaker](traditions/quaker.md) | 2026-11-30 |
+| 6 | [Quakers in Britain, Our faith](https://www.quaker.org.uk/faith/our-faith) | [traditions/quaker](traditions/quaker.md) | 2026-11-30 |
+| 6 | [Quakers in Britain, Quaker groups](https://www.quaker.org.uk/our-organisation/book-of-meetings/quaker-groups) | [traditions/quaker](traditions/quaker.md) | 2026-11-30 |
+| 6 | [Quakers in Britain, The beginnings of Quakerism](https://www.quaker.org.uk/faith/our-history/the-beginnings-of-quakerism) | [traditions/quaker](traditions/quaker.md) | 2026-11-30 |
 | 6 | [Red Letter Christians, Our Mission & Story](https://redletterchristians.org/about-us/our-mission-our-story/) | [traditions/progressive](traditions/progressive.md) | 2026-11-30 |
 | 6 | [Reformed Church in America, Creeds and Confessions](https://www.rca.org/about/theology/creeds-and-confessions/) | [traditions/reformed](traditions/reformed.md) | 2026-11-23 |
 | 6 | [Renovaré, Dietrich Bonhoeffer, The Enemies (from Psalms: The Prayer Book of the Bible)](https://renovare.org/articles/the-enemies) | [bible/old-testament/psalms](bible/old-testament/psalms.md) | 2026-11-24 |
