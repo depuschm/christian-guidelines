@@ -22,6 +22,7 @@ This list follows the World Council of Churches' list of church families, which 
 - [The Eastern Orthodox churches](eastern-orthodox.md): Holy Tradition, the seven ecumenical councils, deification (theosis), the Divine Liturgy and the holy mysteries, icons, prayer and fasting.
 - [The Lutheran churches](lutheran.md): Scripture as rule and norm, justification by grace through faith, Word and sacraments, the Book of Concord and Luther's catechisms.
 - [The Methodist churches](methodist.md): the Wesleys' movement, Scripture with tradition, reason and experience, grace for all, holiness and Christian perfection, the General Rules and social holiness.
+- [The Moravian Church (Unitas Fratrum)](moravian.md): the Unity of the Brethren from Jan Hus's followers in 1457 and its renewal at Herrnhut in 1727, the Ground of the Unity, Christ at the centre, the Daily Texts and the prayer watch, the lovefeast, mission and unity, and bishops without dioceses.
 - [The Oriental Orthodox churches](oriental-orthodox.md): the Coptic, Syriac, Armenian, Ethiopian, Eritrean and Malankara churches, the first three councils, the one incarnate nature of Christ, the liturgy, fasting and monasticism.
 - [The Pentecostal and charismatic churches](pentecostal.md): the experience of the Holy Spirit, baptism in the Spirit and its gifts, divine healing, holiness and mission, and the charismatic renewal in older churches.
 - [The Reformed and Presbyterian churches](reformed.md): Scripture as the only rule of faith and life, the Reformed confessions and catechisms, God's sovereignty and grace, government by elders, and the church's public witness.
@@ -31,7 +32,7 @@ This list follows the World Council of Churches' list of church families, which 
 - [The Stone-Campbell churches](stone-campbell.md): the Churches of Christ, the Christian Churches and Churches of Christ, and the Christian Church (Disciples of Christ), the Bible without creeds, Christian unity, believers' baptism by immersion, the Lord's Supper every Sunday, and congregations led by elders.
 - [The United and uniting churches](united.md): churches formed by uniting Lutheran, Reformed and other traditions, such as the United churches in Germany, the Church of South India and the Uniting Church in Australia, their bases of union, the Leuenberg Agreement and church fellowship.
 
-Many other churches still need pages, including the Moravian Church, the Old Catholic churches, the Assyrian Church of the East, the Mar Thoma Church and the Holiness churches.
+Many other churches still need pages, including the Old Catholic churches, the Assyrian Church of the East, the Mar Thoma Church and the Holiness churches.
 
 ### Movements across the churches
 

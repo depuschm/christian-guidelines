@@ -8,9 +8,11 @@ When a page introduces an abbreviation that readers may not know, add a row here
 | --- | --- | --- |
 | ACT | ACT Alliance (Action by Churches Together), a global alliance of churches and church-related organisations working in humanitarian aid, development and advocacy | [Mission abroad and development](specific/missions/README.md) |
 | ADR | Architecture decision record: a short document that records one decision about this repository, with its reasons | [Decisions](docs/decisions/README.md) |
+| AIC | African-initiated, African instituted, African independent or African indigenous church: a church founded in Africa by Africans rather than by missions from outside | [The African-initiated churches](traditions/african-initiated.md) |
 | CHARIS | Catholic Charismatic Renewal International Service, the body the Holy See established to serve the charismatic renewal in the Catholic Church | [The Pentecostal and charismatic churches](traditions/pentecostal.md) |
 | CI | Continuous integration: the checks that run automatically on every change to this repository | [Contributing](CONTRIBUTING.md) |
 | CPCE | Communion of Protestant Churches in Europe, the fellowship of Lutheran, Reformed, United and other churches that declared church fellowship in the Leuenberg Agreement of 1973 | [The United and uniting churches](traditions/united.md) |
+| DRC | Democratic Republic of the Congo | [The African-initiated churches](traditions/african-initiated.md) |
 | EKD | Protestant Church in Germany (in German, Evangelische Kirche in Deutschland), a communion of 20 Lutheran, Reformed and United regional churches | [The United and uniting churches](traditions/united.md) |
 | ELCA | Evangelical Lutheran Church in America, a Lutheran church in the United States | [Justice and the poor](general/justice.md) |
 | ESV | English Standard Version (2001), a widely used evangelical translation of the Bible | [Decision 0009](docs/decisions/0009-quote-and-link-one-public-domain-translation.md) |
@@ -23,6 +25,7 @@ When a page introduces an abbreviation that readers may not know, add a row here
 | NIV | New International Version, the most widely used evangelical translation of the Bible | [The Bible](bible/README.md) |
 | NRSVUE | New Revised Standard Version Updated Edition (2021), an ecumenical scholarly translation of the Bible that includes the deuterocanon | [The Bible](bible/README.md) |
 | NSPCC | National Society for the Prevention of Cruelty to Children, a UK children's charity that runs a helpline for anyone worried about a child | [Safeguarding](specific/safeguarding/README.md) |
+| OAIC | Organization of African Instituted Churches, a fellowship of African-initiated churches founded in Cairo in 1978 | [The African-initiated churches](traditions/african-initiated.md) |
 | PCN | Progressive Christianity Network Britain, a network of local groups across Britain for Christians who call themselves progressive | [Progressive Christianity](traditions/progressive.md) |
 | SBL | Society of Biblical Literature, the largest scholarly society for the study of the Bible | [The Bible](bible/README.md) |
 | SBLGNT | SBL Greek New Testament, a free critical edition of the New Testament in Greek | [The Bible](bible/README.md) |
@@ -32,3 +35,4 @@ When a page introduces an abbreviation that readers may not know, add a row here
 | VELKD | United Evangelical Lutheran Church of Germany, the grouping of Lutheran regional churches within the Protestant Church in Germany (EKD) | [The United and uniting churches](traditions/united.md) |
 | WCC | World Council of Churches, a fellowship of churches whose Faith and Order Commission works towards agreement between them | [What the churches confess together](general/beliefs.md) |
 | WEBBE | World English Bible British Edition with Deuterocanon, the public domain translation that every Bible reference in these guidelines links to | [The Bible](bible/README.md) |
+| ZCC | Zion Christian Church, an African-initiated church in Southern Africa | [The African-initiated churches](traditions/african-initiated.md) |
