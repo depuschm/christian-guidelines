@@ -22,12 +22,18 @@ Each church page sets out a tradition's teaching, cites its own catechisms, conf
 - [The Baptist churches](baptist.md): Scripture as final authority, believers' baptism, the gathered local church and its freedom, the priesthood of all believers, and religious liberty.
 - [The Pentecostal and charismatic churches](pentecostal.md): the experience of the Holy Spirit, baptism in the Spirit and its gifts, divine healing, holiness and mission, and the charismatic renewal in older churches.
 - [The Anabaptist churches](anabaptist.md): the Mennonite, Amish, Hutterite and Brethren churches, believers' baptism, following Jesus, peace and nonresistance, truth without oaths, and mutual aid.
+- [The United and uniting churches](united.md): churches formed by uniting Lutheran, Reformed and other traditions, such as the United churches in Germany, the Church of South India and the Uniting Church in Australia, their bases of union, the Leuenberg Agreement and church fellowship.
 
-Many other churches still need pages, including the United and uniting churches, the many independent churches, the Seventh-day Adventists, the Quakers and the Churches of Christ.
+Many other churches still need pages, including the many independent churches, the Seventh-day Adventists, the Quakers and the Churches of Christ.
 
 ### Movements across the churches
 
-No movement has a page yet. The first are planned for the evangelical movement and post-evangelicalism, then progressive Christianity. The charismatic movement, which runs through many churches, is described for now on the page on [the Pentecostal and charismatic churches](pentecostal.md).
+These pages describe a tendency, not an organised church: they draw on scholarship and on the movement's own statements, and show how far it varies within itself.
+
+- [The evangelical movement](evangelical.md): the movement from the eighteenth-century revivals, its marks of conversion, activism, the Bible and the cross, its statements such as the Lausanne Covenant, and its range from Reformed to charismatic and from conservative to open.
+- [Post-evangelicalism](post-evangelical.md): a loose tendency of people who come from the evangelical movement and keep some of its convictions while leaving or reshaping its identity and institutions, and how it differs from ex-evangelicalism and progressive Christianity.
+
+Progressive Christianity is planned next. The charismatic movement, which runs through many churches, is described for now on the page on [the Pentecostal and charismatic churches](pentecostal.md).
 
 ## Adding a church tradition
 

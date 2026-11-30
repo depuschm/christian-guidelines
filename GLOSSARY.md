@@ -10,6 +10,8 @@ When a page introduces an abbreviation that readers may not know, add a row here
 | ADR | Architecture decision record: a short document that records one decision about this repository, with its reasons | [Decisions](docs/decisions/README.md) |
 | CHARIS | Catholic Charismatic Renewal International Service, the body the Holy See established to serve the charismatic renewal in the Catholic Church | [The Pentecostal and charismatic churches](traditions/pentecostal.md) |
 | CI | Continuous integration: the checks that run automatically on every change to this repository | [Contributing](CONTRIBUTING.md) |
+| CPCE | Communion of Protestant Churches in Europe, the fellowship of Lutheran, Reformed, United and other churches that declared church fellowship in the Leuenberg Agreement of 1973 | [The United and uniting churches](traditions/united.md) |
+| EKD | Protestant Church in Germany (in German, Evangelische Kirche in Deutschland), a communion of 20 Lutheran, Reformed and United regional churches | [The United and uniting churches](traditions/united.md) |
 | ELCA | Evangelical Lutheran Church in America, a Lutheran church in the United States | [Justice and the poor](general/justice.md) |
 | ESV | English Standard Version (2001), a widely used evangelical translation of the Bible | [Decision 0009](docs/decisions/0009-quote-and-link-one-public-domain-translation.md) |
 | GAFCON | Global Anglican Future Conference, a movement of Anglicans formed in 2008 around the Jerusalem Statement | [The Anglican churches](traditions/anglican.md) |
@@ -23,7 +25,9 @@ When a page introduces an abbreviation that readers may not know, add a row here
 | NSPCC | National Society for the Prevention of Cruelty to Children, a UK children's charity that runs a helpline for anyone worried about a child | [Safeguarding](specific/safeguarding/README.md) |
 | SBL | Society of Biblical Literature, the largest scholarly society for the study of the Bible | [The Bible](bible/README.md) |
 | SBLGNT | SBL Greek New Testament, a free critical edition of the New Testament in Greek | [The Bible](bible/README.md) |
-| URC | United Reformed Church, a church in the United Kingdom formed in 1972 from Presbyterian and Congregational churches | [The Reformed and Presbyterian churches](traditions/reformed.md) |
+| UEK | Union of Evangelical Churches, the grouping of United and other regional churches within the Protestant Church in Germany (EKD) | [The United and uniting churches](traditions/united.md) |
+| URC | United Reformed Church, a church in the United Kingdom formed in 1972 from Presbyterian and Congregational churches | [The United and uniting churches](traditions/united.md) |
 | USCCB | United States Conference of Catholic Bishops, publisher of the NABRE and its introductions to each book | [James](bible/new-testament/james.md) |
+| VELKD | United Evangelical Lutheran Church of Germany, the grouping of Lutheran regional churches within the Protestant Church in Germany (EKD) | [The United and uniting churches](traditions/united.md) |
 | WCC | World Council of Churches, a fellowship of churches whose Faith and Order Commission works towards agreement between them | [What the churches confess together](general/beliefs.md) |
 | WEBBE | World English Bible British Edition with Deuterocanon, the public domain translation that every Bible reference in these guidelines links to | [The Bible](bible/README.md) |
