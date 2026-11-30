@@ -395,6 +395,36 @@ def section(index, extra=()):
     return pages
 
 
+def grouped_section(index, heading):
+    """An index page, then its pages grouped by the ### subsections under its ## heading.
+
+    The church traditions index lists church families and movements across the churches under
+    separate ### subsections (ADR-0010), and the navigation keeps them apart in the same way. Pages
+    of the folder that no subsection links to come last, as in section().
+    """
+    text = (STAGE / index).read_text(encoding="utf-8")
+    part = text.split(f"\n## {heading}\n", 1)[1].split("\n## ", 1)[0]
+    pieces = re.split(r"^### (.+)$", part, flags=re.M)
+    items, grouped = [toml_string(index.as_posix())], {index}
+    for label, body in zip(pieces[1::2], pieces[2::2]):
+        pages = []
+        for target in re.findall(r"^- \[[^\]]+\]\(([^)#\s]+\.md)", body, re.M):
+            parts = []
+            for part in (index.parent / target).parts:
+                if part == ".." and parts:
+                    parts.pop()
+                elif part != ".":
+                    parts.append(part)
+            path = Path(*parts)
+            if path.parent == index.parent and (STAGE / path).exists() and path not in pages:
+                pages.append(path)
+        if pages:
+            items.append(nav_entry(label.strip(), pages))
+            grouped.update(pages)
+    items += [toml_string(p.as_posix()) for p in section(index) if p not in grouped]
+    return items
+
+
 def toml_string(value):
     return '"' + value.replace("\\", "\\\\").replace('"', '\\"') + '"'
 
@@ -419,7 +449,8 @@ def navigation():
         if folder.name == "README.md" and folder.parent.parts[:1] == ("specific",):
             domains.append(nav_entry(title(folder), section(folder)))
     entries.append(f'{{ "Areas of life" = [{", ".join([toml_string("specific/README.md")] + domains)}] }}')
-    entries.append(nav_entry("Churches", section(Path("traditions/README.md"))))
+    churches = grouped_section(Path("traditions/README.md"), "Church traditions")
+    entries.append(f'{{ "Churches" = [{", ".join(churches)}] }}')
     checklists = sorted(p.relative_to(STAGE) for p in (STAGE / "checklists").glob("*.md"))
     checklists.sort(key=lambda p: (p.stem != "general", p.stem))
     entries.append(nav_entry("Checklists", checklists))

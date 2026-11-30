@@ -17,12 +17,16 @@ This list follows the World Council of Churches' list of church families, which 
 - [The African-initiated churches](african-initiated.md): the many churches founded in Africa by Africans, such as the Kimbanguist Church, the Church of the Lord (Prayer Fellowship) Worldwide and the Zion Christian Church, the Holy Spirit and prophecy, prayer and healing, worship and community, and the Organization of African Instituted Churches.
 - [The Anabaptist churches](anabaptist.md): the Mennonite, Amish, Hutterite and Brethren churches, believers' baptism, following Jesus, peace and nonresistance, truth without oaths, and mutual aid.
 - [The Anglican churches](anglican.md): the Church of England and the Anglican Communion, Scripture, the creeds, the sacraments and the historic episcopate, the Book of Common Prayer and the Thirty-Nine Articles.
+- [The Assyrian Church of the East](assyrian.md): the ancient Church of the East of the Persian Empire, its Syriac tradition and missions across Asia, the first two councils, the Holy Qurbana and the Holy Leaven, and its dialogue with the Catholic Church.
 - [The Baptist churches](baptist.md): Scripture as final authority, believers' baptism, the gathered local church and its freedom, the priesthood of all believers, and religious liberty.
 - [The Catholic Church](catholic.md): Scripture and Tradition with the teaching office, the seven sacraments, Mary and the saints, grace and justification, and Catholic social teaching.
 - [The Eastern Orthodox churches](eastern-orthodox.md): Holy Tradition, the seven ecumenical councils, deification (theosis), the Divine Liturgy and the holy mysteries, icons, prayer and fasting.
+- [The Holiness churches](holiness.md): the churches of the nineteenth-century holiness movement, such as the Free Methodist Church, the Church of the Nazarene and the Wesleyan Church, grace for all, entire sanctification, women preachers, covenants for Christian living, and justice and mission.
 - [The Lutheran churches](lutheran.md): Scripture as rule and norm, justification by grace through faith, Word and sacraments, the Book of Concord and Luther's catechisms.
+- [The Mar Thoma Syrian Church](mar-thoma.md): a church of the St Thomas Christians of Kerala, reformed in the nineteenth century, oriental in worship and evangelical in principle, with bishops and lay councils, and in communion with the Church of South India and the Anglican churches.
 - [The Methodist churches](methodist.md): the Wesleys' movement, Scripture with tradition, reason and experience, grace for all, holiness and Christian perfection, the General Rules and social holiness.
 - [The Moravian Church (Unitas Fratrum)](moravian.md): the Unity of the Brethren from Jan Hus's followers in 1457 and its renewal at Herrnhut in 1727, the Ground of the Unity, Christ at the centre, the Daily Texts and the prayer watch, the lovefeast, mission and unity, and bishops without dioceses.
+- [The Old Catholic churches](old-catholic.md): the churches of the Union of Utrecht, from the Church of Utrecht and the churches that rejected the First Vatican Council, the Declaration of Utrecht, the faith of the undivided church, bishops and synods, and communion with the Anglican churches.
 - [The Oriental Orthodox churches](oriental-orthodox.md): the Coptic, Syriac, Armenian, Ethiopian, Eritrean and Malankara churches, the first three councils, the one incarnate nature of Christ, the liturgy, fasting and monasticism.
 - [The Pentecostal and charismatic churches](pentecostal.md): the experience of the Holy Spirit, baptism in the Spirit and its gifts, divine healing, holiness and mission, and the charismatic renewal in older churches.
 - [The Reformed and Presbyterian churches](reformed.md): Scripture as the only rule of faith and life, the Reformed confessions and catechisms, God's sovereignty and grace, government by elders, and the church's public witness.
@@ -32,7 +36,7 @@ This list follows the World Council of Churches' list of church families, which 
 - [The Stone-Campbell churches](stone-campbell.md): the Churches of Christ, the Christian Churches and Churches of Christ, and the Christian Church (Disciples of Christ), the Bible without creeds, Christian unity, believers' baptism by immersion, the Lord's Supper every Sunday, and congregations led by elders.
 - [The United and uniting churches](united.md): churches formed by uniting Lutheran, Reformed and other traditions, such as the United churches in Germany, the Church of South India and the Uniting Church in Australia, their bases of union, the Leuenberg Agreement and church fellowship.
 
-Many other churches still need pages, including the Old Catholic churches, the Assyrian Church of the East, the Mar Thoma Church and the Holiness churches.
+Every church family on the World Council of Churches' list now has a page; its evangelical churches are described on the page on [the evangelical movement](evangelical.md). Many other churches, such as the many independent and non-denominational churches, still need pages: suggest one by opening an issue.
 
 ### Movements across the churches
 
