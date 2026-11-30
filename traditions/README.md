@@ -14,6 +14,7 @@ Each church page sets out a tradition's teaching, cites its own catechisms, conf
 
 This list follows the World Council of Churches' list of church families, which brings together single worldwide churches, such as the Catholic Church and the Seventh-day Adventist Church, families of separate churches, such as the Lutheran and Baptist churches, and churches grouped by how they arose, such as the United and uniting churches and the African Instituted Churches ([World Council of Churches, Church families](https://www.oikoumene.org/church-families)). The pages are listed in alphabetical order.
 
+- [The African-initiated churches](african-initiated.md): the many churches founded in Africa by Africans, such as the Kimbanguist Church, the Church of the Lord (Prayer Fellowship) Worldwide and the Zion Christian Church, the Holy Spirit and prophecy, prayer and healing, worship and community, and the Organization of African Instituted Churches.
 - [The Anabaptist churches](anabaptist.md): the Mennonite, Amish, Hutterite and Brethren churches, believers' baptism, following Jesus, peace and nonresistance, truth without oaths, and mutual aid.
 - [The Anglican churches](anglican.md): the Church of England and the Anglican Communion, Scripture, the creeds, the sacraments and the historic episcopate, the Book of Common Prayer and the Thirty-Nine Articles.
 - [The Baptist churches](baptist.md): Scripture as final authority, believers' baptism, the gathered local church and its freedom, the priesthood of all believers, and religious liberty.
@@ -25,11 +26,12 @@ This list follows the World Council of Churches' list of church families, which 
 - [The Pentecostal and charismatic churches](pentecostal.md): the experience of the Holy Spirit, baptism in the Spirit and its gifts, divine healing, holiness and mission, and the charismatic renewal in older churches.
 - [The Reformed and Presbyterian churches](reformed.md): Scripture as the only rule of faith and life, the Reformed confessions and catechisms, God's sovereignty and grace, government by elders, and the church's public witness.
 - [The Religious Society of Friends (Quakers)](quaker.md): yearly meetings from George Fox's movement, unprogrammed and programmed worship, the Inward Light, Christ and Scripture, no outward sacraments, discernment in the meeting, and the testimonies to peace, truth, equality and simplicity.
+- [The Salvation Army](salvation-army.md): a church and a charity founded by William and Catherine Booth in 1865, its eleven doctrines, holiness, worship in the meeting and the mercy seat, no outward sacraments, soldiers and officers, women's ministry and social action.
 - [The Seventh-day Adventist Church](adventist.md): one world church from the Advent movement of the 1840s, the Bible as its only creed and the 28 Fundamental Beliefs, the seventh-day Sabbath, Christ's return, the gift of prophecy in Ellen G. White's ministry, and health and religious liberty.
 - [The Stone-Campbell churches](stone-campbell.md): the Churches of Christ, the Christian Churches and Churches of Christ, and the Christian Church (Disciples of Christ), the Bible without creeds, Christian unity, believers' baptism by immersion, the Lord's Supper every Sunday, and congregations led by elders.
 - [The United and uniting churches](united.md): churches formed by uniting Lutheran, Reformed and other traditions, such as the United churches in Germany, the Church of South India and the Uniting Church in Australia, their bases of union, the Leuenberg Agreement and church fellowship.
 
-Many other churches still need pages, including the Salvation Army, the Moravian Church and the many independent churches, such as the African-initiated churches.
+Many other churches still need pages, including the Moravian Church, the Old Catholic churches, the Assyrian Church of the East, the Mar Thoma Church and the Holiness churches.
 
 ### Movements across the churches
 
