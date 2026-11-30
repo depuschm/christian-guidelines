@@ -11,6 +11,8 @@ score,title,url,verified
 9,"Mennonite World Conference, Shared Convictions",https://mwc-cmm.org/en/shared-convictions/,2026-11-23
 9,"Orthodox Presbyterian Church, Westminster Confession of Faith",https://www.opc.org/wcf.html,2026-11-23
 9,"Orthodox Presbyterian Church, Westminster Larger Catechism",https://www.opc.org/lc.html,2026-11-23
+9,"Salvationist (The Salvation Army UK and Ireland), Our beliefs: The Doctrines of The Salvation Army",https://www.salvationist.org.uk/faith/our-beliefs,2026-11-30
+9,"Unitas Fratrum, The Ground of the Unity",https://www.unitasfratrum.org/about-unitas-fratrum/the-ground-of-the-unity,2026-11-30
 9,"Vatican, Catechism of the Catholic Church",https://www.vatican.va/archive/ENG0015/_INDEX.HTM,2026-11-23
 9,"Vatican, Second Vatican Council, Dei Verbum: Dogmatic Constitution on Divine Revelation",https://www.vatican.va/archive/hist_councils/ii_vatican_council/documents/vat-ii_const_19651118_dei-verbum_en.html,2026-11-23
 9,"Vatican, Second Vatican Council, Lumen gentium: Dogmatic Constitution on the Church",https://www.vatican.va/archive/hist_councils/ii_vatican_council/documents/vat-ii_const_19641121_lumen-gentium_en.html,2026-11-23
@@ -25,6 +27,7 @@ score,title,url,verified
 8,"BookOfConcord.org, The Augsburg Confession",https://bookofconcord.org/augsburg-confession/,2026-11-23
 8,"Britain Yearly Meeting, Quaker faith & practice (fifth edition)",https://qfp.quaker.org.uk/,2026-11-30
 8,"CHARIS, About CHARIS",https://www.charis.international/en/about-charis/,2026-11-23
+8,"Christ Apostolic Church, About Us: Our History and Tenets",https://cac-worldwide.org/home/about,2026-11-30
 8,"Christian Church (Disciples of Christ), The Design of the Christian Church (Disciples of Christ)",https://disciples.org/our-identity/the-design/,2026-11-30
 8,"Christian Reformed Church in North America, Belgic Confession",https://www.crcna.org/welcome/beliefs/confessions/belgic-confession,2026-11-23
 8,"Christian Reformed Church in North America, The Canons of Dort",https://www.crcna.org/welcome/beliefs/confessions/canons-dort,2026-11-23
@@ -44,6 +47,7 @@ score,title,url,verified
 8,"Disciples of Christ Historical Society, Thomas H. Olbricht, Churches of Christ (The Encyclopedia of the Stone-Campbell Movement)",https://discipleshistory.org/wiki/churches-of-christ/,2026-11-30
 8,"Disciples' Council on Christian Unity, Thomas Campbell, Declaration and Address; Barton W. Stone and others, Last Will and Testament of the Springfield Presbytery (Bethany Press, 1960, PDF)",https://www.disciplescuim.org/wp-content/uploads/2021/12/Campbell-Stone_Delaration-Last-Will_Bethany_1960.pdf,2026-11-30
 8,"Elim Pentecostal Church, Elim's Foundational Truths",https://www.elim.org.uk/Articles/417857/Our_Beliefs.aspx,2026-11-23
+8,"Encyclopedia.com, Edward H. McKinley, Salvation Army (Encyclopedia of Religion, 2nd edition)",https://www.encyclopedia.com/philosophy-and-religion/christianity/protestant-denominations/salvation-army,2026-11-30
 8,"Encyclopedia.com, Jonathan M. Butler, Ronald L. Numbers and Gary G. Land, Seventh-Day Adventism (Encyclopedia of Religion, 2nd edition)",https://www.encyclopedia.com/philosophy-and-religion/christianity/protestant-denominations/seventh-day-adventists,2026-11-30
 8,"English Language Liturgical Consultation, Sanctus and Benedictus",https://www.englishtexts.org/sanctus-and-benedictus,2026-11-24
 8,"English Language Liturgical Consultation, The Lord's Prayer",https://www.englishtexts.org/the-lords-prayer,2026-11-23
@@ -73,6 +77,7 @@ score,title,url,verified
 8,"ProgressiveChristianity.org, The Core Values of Progressive Christianity (2022)",https://progressivechristianity.org/the-core-values-of-progressive-christianity/,2026-11-30
 8,"Reformed Church in America, The Belhar Confession",https://www.rca.org/about/theology/creeds-and-confessions/the-belhar-confession/,2026-11-23
 8,"Religion Compass (Wiley), Kelsey Hanson Woodruff, Post-Evangelicalism, Ex-Evangelicalism, Progressive Evangelicalism (2026)",https://compass.onlinelibrary.wiley.com/doi/10.1111/rec3.70053,2026-11-30
+8,"Salvationist (The Salvation Army UK and Ireland), Membership: The Soldier's Covenant",https://www.salvationist.org.uk/faith/membership,2026-11-30
 8,"Southern Baptist Convention, The Baptist Faith and Message 2000",https://bfm.sbc.net/bfm2000/,2026-11-23
 8,"St Andrews Encyclopaedia of Theology, Aidan Hart, The Theology of the Icon",https://www.saet.ac.uk/Christianity/TheologyoftheIcon,2026-11-23
 8,"St Andrews Encyclopaedia of Theology, Anabaptist Theology (Jamie Pitts and Luis Tapia Rubio)",https://www.saet.ac.uk/Christianity/AnabaptistTheology,2026-11-23
@@ -108,13 +113,16 @@ score,title,url,verified
 8,"St Andrews Encyclopaedia of Theology, Suffering (Kelly M. Kapic)",https://www.saet.ac.uk/Christianity/Suffering,2026-11-23
 8,"St Andrews Encyclopaedia of Theology, The Theology of the Council of Nicaea (Rebecca Lyman)",https://www.saet.ac.uk/Christianity/TheTheologyoftheCouncilofNicaea,2026-11-23
 8,"St Andrews Encyclopaedia of Theology, Theo Andreou, Mary, the Mother of God, in the Eastern Orthodox Tradition",https://www.saet.ac.uk/Christianity/MaryintheEasternOrthodoxTradition,2026-11-23
+8,"St Andrews Encyclopaedia of Theology, Theology in Africa (David Ngong)",https://www.saet.ac.uk/Christianity/TheologyinAfrica,2026-11-30
 8,"St Andrews Encyclopaedia of Theology, William S. Morrow, Law in the Old Testament",https://www.saet.ac.uk/Christianity/LawintheOldTestament,2026-11-24
 8,"St Andrews Encyclopaedia of Theology, Witness and Evangelism (Mark R. Teasdale)",https://www.saet.ac.uk/Christianity/WitnessandEvangelism,2026-11-23
 8,"St Andrews Encyclopaedia of Theology, Wolfgang Vondey, Pentecostal Theology",https://www.saet.ac.uk/Christianity/PentecostalTheology,2026-11-23
 8,"Syriac Orthodox Patriarchate, Department of Syriac Studies, Second Agreed Statement of the Joint Commission of the Theological Dialogue between the Orthodox Church and the Oriental Orthodox Churches (Chambésy, 1990)",https://dss-syriacpatriarchate.org/second-agreed-statement-1990/?lang=en,2026-11-23
+8,"The Salvation Army International Headquarters, The Salvation Army Handbook of Doctrine (2010)",https://www.salvationist.org.uk/file-download/download/public/80896?download_files%5B0%5D=handbook-doctrine-2010.pdf,2026-11-30
 8,"The United Methodist Church, Book of Discipline, ¶105: Our Theological Task",https://www.umc.org/en/content/book-of-discipline-105-our-theological-task,2026-11-23
 8,"The United Methodist Church, Confession of Faith of the Evangelical United Brethren Church",https://www.umc.org/en/content/confession-of-faith,2026-11-23
 8,"The United Methodist Church, The Articles of Religion of the Methodist Church",https://www.umc.org/en/content/articles-of-religion,2026-11-23
+8,"Unitas Fratrum, Church Order of the Unitas Fratrum (Moravian Church) 2023 (Unity Synod, Cape Town, 2023, PDF)",https://www.ebu.de/fileadmin/media/unitaet/KO/Church_Order_2023_single_pages.pdf,2026-11-30
 8,"United Church of Canada, The Basis of Union (The Manual, 2024)",https://united-church.ca/sites/default/files/2024-05/united-church-basis-of-union.pdf,2026-11-30
 8,"United Reformed Church, The Basis of Union (The Manual, Section A)",https://urc.org.uk/wp-content/uploads/2022/08/The-Basis-of-the-Union.pdf,2026-11-30
 8,"United States Conference of Catholic Bishops, Charter for the Protection of Children and Young People (Revised June 2026)",https://www.usccb.org/resources/2026.07%20Charter-rev%20-%20for%20web.pdf,2026-11-25
@@ -161,6 +169,7 @@ score,title,url,verified
 8,"Vatican, Second Vatican Council, Unitatis redintegratio: Decree on Ecumenism",https://www.vatican.va/archive/hist_councils/ii_vatican_council/documents/vat-ii_decree_19641121_unitatis-redintegratio_en.html,2026-11-23
 8,"World Council of Churches, A Treasure in Earthen Vessels: An Instrument for an Ecumenical Reflection on Hermeneutics (Faith and Order Paper No. 182)",https://www.oikoumene.org/resources/documents/a-treasure-in-earthen-vessels-an-instrument-for-an-ecumenical-reflection-on-hermeneutics,2026-11-23
 8,"World Council of Churches, Confessing the One Faith (Faith and Order Paper 153)",https://archive.org/details/wccfops2.160,2026-11-23
+8,"World Council of Churches, John S. Pobee, African Instituted (Independent) Churches (Dictionary of the Ecumenical Movement, 2002)",https://www.oikoumene.org/item-3,2026-11-30
 8,"World Council of Churches, Statement on the Way of Just Peace (10th Assembly, 2013)",https://www.oikoumene.org/resources/documents/statement-on-the-way-of-just-peace,2026-11-23
 8,"World Council of Churches, Towards Common Witness (1997)",https://www.oikoumene.org/resources/documents/towards-common-witness,2026-11-23
 8,"World Evangelical Alliance, Statement of Faith",https://worldea.org/who-we-are/statement-of-faith/,2026-11-30
@@ -420,6 +429,7 @@ score,title,url,verified
 7,"Catholic Education Service, Admissions",https://www.catholiceducation.org.uk/resources/admissions,2026-11-25
 7,"CHARIS Doctrinal Commission, Is the Gift of Tongues for Everyone?",https://www.charis.international/en/is-the-gift-of-tongues-for-everyone/,2026-11-23
 7,"CHARIS, Baptism in the Holy Spirit",https://www.charis.international/en/baptism-holy-spirit/,2026-11-23
+7,"Christ Apostolic Church, About Us (home page)",https://cac-worldwide.org/,2026-11-30
 7,"Christian Church (Disciples of Christ), Communion and Baptism",https://disciples.org/our-identity/communion-and-baptism/,2026-11-30
 7,"Christian Church (Disciples of Christ), Ecumenical Partners",https://disciples.org/our-identity/ecumenical-partners-in-ministry/,2026-11-30
 7,"Christian Church (Disciples of Christ), GA-2517: Adopted Amendments to the Design (2025, PDF)",https://cdn.disciples.org/wp-content/uploads/2025/08/12154122/GA-2517-Adopted-Amendments-to-the-Design.pdf,2026-11-30
@@ -535,6 +545,14 @@ score,title,url,verified
 7,"Deutsche Bibelgesellschaft, WiBiLex, Tobias Nicklas, Tobit / Tobitbuch",https://www.die-bibel.de/ressourcen/wibilex/altes-testament/tobit-tobitbuch,2026-11-25
 7,"Diacronia, Ştefan Munteanu, Canoniques, non-canoniques ou bons à lire ? La réception des livres « deutérocanoniques » de la Septante dans l'Église orthodoxe",https://www.diacronia.ro/ro/indexing/details/A25808/pdf,2026-11-23
 7,"Dicastery for Promoting Integral Human Development, Pontifical Council for Pastoral Assistance to Health Care Workers, New Charter for Health Care Workers",https://www.humandevelopment.va/content/dam/sviluppoumano/pubblicazioni-documenti/documenti/nuova-carta-degli-operatori-sanitari/Nuova-Carta-Operati-Sanitar---EN.pdf,2026-11-25
+7,"Dictionary of African Christian Biography, Babalola, Joseph Ayodele (B) (Norbert C. Brockman)",https://dacb.org/stories/nigeria/babalola1-joseph/,2026-11-30
+7,"Dictionary of African Christian Biography, Harris, William Wadé (B) (Norbert C. Brockman)",https://dacb.org/stories/liberia/harris1-william/,2026-11-30
+7,"Dictionary of African Christian Biography, Kimbangu, Simon (B) (Norbert C. Brockman)",https://dacb.org/stories/democratic-republic-of-congo/kimbangu1-simon/,2026-11-30
+7,"Dictionary of African Christian Biography, Kimbangu, Simon (E) (Sabakinu Kivilu)",https://dacb.org/stories/democratic-republic-of-congo/kimbangu4-simon/,2026-11-30
+7,"Dictionary of African Christian Biography, Kimbangu, Simon (F) (Jean-Claude Loba Mkole)",https://dacb.org/stories/democratic-republic-of-congo/kimbangu6-simon/,2026-11-30
+7,"Dictionary of African Christian Biography, Oshitelu, Josiah Olunowo (A) (Norbert C. Brockman)",https://dacb.org/stories/nigeria/oshitelu1-josiah/,2026-11-30
+7,"Dictionary of African Christian Biography, Shembe, Isaiah Mdliwamafa (A) (Irving Hexham)",https://dacb.org/stories/southafrica/shembe2-isaiah/,2026-11-30
+7,"Dictionary of African Christian Biography, Sort by Tradition: Independent",https://dacb.org/sort/stories/tradition-sort2/,2026-11-30
 7,"Disciples of Christ Historical Society, A Brief History of the Stone-Campbell Tradition",https://discipleshistory.org/history/,2026-11-30
 7,"Disciples' Council on Christian Unity, The Stone-Campbell Dialogue (PDF)",https://www.disciplescuim.org/wp-content/uploads/2015/10/StoneCampbell_Brochure.pdf,2026-11-30
 7,"Ecumenical Patriarchate, Patriarchal and Synodal Tomos for the Bestowal of the Ecclesiastical Status of Autocephaly to the Orthodox Church in Ukraine",https://ec-patr.org/en/14/01/00/00/patriarchal-and-synodal-tomos-for-the-bestowal-of/,2026-11-23
@@ -554,6 +572,7 @@ score,title,url,verified
 7,"Evangelical Church in Germany, Short history",https://www.ekd.de/en/Short-history-267.htm,2026-11-30
 7,"Evangelical Church in Germany, The Barmen Declaration (history)",https://www.ekd.de/en/The-Barmen-Declaration-133.htm,2026-11-23
 7,"Evangelical Friends Church International, Home",https://efc-international.org/,2026-11-30
+7,"Evangelical Lutheran Church in America, Ecumenical and Inter-Religious Relations",https://www.elca.org/about-the-elca/who-we-are/beliefs/eir,2026-11-30
 7,"Evangelical Lutheran Church in America, Our Calling in Education (social statement, 2007)",https://cdn.elca.org/cdn/wp-content/uploads/EducationSS.pdf,2026-11-25
 7,"Evangelical Lutheran Church in America, Principles for Worship (2002)",https://elcamediaresources.blob.core.windows.net/cdn/wp-content/uploads/Principles_for_Worship.pdf,2026-11-25
 7,"Evangelical Lutheran Church in America, Sufficient, Sustainable Livelihood for All (social statement on economic life, 1999)",https://cdn.elca.org/cdn/wp-content/uploads/Economic_LifeSS.pdf,2026-11-25
@@ -665,6 +684,27 @@ score,title,url,verified
 7,"Methodist Church in Britain, The Covenant Service",https://www.methodist.org.uk/about/what-is-distinctive-about-methodism/the-covenant-service/,2026-11-23
 7,"Methodist Church in Britain, The Methodist quadrilateral",https://www.methodist.org.uk/about/what-is-distinctive-about-methodism/the-methodist-quadrilateral/,2026-11-23
 7,"Methodist Church in Britain, What is distinctive about Methodism?",https://www.methodist.org.uk/about/what-is-distinctive-about-methodism/,2026-11-23
+7,"Moravian Church in America, A Brief History of the Moravian Church",https://www.moravian.org/2018/07/a-brief-history-of-the-moravian-church/,2026-11-30
+7,"Moravian Church in America, A Brief History of the Moravian Daily Texts",https://www.moravian.org/2018/07/a-brief-history-of-the-moravian-daily-texts/,2026-11-30
+7,"Moravian Church in America, About the Moravian Church in America",https://www.moravian.org/2019/07/about-the-moravian-church-in-america/,2026-11-30
+7,"Moravian Church in America, August 13th: The spiritual birthday of the Moravian Church",https://www.moravian.org/2020/08/august-13th-the-spiritual-birthday-of-the-moravian-church/,2026-11-30
+7,"Moravian Church in America, Message to the Unitas Fratrum from the Unity Board (2024)",https://www.moravian.org/2024/10/message-to-the-unitas-fratrum-from-the-unity-board/,2026-11-30
+7,"Moravian Church in America, Moravian Church introduces a new catechism",https://www.moravian.org/2021/02/moravian-church-introduces-a-new-catechism/,2026-11-30
+7,"Moravian Church in America, Orders of the Moravian Ministry",https://www.moravian.org/2018/07/orders-of-the-moravian-ministry/,2026-11-30
+7,"Moravian Church in America, Studying Moravian Doctrine: Moravian Covenant for Christian Living (The Moravian Magazine, 2015, PDF)",https://www.moravian.org/wp-content/uploads/sites/2/2020/05/Studying-Moravian-Doctrine-MCCLs.pdf,2026-11-30
+7,"Moravian Church in America, The Easter Morning Liturgy: A Moravian profession of faith",https://www.moravian.org/2021/04/the-easter-morning-liturgy-a-moravian-profession-of-faith/,2026-11-30
+7,"Moravian Church in America, The Lovefeast",https://www.moravian.org/2018/11/the-lovefeast/,2026-11-30
+7,"Moravian Church in America, The Moravian Catechism (2020, PDF)",https://www.moravian.org/wp-content/uploads/2021/03/2020-Final-Approved-Catechism-for-posting.pdf,2026-11-30
+7,"Moravian Church in America, The Sacrament of Baptism",https://www.moravian.org/2018/06/the-sacrament-of-baptism/,2026-11-30
+7,"Moravian Church in America, The Sacrament of Holy Communion",https://www.moravian.org/2018/06/the-sacrament-of-holy-communion/,2026-11-30
+7,"Moravian Church in America, UCOT Statement on the Core Values of the Unitas Fratrum (Unity Committee on Theology, 2011)",https://www.moravian.org/2026/03/ucot-statement-on-the-core-values-of-the-unitas-fratrum/,2026-11-30
+7,"Moravian Church, British Province, Moravian Daily Watchwords",https://www.moravian.org.uk/daily-watchwords/what-are-the-daily-watchwords,2026-11-30
+7,"Moravian Church, British Province, Moravian Worship and Customs",https://www.moravian.org.uk/moravian/moravian-worship-customs/worship,2026-11-30
+7,"Moravian Church, British Province, Moravian Worship and Customs at Easter",https://www.moravian.org.uk/moravian/moravian-worship-customs/easter,2026-11-30
+7,"Moravian Church, British Province, Statements adopted by the Moravian Church",https://www.moravian.org.uk/areas-of-action/statements-adopted-by-the-moravian-church,2026-11-30
+7,"Moravian Church, British Province, The History of the Moravian Church",https://www.moravian.org.uk/moravian/moravian-church-history,2026-11-30
+7,"Moravian Church, Eastern West Indies Province, Statement on Homosexuality (2014)",https://moravians.net/en/news/31-latest/329-statement-on-homosexuality,2026-11-30
+7,"Moravian Church, European Continental Province, A Message from the Provincial Board (Keti Koti declaration, 2013, PDF)",https://www.ebu.de/fileadmin/media/Dokumente/Keti_Koti/Keti_Koti_-_Declaration_of_the_Provincial_Board_en-US.pdf,2026-11-30
 7,"Mother See of Holy Etchmiadzin, Armenian Apostolic Holy Church: Overview",https://www.armenianchurch.org/en/Overview,2026-11-23
 7,"Mother See of Holy Etchmiadzin, Divine Liturgy",https://www.armenianchurch.org/en/holy-liturgy/,2026-11-23
 7,"National Association of Evangelicals, For the Health of the Nation: An Evangelical Call to Civic Responsibility",https://www.nae.org/for-the-health-of-the-nation/,2026-11-25
@@ -767,6 +807,7 @@ score,title,url,verified
 7,"Open Yale Courses, Christine Hayes, Introduction to the Old Testament, Lecture 24: Alternative Visions: Esther, Ruth, and Jonah",https://oyc.yale.edu/religious-studies/rlst-145/lecture-24,2026-11-24
 7,"Open Yale Courses, Christine Hayes, Introduction to the Old Testament, Lecture 9: The Priestly Legacy: Cult and Sacrifice, Purity and Holiness in Leviticus and Numbers",https://oyc.yale.edu/religious-studies/rlst-145/lecture-9,2026-11-24
 7,"Open Yale Courses, Dale B. Martin, Introduction to the New Testament History and Literature (RLST 152)",https://oyc.yale.edu/religious-studies/rlst-152,2026-11-23
+7,"Organization of African Instituted Churches, Mission and vision",https://oaic.org/newsite/,2026-11-30
 7,"Orion Center for the Study of the Dead Sea Scrolls, Menahem Haran, The Two Text-Forms of Psalm 151 (Tarbiz, 1985), abstract",https://orion-bibliography.huji.ac.il/node/70568,2026-11-25
 7,"Orthodox Church in America, 7 Holy Maccabee Martyrs",https://www.oca.org/saints/lives/2026/08/01/102162-7-holy-maccabee-martyrs,2026-11-25
 7,"Orthodox Church in America, Ecumenical Patriarch marks the ecclesiastical new year with a statement on the environment (2010)",https://www.oca.org/News/archived/ecumenical-patriarch-marks-the-ecclesiastical-new-year-with-a-statement-on-,2026-11-23
@@ -886,7 +927,11 @@ score,title,url,verified
 7,"Russian Orthodox Church, Department for External Church Relations, Bases of the Social Concept, VI: Labour and its fruits",https://old.mospat.ru/en/documents/social-concepts/vi/,2026-11-25
 7,"Russian Orthodox Church, Department for External Church Relations, Bases of the Social Concept, XII: Problems of bioethics",https://old.mospat.ru/en/documents/social-concepts/xii/,2026-11-23
 7,"Russian Orthodox Church, Department for External Church Relations, Bases of the Social Concept, XV: Church and mass media",https://old.mospat.ru/en/documents/social-concepts/xv/,2026-11-25
+7,"Salvationist (The Salvation Army UK and Ireland), Our vision and mission",https://www.salvationist.org.uk/faith/our-vision-and-mission,2026-11-30
+7,"Salvationist (The Salvation Army UK and Ireland), Positional statements",https://www.salvationist.org.uk/faith/social-justice-peacemaking/positional-statements,2026-11-30
+7,"Salvationist (The Salvation Army), International Positional Statement: Modern Slavery and Human Trafficking",https://www.salvationist.org.uk/faith/social-justice-peacemaking/positional-statements/modern-slavery-and-human-trafficking,2026-11-30
 7,"Salvationist, Holy Communion explained",https://www.salvationist.org.uk/articles/holy-communion-explained,2026-11-30
+7,"Salvationist.ca (The Salvation Army Canada and Bermuda), Gender Equity",https://salvationist.ca/gender-equity/about-us/,2026-11-30
 7,"Samaritans, Contact a Samaritan",https://www.samaritans.org/how-we-can-help/contact-samaritan/,2026-11-25
 7,"Sefaria, Amos",https://www.sefaria.org/Amos,2026-11-24
 7,"Sefaria, Bava Batra 14b:11 (the order of the Writings)",https://www.sefaria.org/Bava_Batra.14b.11,2026-11-24
@@ -1016,6 +1061,7 @@ score,title,url,verified
 7,"St Andrews Encyclopaedia of Theology, Darrell L. Bock, Dispensationalism, 1.3: Themes of dispensationalism",https://www.saet.ac.uk/Christianity/Dispensationalism#section1.3,2026-11-24
 7,"St Andrews Encyclopaedia of Theology, Darrell L. Bock, Dispensationalism, 5.1: Non-dispensational critiques and reactions to the core model",https://www.saet.ac.uk/Christianity/Dispensationalism#section5.1,2026-11-24
 7,"St Andrews Encyclopaedia of Theology, Dries Bosschaert, History of the Second Vatican Council, 6: Receptions of Vatican II",https://www.saet.ac.uk/Christianity/VaticanII#section6,2026-11-23
+7,"St Andrews Encyclopaedia of Theology, Ecumenism and Church Relations, 1: Introduction",https://www.saet.ac.uk/Christianity/EcumenismandChurchRelations#section1,2026-11-30
 7,"St Andrews Encyclopaedia of Theology, Ecumenism and Church Relations, 3.1: Examples of dialogues resulting in united and uniting churches",https://www.saet.ac.uk/Christianity/EcumenismandChurchRelations#section3.1,2026-11-30
 7,"St Andrews Encyclopaedia of Theology, Ecumenism and Church Relations, 3.2: Examples of full communion agreements",https://www.saet.ac.uk/Christianity/EcumenismandChurchRelations#section3.2,2026-11-30
 7,"St Andrews Encyclopaedia of Theology, Evangelical Theology, 1.1: Disciplinary approaches",https://www.saet.ac.uk/Christianity/EvangelicalTheology#section1.1,2026-11-30
@@ -1096,6 +1142,8 @@ score,title,url,verified
 7,"St Andrews Encyclopaedia of Theology, The Theology of the Icon, 3.2: The Second Commandment",https://www.saet.ac.uk/Christianity/TheologyoftheIcon#section3.2,2026-11-24
 7,"St Andrews Encyclopaedia of Theology, Theo Andreou, Mary, the Mother of God, in the Eastern Orthodox Tradition, 1.1: The New Testament",https://www.saet.ac.uk/Christianity/MaryintheEasternOrthodoxTradition#section1.1,2026-11-24
 7,"St Andrews Encyclopaedia of Theology, Theo Andreou, Mary, the Mother of God, in the Eastern Orthodox Tradition, 1.4",https://www.saet.ac.uk/Christianity/MaryintheEasternOrthodoxTradition#section1.4,2026-11-24
+7,"St Andrews Encyclopaedia of Theology, Theology in Africa, 2: Types of Christian theology in Africa",https://www.saet.ac.uk/Christianity/TheologyinAfrica#section2,2026-11-30
+7,"St Andrews Encyclopaedia of Theology, Theology in Africa, 3.3: Theology and African cultures",https://www.saet.ac.uk/Christianity/TheologyinAfrica#section3.3,2026-11-30
 7,"St Andrews Encyclopaedia of Theology, William S. Morrow, Law in the Old Testament, 7.1: Divine presence",https://www.saet.ac.uk/Christianity/LawintheOldTestament#section7.1,2026-11-24
 7,"St Andrews Encyclopaedia of Theology, William S. Morrow, Law in the Old Testament, 7.2: Holiness",https://www.saet.ac.uk/Christianity/LawintheOldTestament#section7.2,2026-11-24
 7,"St Andrews Encyclopaedia of Theology, William S. Morrow, Law in the Old Testament, 7: Law in Deuteronomy",https://www.saet.ac.uk/Christianity/LawintheOldTestament#section7,2026-11-24
@@ -1104,13 +1152,32 @@ score,title,url,verified
 7,"Stanford University, The Martin Luther King, Jr. Research and Education Institute, I Have a Dream",https://kinginstitute.stanford.edu/i-have-dream,2026-11-24
 7,"Syriac Orthodox Patriarchate of Antioch, History",https://syriacpatriarchate.org/history/,2026-11-23
 7,"Tearfund, Content Gathering, Storage and Use Policy (2025)",https://learn.tearfund.org/-/media/learn/policies/2025-tearfund-policy-content-gathering-en.pdf,2026-11-25
+7,"The Encyclopedia of Greater Philadelphia, Martha K. Robinson, Moravians",https://philadelphiaencyclopedia.org/essays/moravians/,2026-11-30
 7,"The Episcopal Church, LGBTQ+ in the Church",https://www.episcopalchurch.org/who-we-are/ministries/gender-justice/lgbtq-in-the-church/,2026-11-23
+7,"The Episcopal Church, Moravian Church in America (Northern and Southern Provinces)",https://www.episcopalchurch.org/who-we-are/ministries/ecumenical-and-interreligious-relations/moravian-church-northern-and-southern-provinces/,2026-11-30
 7,"The Lambeth Conference, What is the Anglican Communion?",https://www.lambethconference.org/about/what-is-the-anglican-communion/,2026-11-23
+7,"The Salvation Army International Headquarters, Robert Street, Called to Be God's People",https://salvationist.ca/files/salvationarmy/spiritual-life/AboutMeSection/called_to_be_gods_people.pdf,2026-11-30
+7,"The Salvation Army New Zealand, Fiji, Tonga and Samoa, International leadership",https://www.salvationarmy.org.nz/about-us/leadership-and-structure/international-leadership/,2026-11-30
+7,"The Salvation Army New Zealand, Fiji, Tonga and Samoa, Positional statement: Family",https://www.salvationarmy.org.nz/research-policy/positional-statements/family/,2026-11-30
+7,"The Salvation Army New Zealand, Fiji, Tonga and Samoa, Structure, symbols and terminology",https://www.salvationarmy.org.nz/about-us/leadership-and-structure/structure-symbols-and-terminology/,2026-11-30
+7,"The Salvation Army UK and Ireland, Being a Salvationist",https://www.salvationarmy.org.uk/being-salvationist,2026-11-30
+7,"The Salvation Army UK and Ireland, Ecumenical",https://www.salvationarmy.org.uk/our-faith/ecumenical,2026-11-30
+7,"The Salvation Army UK and Ireland, Exploring The Salvation Army's God-given identity: Findings of the Identity Task Force",https://www.salvationist.org.uk/sites/salvationists/files/resources/2022-05/Findings-of-Identity-Task-Force.pdf,2026-11-30
+7,"The Salvation Army UK and Ireland, Faith and worship",https://www.salvationarmy.org.uk/our-faith/faith-and-worship,2026-11-30
+7,"The Salvation Army UK and Ireland, International Heritage Centre: Catherine Booth",https://www.salvationarmy.org.uk/about-us/international-heritage-centre/virtual-heritage-centre/people/catherine-booth,2026-11-30
+7,"The Salvation Army UK and Ireland, Our history",https://www.salvationarmy.org.uk/about-us/our-history,2026-11-30
+7,"The Salvation Army UK and Ireland, The Salvation Army in relation to the Church, the State and Civil Society",https://www.salvationist.org.uk/sites/salvationists/files/resources/2020-05/the_salvation_army_in_relation_to_the_church.pdf,2026-11-30
+7,"The Salvation Army USA, Our history",https://www.salvationarmyusa.org/about-us/our-history/,2026-11-30
+7,"The Salvation Army, International Positional Statement: Gambling (2012)",https://www.salvationist.org.uk/sites/salvationists/files/resources/2022-04/Gambling%20PS.pdf,2026-11-30
+7,"The Salvation Army, International Positional Statement: Sexism (2019)",https://www.salvationist.org.uk/sites/salvationists/files/resources/2022-04/Sexism%20PS.pdf,2026-11-30
 7,"The United Methodist Church, Book of Discipline 2016, Distinctive Wesleyan Emphases",https://www.umc.org/en/content/distinctive-wesleyan-emphases,2026-11-23
 7,"The United Methodist Church, Social Principles: The Political Community",https://www.umc.org/en/content/social-principles-the-political-community,2026-11-25
 7,"The United Methodist Church, Social Principles: The Social Community",https://www.umc.org/en/content/social-principles-the-social-community,2026-11-25
 7,"The United Methodist Church, The General Rules of the Methodist Church",https://www.umc.org/en/content/the-general-rules-of-the-methodist-church,2026-11-23
 7,"UM News, Historic assembly sets United Methodists on new path",https://www.umnews.org/en/news/historic-assembly-sets-united-methodists-on-new-path,2026-11-23
+7,"Unitas Fratrum, Our Origin and Growth",https://www.unitasfratrum.org/about-unitas-fratrum/our-origin-growth,2026-11-30
+7,"Unitas Fratrum, The Vocation of the Unitas Fratrum",https://www.unitasfratrum.org/about-unitas-fratrum/the-vocation-of-the-unitas-fratrum,2026-11-30
+7,"Unitas Fratrum, The Witness of the Unitas Fratrum",https://www.unitasfratrum.org/about-unitas-fratrum/the-witness-of-the-unitas-fratrum,2026-11-30
 7,"United Church of Canada, General Council, Medical Assistance in Dying, 2020 Statement",https://generalcouncil.ca/media/660/download,2026-11-25
 7,"United Church of Canada, History of The United Church of Canada",https://united-church.ca/community-and-faith/welcome-united-church-canada/history-united-church-canada,2026-11-30
 7,"United Church of Christ, Constitution of the United Church of Christ",https://www.new.uccfiles.com/pdf/UCC_Constitution.pdf,2026-11-30
@@ -1441,7 +1508,9 @@ score,title,url,verified
 7,"World Council of Churches, Armenian Apostolic Church (Holy See of Cilicia)",https://www.oikoumene.org/member-churches/armenian-apostolic-church-holy-see-of-cilicia,2026-11-23
 7,"World Council of Churches, Armenian Apostolic Church (Mother See of Holy Etchmiadzin)",https://www.oikoumene.org/member-churches/armenian-apostolic-church-mother-see-of-holy-etchmiadzin,2026-11-23
 7,"World Council of Churches, Church families",https://www.oikoumene.org/church-families,2026-11-23
+7,"World Council of Churches, Church families: African Instituted churches",https://www.oikoumene.org/church-families/african-instituted-churches,2026-11-30
 7,"World Council of Churches, Church families: Disciples of Christ / Churches of Christ",https://www.oikoumene.org/church-families/disciples-of-christ/churches-of-christ,2026-11-30
+7,"World Council of Churches, Church families: Moravian and Historic Peace Churches",https://www.oikoumene.org/church-families/moravian-and-historic-peace-churches,2026-11-30
 7,"World Council of Churches, Coptic Orthodox Church",https://www.oikoumene.org/member-churches/coptic-orthodox-church,2026-11-23
 7,"World Council of Churches, Disciples Ecumenical Consultative Council",https://www.oikoumene.org/organization/disciples-ecumenical-consultative-council,2026-11-30
 7,"World Council of Churches, Eritrean Orthodox Tewahedo Church",https://www.oikoumene.org/member-churches/eritrean-orthodox-tewahedo-church,2026-11-23
@@ -1449,16 +1518,24 @@ score,title,url,verified
 7,"World Council of Churches, Going the Second Mile: A message of the 8th consultation of United and Uniting Churches, Johannesburg 2008",https://www.oikoumene.org/resources/documents/a-message-of-the-8th-consultation-of-united-and-uniting-churches-johannesburg-2008,2026-11-30
 7,"World Council of Churches, Living in Tents: A Message of the 9th Consultation of United and Uniting Churches, Chennai 2015",https://www.oikoumene.org/resources/documents/a-message-of-the-9th-consultation-of-united-and-uniting-churches-chennai-2015,2026-11-30
 7,"World Council of Churches, Malankara Orthodox Syrian Church",https://www.oikoumene.org/member-churches/malankara-orthodox-syrian-church,2026-11-23
+7,"World Council of Churches, Member churches: African Israel Nineveh Church",https://www.oikoumene.org/member-churches/african-israel-nineveh-church,2026-11-30
 7,"World Council of Churches, Member churches: Christian Church (Disciples of Christ) in the United States",https://www.oikoumene.org/member-churches/christian-church-disciples-of-christ-in-the-united-states,2026-11-30
+7,"World Council of Churches, Member churches: Church of Christ - Harris Mission (Harrist Church)",https://www.oikoumene.org/member-churches/church-of-christ-harris-mission-harrist-church,2026-11-30
 7,"World Council of Churches, Member churches: Church of Christ in Congo - Community of Disciples of Christ in Congo",https://www.oikoumene.org/member-churches/church-of-christ-in-congo-community-of-disciples-of-christ-in-congo,2026-11-30
 7,"World Council of Churches, Member churches: Church of North India",https://www.oikoumene.org/member-churches/church-of-north-india,2026-11-30
 7,"World Council of Churches, Member churches: Church of South India",https://www.oikoumene.org/member-churches/church-of-south-india,2026-11-30
 7,"World Council of Churches, Member churches: Churches of Christ in Australia",https://www.oikoumene.org/member-churches/churches-of-christ-in-australia,2026-11-30
+7,"World Council of Churches, Member churches: Council of African Instituted Churches of Southern Africa",https://www.oikoumene.org/member-churches/council-of-african-instituted-churches-of-southern-africa,2026-11-30
 7,"World Council of Churches, Member churches: Protestant Church in the Netherlands",https://www.oikoumene.org/member-churches/protestant-church-in-the-netherlands,2026-11-30
+7,"World Council of Churches, Member churches: The Church of the Lord (Prayer Fellowship) Worldwide",https://www.oikoumene.org/member-churches/the-church-of-the-lord-prayer-fellowship-worldwide,2026-11-30
 7,"World Council of Churches, Member churches: United Church of Canada",https://www.oikoumene.org/member-churches/united-church-of-canada,2026-11-30
 7,"World Council of Churches, Member churches: United Church of Christ",https://www.oikoumene.org/member-churches/united-church-of-christ,2026-11-30
 7,"World Council of Churches, Member churches: United Reformed Church",https://www.oikoumene.org/member-churches/united-reformed-church,2026-11-30
 7,"World Council of Churches, Member churches: Uniting Church in Australia",https://www.oikoumene.org/member-churches/uniting-church-in-australia,2026-11-30
+7,"World Council of Churches, Moravian Church in Nicaragua",https://www.oikoumene.org/member-churches/moravian-church-in-nicaragua,2026-11-30
+7,"World Council of Churches, Moravian Church in South Africa",https://www.oikoumene.org/member-churches/moravian-church-in-south-africa,2026-11-30
+7,"World Council of Churches, Moravian Church in Western Europe",https://www.oikoumene.org/member-churches/moravian-church-in-western-europe,2026-11-30
+7,"World Council of Churches, Organization of African Instituted Churches",https://www.oikoumene.org/organization/organization-of-african-instituted-churches,2026-11-30
 7,"World Council of Churches, Orthodox churches (Oriental)",https://www.oikoumene.org/church-families/orthodox-churches-oriental,2026-11-23
 7,"World Council of Churches, Seventh-day Adventist Church",https://www.oikoumene.org/church-families/seventh-day-adventist-church,2026-11-30
 7,"World Council of Churches, Syrian Orthodox Patriarchate of Antioch and All the East",https://www.oikoumene.org/member-churches/syrian-orthodox-patriarchate-of-antioch-and-all-the-east,2026-11-23
@@ -1699,6 +1776,7 @@ score,title,url,verified
 6,"Broadview, James Christie, Grappling with the new 'progressive Christianity' (2017)",https://broadview.org/grappling-with-the-new-progressive-christianity/,2026-11-30
 6,"Call To Action, Who We Are",https://www.cta-usa.org/whoweare,2026-11-30
 6,"Canadian Conference of Catholic Bishops, Office for Family and Life, Amoris Laetitia Chapter 4: Reflection Questions (PDF)",https://www.cccb.ca/wp-content/uploads/2021/10/Amoris-Laetitia-Ch-4-OFL-Reflection-Questions.pdf,2026-11-25
+6,"Caring Magazine (The Salvation Army), Sacramental Moments – Sacramental Lives: Bramwell Booth on the Sacraments",https://caringmagazine.org/sacramental-moments-sacramental-lives-bramwell-booth-on-the-sacraments/,2026-11-30
 6,"Carmelites in Australia and Timor-Leste, Mary and Elijah",https://carmelites.org.au/mary-and-elijah,2026-11-24
 6,"Catacombe di Priscilla, Guided tour",https://catacombepriscilla.com/en/home-en/,2026-11-25
 6,"Catholic Diocese of Westminster, A Parenting Course Which Transforms (2014)",https://rcdow.org.uk/news/a-parenting-course-which-transforms/,2026-11-25
@@ -1833,8 +1911,12 @@ score,title,url,verified
 6,"Christian History Institute, Bruce Shelley, American Adventism: The Great Disappointment (Christian History, 1999)",https://christianhistoryinstitute.org/magazine/article/american-adventism-the-great-disappointment,2026-11-30
 6,"Christian History Institute, Gary Holloway, Worldwide disciples, worldwide Christians (Christian History, issue 106, 2013)",https://christianhistoryinstitute.org/magazine/article/worldwide-disciples-worldwide-christians,2026-11-30
 6,"Christian History Institute, How to speak Stone-Campbell (Christian History, issue 106, 2013)",https://christianhistoryinstitute.org/magazine/article/how-to-speak-stone-campbell,2026-11-30
+6,"Christian History Institute, Leslie K. Tarr, A Prayer Meeting that Lasted 100 Years (Christian History, issue 1, 1982)",https://christianhistoryinstitute.org/magazine/article/one-hundred-year-prayer-meeting,2026-11-30
 6,"Christian History Institute, McGarvey Ice and the editors, From Stone and Campbell to the Great Communion (Christian History, issue 106, 2013)",https://christianhistoryinstitute.org/magazine/article/from-stone-and-campbell-to-the-great-communion,2026-11-30
+6,"Christian History Institute, Norman H. Murdoch, The Army Mother",https://christianhistoryinstitute.org/magazine/article/army-mother,2026-11-30
 6,"Christian History Institute, Robin A. Leaver, Bach and the Bible",https://christianhistoryinstitute.org/magazine/article/bach-and-the-bible,2026-11-24
+6,"Christian History Institute, The Moravians and John Wesley (Christian History, issue 1, 1982)",https://christianhistoryinstitute.org/magazine/article/moravians-and-wesley,2026-11-30
+6,"Christian History Institute, Zinzendorf and the Moravians (Christian History, issue 1, 1982)",https://christianhistoryinstitute.org/magazine/issue/zinzendorf-and-the-moravians,2026-11-30
 6,"Christian Reformed Church in North America, Confessions",https://www.crcna.org/welcome/beliefs/confessions,2026-11-23
 6,"Christian Reformed Church in North America, Introduction to the Reformed Confessions Translation (2011)",https://www.crcna.org/welcome/beliefs/introduction-reformed-confessions-translation-2011,2026-11-23
 6,"Christian Research Institute, Steve Gregg, Making Sense of Ezekiel's Temple Vision (2012)",https://www.equip.org/articles/making-sense-ezekiels-temple-vision/,2026-11-24
@@ -1931,6 +2013,8 @@ score,title,url,verified
 6,"General Conference of Seventh-day Adventists, Office of Archives, Statistics, and Research, Seventh-day Adventist Church World Statistics for 2025 (statistical atlas)",https://www.adventistatlas.org/,2026-11-30
 6,"Global Methodist Church, Our Beliefs & Governance",https://www.globalmethodist.org/our-beliefs---governance,2026-11-23
 6,"Heritage of the Coptic Orthodox Church, Saturday of Light",https://copticheritage.org/17-saturday-of-light/,2026-11-25
+6,"Herrnhuter Missionshilfe, Unity statistics 2025 (PDF)",https://www.herrnhuter-missionshilfe.de/fileadmin/media-hmh/03_Downloads/Laenderinfos/Unitaetsstatistik_2025.pdf,2026-11-30
+6,"Herrnhuter Missionshilfe, Worldwide Unity: Moravian Church",https://www.herrnhuter-missionshilfe.de/en/countries-and-projects/worldwide-unity,2026-11-30
 6,"Holy and Great Council of the Orthodox Church, Churches",https://www.holycouncil.org/churches,2026-11-23
 6,"Holy See, Pope Francis, In-flight press conference from Sri Lanka to the Philippines (15 January 2015)",https://www.vatican.va/content/francesco/en/speeches/2015/january/documents/papa-francesco_20150115_srilanka-filippine-incontro-giornalisti.html,2026-11-25
 6,"Hospice UK, Your guide to hospice and end of life care",https://www.hospiceuk.org/information-and-support/your-guide-hospice-and-end-life-care,2026-11-25
@@ -1999,6 +2083,7 @@ score,title,url,verified
 6,"Methodist Church in Britain, The Methodist Church in Great Britain celebrates 50 years of women's ordination as presbyters",https://www.methodist.org.uk/about/news/the-methodist-church-in-great-britain-celebrates-50-years-of-womens-ordination-as-ministers/,2026-11-23
 6,"Methodist Church in Ireland, Stephen Mayes, Putting Children First (2023)",https://irishmethodist.org/news/putting-children-first,2026-11-25
 6,"MissionExcellence, 7 Standards of Excellence",https://missionexcellence.global/7-standards/,2026-11-25
+6,"Moravian Church in America, Craig D. Atwood, In Essentials, Unity: Understanding the essential things",https://www.moravian.org/2018/08/in-essentials-unity-understanding-the-essential-things/,2026-11-30
 6,"My Jewish Learning, Danielle Upbin, Tashlich's Origin Story",https://www.myjewishlearning.com/article/tashlichs-origin-story/,2026-11-24
 6,"My Jewish Learning, Erica Brown, Yet Another Hanukkah Miracle",https://www.myjewishlearning.com/article/yet-another-miracle/,2026-11-25
 6,"My Jewish Learning, Irving Greenberg, The Book of Lamentations",https://www.myjewishlearning.com/article/the-book-of-lamentations/,2026-11-24
@@ -2047,6 +2132,7 @@ score,title,url,verified
 6,"New Directions in the Anthropology of Christianity (University of Edinburgh), King, ""The New Heretics"" (dissertation abstract, 2012)",https://www.new-directions.sps.ed.ac.uk/king-the-new-heretics/,2026-11-30
 6,"Northeast American Diocese, Malankara Orthodox Syrian Church, Nineveh Fast",https://www.neamericandiocese.org/feasts/feasts_details/23,2026-11-24
 6,"Order of Carmelites, Nine Themes in Carmelite Spirituality, 7: Carmel is Elijan",https://www.ocarm.org/en/item/2287,2026-11-24
+6,"Organization of African Instituted Churches, Hans Spitzeck, African Instituted Churches Close to God and the people (2018)",https://oaic.org/newsite/?p=1835,2026-11-30
 6,"OrthoChristian, The Lamentations Service for Holy Saturday Matins",https://orthochristian.com/78602.html,2026-11-24
 6,"Orthodox Church in America, Archdiocese of Canada, Great Compline with the Canon of St Andrew of Crete",https://www.archdiocese.ca/sites/default/files/liturgical-music/6-lent/02%20Compline%20with%20Canon%20of%20St.Andrew%20of%20Crete/Great%20Compline%20served%20with%20the%20Canon%20of%20St%20Andrew.pdf,2026-11-24
 6,"Orthodox Church in America, Prophetess Hannah the mother of the Prophet Samuel",https://www.oca.org/saints/lives/2026/12/09/103507-prophetess-hannah-the-mother-of-the-prophet-samuel,2026-11-24
@@ -2074,6 +2160,9 @@ score,title,url,verified
 6,"Pew Research Center, Appendix B: Classification of Protestant denominations, Adventist (Religious Landscape Study, 2025)",https://www.pewresearch.org/religion/2025/02/26/appendix-b-classification-of-protestant-denominations/#adventist,2026-11-30
 6,"Pew Research Center, During Trump presidency, more White Americans adopted than shed evangelical label (2021)",https://www.pewresearch.org/short-reads/2021/09/15/more-white-americans-adopted-than-shed-evangelical-label-during-trump-presidency-especially-his-supporters/,2026-11-30
 6,"Pew Research Center, Global Christianity: A Report on the Size and Distribution of the World's Christian Population",https://www.pewresearch.org/religion/2011/12/19/global-christianity-exec/,2026-11-23
+6,"Pew Research Center, Historical Overview of Pentecostalism in Nigeria (2006)",https://www.pewresearch.org/religion/2006/10/05/historical-overview-of-pentecostalism-in-nigeria/,2026-11-30
+6,"Pew Research Center, Historical Overview of Pentecostalism in South Africa (2006)",https://www.pewresearch.org/religion/2006/10/05/historical-overview-of-pentecostalism-in-south-africa/,2026-11-30
+6,"Pew Research Center, Overview: Pentecostalism in Africa (2006)",https://www.pewresearch.org/religion/2006/10/05/overview-pentecostalism-in-africa/,2026-11-30
 6,"Pew Research Center, Overview: Pentecostalism in Asia",https://www.pewresearch.org/religion/2006/10/05/overview-pentecostalism-in-asia/,2026-11-23
 6,"Pew Research Center, Seventh-day Adventists in America: A closer look (2015)",https://www.pewresearch.org/short-reads/2015/11/03/a-closer-look-at-seventh-day-adventists-in-america/,2026-11-30
 6,"Pew Research Center, Spirit and Power: Glossary of Terms",https://www.pewresearch.org/religion/2006/10/05/spirit-and-power-a-10-country-survey-of-pentecostals2/,2026-11-23
@@ -2099,6 +2188,7 @@ score,title,url,verified
 6,"Sefaria, Rashi on Micah 5:1",https://www.sefaria.org/Rashi_on_Micah.5.1.3,2026-11-24
 6,"Society of Archbishop Justus, The 1549 Book of Common Prayer: Marriage",https://justus.anglican.org/resources/bcp/1549/Marriage_1549.htm,2026-11-25
 6,"Sojourners, About Sojourners",https://sojo.net/about/about-sojourners,2026-11-30
+6,"South African History Online, Zion Christian Church (ZCC)",https://sahistory.org.za/article/zion-christian-church-zcc,2026-11-30
 6,"St Christopher's Hospice, Our history",https://www.stchristophers.org.uk/about/history/,2026-11-25
 6,"St Jonah Orthodox Church, Akathist Canon",https://saintjonah.org/akathists-canons-and-services/akathist-for-lent/akathist-canon/,2026-11-24
 6,"St Luke's, Remuera, About us",https://www.stlukes.org.nz/about-us,2026-11-30
@@ -2111,6 +2201,8 @@ score,title,url,verified
 6,"The Christian Century, Stephanie Perdew, Why I don't like the label ""progressive Christianity"" (2026)",https://www.christiancentury.org/voices/why-i-don-t-label-progressive-christianity,2026-11-30
 6,"The Christian Chronicle, The beauty of a cappella music (2007)",https://christianchronicle.org/the-beauty-of-a-cappella-music/,2026-11-30
 6,"The Christian Chronicle, To affirm or not? That is the question (2021)",https://christianchronicle.org/to-affirm-or-not-that-is-the-question/,2026-11-30
+6,"The Christian Science Monitor, Salvation Army is leaving church unit over 'politics' (1981)",https://www.csmonitor.com/1981/0825/082522.html,2026-11-30
+6,"The Conversation, Barry Morton, The story of the enigmatic man who founded southern Africa's largest church (2019)",https://theconversation.com/the-story-of-the-enigmatic-man-who-founded-southern-africas-largest-church-109599,2026-11-30
 6,"The Gospel Coalition, Alisa Childers, Why We Should Not Redeem 'Deconstruction' (2022)",https://www.thegospelcoalition.org/article/redeem-reconstruction/,2026-11-30
 6,"The Gospel Coalition, Ian Harber, How Progressive Christianity Preaches Another Gospel: Review of Another Gospel? by Alisa Childers (2020)",https://www.thegospelcoalition.org/reviews/another-gospel-progressive-christianity-alisa-childers/,2026-11-30
 6,"The Gospel Coalition, Ivan Mesa, Why TGC Published a Book on the Deconstruction Phenomenon (2021)",https://www.thegospelcoalition.org/reviews/before-lose-faith-deconstruction/,2026-11-30
@@ -2120,6 +2212,7 @@ score,title,url,verified
 6,"The Lutheran Witness, Geoffrey R. Boyle, Parsing the Proverbs with St. Athanasius (2021)",https://witness.lcms.org/2021/parsing-the-proverbs-with-st-athanasius/,2026-11-24
 6,"The Lutheran Witness, R. Reed Lessing, J. S. Bach: A Musician—and a Lover of Lists! (2009)",https://witness.lcms.org/2009/j-s-bach-a-musicianand-a-lover-of-lists-3-2009/,2026-11-24
 6,"The North American Anglican, Second Book of Homilies, Against the Peril of Idolatry (Part 2)",https://northamanglican.com/against-the-peril-of-idolatry-part-ii/,2026-11-24
+6,"The Salvation Army New Zealand, Fiji, Tonga and Samoa, Salvationists Participate in World Council of Churches Assembly",https://www.salvationarmy.org.nz/news/salvationists-participate-world-council-churches-assembly,2026-11-30
 6,"The United Methodist Church, Joe Iovino, An open table: How United Methodists understand communion",https://www.umc.org/en/content/an-open-table-how-united-methodists-understand-communion,2026-11-23
 6,"The United Methodist Church, May children receive communion?",https://www.umc.org/content/ask-the-umc-may-children-receive-communion,2026-11-25
 6,"The United Methodist Church, The Wesleyan Concept of Grace",https://www.umc.org/en/content/the-wesleyan-concept-of-grace,2026-11-23
@@ -2247,9 +2340,12 @@ score,title,url,verified
 6,"World Council of Churches, Manifesto of the symposium ""Communication for Social Justice in a Digital Age"" (2021)",https://www.oikoumene.org/resources/documents/manifesto-of-the-symposium-communication-for-social-justice-in-a-digital-age,2026-11-25
 6,"World Council of Churches, Racism, Discrimination and Xenophobia",https://www.oikoumene.org/what-we-do/racism-discrimination-and-xenophobia,2026-11-23
 6,"World Council of Churches, WCC extends congratulations to H.E. Abune Basliyos upon enthronement as 6th Patriarch of the Eritrean Orthodox Tewahedo Church (2025)",https://www.oikoumene.org/news/wcc-extends-congratulations-to-he-abune-basliyos-upon-enthronement-as-6th-patriarch-of-the-eritrean-orthodox-tewahedo-church,2026-11-23
+6,"World Council of Churches, WCC general secretary visits Salvation Army in London",https://www.oikoumene.org/news/wcc-general-secretary-visits-salvation-army-in-london,2026-11-30
+6,"World Council of Churches, WCC shares overview of June central committee meeting (2021)",https://www.oikoumene.org/news/wcc-shares-overview-of-june-central-committee-meeting-2021,2026-11-30
 6,"World Evangelical Alliance, Who are Evangelicals",https://worldea.org/who-we-are/who-are-evangelicals/,2026-11-30
 6,"World Reformed Fellowship, About",https://wrfnet.org/about,2026-11-23
 6,"Young Center for Anabaptist and Pietist Studies, Technology",https://groups.etown.edu/amishstudies/cultural-practices/technology/,2026-11-23
+5,"Evangelical Review of Theology, Andrew F. Walls, The Challenge of African Independent Churches (1979, PDF)",https://gospelstudies.org.uk/biblicalstudies/pdf/evangelical-review-of-theology/ert_04-2_walls.pdf,2026-11-30
 5,Global Refuge (formerly Lutheran Immigration and Refugee Service),https://www.globalrefuge.org/,2026-11-23
 5,"Global Refuge, Volunteer",https://www.globalrefuge.org/get-involved/volunteer/,2026-11-23
 5,"Got Questions Ministries, Is Zechariah 14:4 a prophecy about the second coming of Christ?",https://www.gotquestions.org/Zechariah-14-4-second-coming.html,2026-11-24
