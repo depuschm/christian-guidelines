@@ -35,7 +35,7 @@ Each counts as a source with score 7, and `python3 scripts/bible_refs.py check` 
 
 ## Recommended (6–8)
 
-1990 sources.
+1993 sources.
 
 | Score | Source | Used in | Verified |
 | --- | --- | --- | --- |
@@ -97,6 +97,7 @@ Each counts as a source with score 7, and `python3 scripts/bible_refs.py check` 
 | 8 | [St Andrews Encyclopaedia of Theology, Jayne Svenungsson, Millenarianism](https://www.saet.ac.uk/Christianity/Millenarianism) | [bible/new-testament/revelation](bible/new-testament/revelation.md) | 2026-11-24 |
 | 8 | [St Andrews Encyclopaedia of Theology, Jeremy Begbie, Music in the Western Theological Tradition](https://www.saet.ac.uk/Christianity/MusicintheWesternTheologicalTradition) | [specific/arts](specific/arts/README.md) | 2026-11-25 |
 | 8 | [St Andrews Encyclopaedia of Theology, John Stephenson, Sacrifice and the Eucharist](https://www.saet.ac.uk/Christianity/SacrificeandtheEucharist) | [general/worship](general/worship.md) | 2026-11-23 |
+| 8 | [St Andrews Encyclopaedia of Theology, Judith Wolfe, Christian Theology, 5: Traditions](https://www.saet.ac.uk/Christianity/ChristianTheology#section5) | [traditions](traditions/README.md) | 2026-11-30 |
 | 8 | [St Andrews Encyclopaedia of Theology, Justification (Matthew J. Thomas)](https://www.saet.ac.uk/Christianity/Justification) | [bible/new-testament/galatians](bible/new-testament/galatians.md), [bible/new-testament/james](bible/new-testament/james.md), [bible/new-testament/romans](bible/new-testament/romans.md) | 2026-11-23 |
 | 8 | [St Andrews Encyclopaedia of Theology, Love in Christian Ethics](https://www.saet.ac.uk/Christianity/LoveinChristianEthics) | [general/love](general/love.md) | 2026-11-23 |
 | 8 | [St Andrews Encyclopaedia of Theology, Lutheran Confessionalism (Werner Klän)](https://www.saet.ac.uk/Christianity/LutheranConfessionalism) | [traditions/lutheran](traditions/lutheran.md) | 2026-11-23 |
@@ -778,6 +779,8 @@ Each counts as a source with score 7, and `python3 scripts/bible_refs.py check` 
 | 7 | [Papal Encyclicals Online, Council of Trent, Session VI: Decree on Justification](https://www.papalencyclicals.net/councils/trent/sixth-session.htm) | [bible/new-testament/galatians](bible/new-testament/galatians.md), [bible/new-testament/hebrews](bible/new-testament/hebrews.md), [bible/new-testament/james](bible/new-testament/james.md), [bible/new-testament/philippians](bible/new-testament/philippians.md), [bible/new-testament/romans](bible/new-testament/romans.md) | 2026-11-23 |
 | 7 | [Pentecostal World Fellowship, Who We Are](https://www.pwfellowship.org/) | [traditions/pentecostal](traditions/pentecostal.md) | 2026-11-23 |
 | 7 | [Pew Research Center, A brief overview of Black religious history in the U.S.](https://www.pewresearch.org/religion/2021/02/16/a-brief-overview-of-black-religious-history-in-the-u-s/) | [traditions/baptist](traditions/baptist.md) | 2026-11-23 |
+| 7 | [Pew Research Center, Being Christian in Western Europe](https://www.pewresearch.org/religion/2018/05/29/being-christian-in-western-europe/) | [traditions](traditions/README.md) | 2026-11-30 |
+| 7 | [Pew Research Center, Christian Movements and Denominations](https://www.pewresearch.org/religion/2011/12/19/global-christianity-movements-and-denominations/) | [traditions](traditions/README.md) | 2026-11-30 |
 | 7 | [Pew Research Center, How the Global Religious Landscape Changed From 2010 to 2020](https://www.pewresearch.org/religion/2025/06/09/how-the-global-religious-landscape-changed-from-2010-to-2020/) | [general/reading-list](general/reading-list.md) | 2026-11-23 |
 | 7 | [Pew Research Center, Orthodox Christianity in the 21st Century](https://www.pewresearch.org/religion/2017/11/08/orthodox-christianity-in-the-21st-century/) | [general/reading-list](general/reading-list.md), [traditions/eastern-orthodox](traditions/eastern-orthodox.md), [traditions/oriental-orthodox](traditions/oriental-orthodox.md) | 2026-11-23 |
 | 7 | [Pew Research Center, Spirit and Power: A 10-Country Survey of Pentecostals](https://www.pewresearch.org/religion/2006/10/05/spirit-and-power/) | [general/reading-list](general/reading-list.md), [traditions/pentecostal](traditions/pentecostal.md) | 2026-11-23 |

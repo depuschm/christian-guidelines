@@ -90,7 +90,7 @@ Guidance for particular roles and stages of life, which adopts the churches' pub
 
 ## Church traditions
 
-Each church tradition is described in its own terms, from its own teaching documents ([ADR-0007](docs/decisions/0007-describe-churches-on-their-own-terms.md)):
+Each church family is described in its own terms, from its own teaching documents ([ADR-0007](docs/decisions/0007-describe-churches-on-their-own-terms.md)). The pages describe what a church officially teaches, not what every member believes. Movements that run across the churches, such as the evangelical movement, get pages of their own ([ADR-0010](docs/decisions/0010-distinguish-church-families-from-movements.md)):
 
 [The Catholic Church](traditions/catholic.md) · [The Eastern Orthodox churches](traditions/eastern-orthodox.md) · [The Oriental Orthodox churches](traditions/oriental-orthodox.md) · [The Lutheran churches](traditions/lutheran.md) · [The Reformed and Presbyterian churches](traditions/reformed.md) · [The Anglican churches](traditions/anglican.md) · [The Methodist churches](traditions/methodist.md) · [The Baptist churches](traditions/baptist.md) · [The Pentecostal and charismatic churches](traditions/pentecostal.md) · [The Anabaptist churches](traditions/anabaptist.md)
 

@@ -2,9 +2,15 @@
 
 What each church, or family of churches, teaches and how it lives, each in its own terms. The [general guidelines](../general/README.md) state what the churches teach together, and that agreement is their evidence ([ADR-0006](../docs/decisions/0006-write-rules-only-where-the-churches-agree.md)). These pages show the rest: how each church reads Scripture, what it holds about the sacraments and ministry, and how it answers the questions on which the churches differ.
 
-Each page sets out a tradition's teaching, cites its own catechisms, confessions and teaching documents and scholarly reference works, shows where churches within it differ, and maps each teaching to the general rules it matches. The pages describe; they don't judge any church's teaching, rank the churches against each other, or adopt one as the standard for the others ([ADR-0007](../docs/decisions/0007-describe-churches-on-their-own-terms.md)). A short page can't do justice to a living church, so each page links to fuller treatments.
+The pages distinguish two kinds of tradition ([ADR-0010](../docs/decisions/0010-distinguish-church-families-from-movements.md)), as scholarship does. **Church families** are formally organised churches, with their own teaching documents: the St Andrews Encyclopaedia of Theology calls them denominational traditions, "that shape a particular church over an extended period". **Movements across the churches** are tendencies, such as the evangelical and charismatic movements, that run "crossing denominational lines" and have no membership or official teaching of their own ([Judith Wolfe, Christian Theology, 5](https://www.saet.ac.uk/Christianity/ChristianTheology#section5)). The Pew Research Center likewise calls evangelicalism "a trans-denominational movement", and notes that such movements overlap ([Christian Movements and Denominations](https://www.pewresearch.org/religion/2011/12/19/global-christianity-movements-and-denominations/)). A Christian may belong to a church and also identify with one or more movements, so read the pages together.
+
+**The pages describe teaching, not membership.** A church page sets out what a church officially teaches, from its own documents. It can't tell you what a particular member believes: in many churches, members hold a wide range of views. In Western Europe, for example, "many non-practicing Christians say they do not believe in God 'as described in the Bible'", while most church-attending Christians do ([Pew Research Center, Being Christian in Western Europe](https://www.pewresearch.org/religion/2018/05/29/being-christian-in-western-europe/)). When you speak with someone about their faith, ask what they believe rather than assume it from their church.
+
+Each church page sets out a tradition's teaching, cites its own catechisms, confessions and teaching documents and scholarly reference works, shows where churches within it differ, and maps each teaching to the general rules it matches. The pages describe; they don't judge any church's teaching, rank the churches against each other, or adopt one as the standard for the others ([ADR-0007](../docs/decisions/0007-describe-churches-on-their-own-terms.md)). A short page can't do justice to a living church, so each page links to fuller treatments.
 
 ## Church traditions
+
+### Church families
 
 - [The Catholic Church](catholic.md): Scripture and Tradition with the teaching office, the seven sacraments, Mary and the saints, grace and justification, and Catholic social teaching.
 - [The Eastern Orthodox churches](eastern-orthodox.md): Holy Tradition, the seven ecumenical councils, deification (theosis), the Divine Liturgy and the holy mysteries, icons, prayer and fasting.
@@ -12,14 +18,17 @@ Each page sets out a tradition's teaching, cites its own catechisms, confessions
 - [The Lutheran churches](lutheran.md): Scripture as rule and norm, justification by grace through faith, Word and sacraments, the Book of Concord and Luther's catechisms.
 - [The Reformed and Presbyterian churches](reformed.md): Scripture as the only rule of faith and life, the Reformed confessions and catechisms, God's sovereignty and grace, government by elders, and the church's public witness.
 - [The Anglican churches](anglican.md): the Church of England and the Anglican Communion, Scripture, the creeds, the sacraments and the historic episcopate, the Book of Common Prayer and the Thirty-Nine Articles.
-
 - [The Methodist churches](methodist.md): the Wesleys' movement, Scripture with tradition, reason and experience, grace for all, holiness and Christian perfection, the General Rules and social holiness.
 - [The Baptist churches](baptist.md): Scripture as final authority, believers' baptism, the gathered local church and its freedom, the priesthood of all believers, and religious liberty.
 - [The Pentecostal and charismatic churches](pentecostal.md): the experience of the Holy Spirit, baptism in the Spirit and its gifts, divine healing, holiness and mission, and the charismatic renewal in older churches.
 - [The Anabaptist churches](anabaptist.md): the Mennonite, Amish, Hutterite and Brethren churches, believers' baptism, following Jesus, peace and nonresistance, truth without oaths, and mutual aid.
 
-Many other churches still need pages, including the many independent and evangelical churches, the Seventh-day Adventists, the Quakers and the Churches of Christ.
+Many other churches still need pages, including the United and uniting churches, the many independent churches, the Seventh-day Adventists, the Quakers and the Churches of Christ.
+
+### Movements across the churches
+
+No movement has a page yet. The first are planned for the evangelical movement and post-evangelicalism, then progressive Christianity. The charismatic movement, which runs through many churches, is described for now on the page on [the Pentecostal and charismatic churches](pentecostal.md).
 
 ## Adding a church tradition
 
-Copy [`_template.md`](_template.md) and follow [CONTRIBUTING.md](../CONTRIBUTING.md#5-adding-an-area-of-life-a-church-tradition-or-a-bible-book-page).
+For a church family, copy [`_template.md`](_template.md); for a movement across the churches, copy [`_movement-template.md`](_movement-template.md). Then follow [CONTRIBUTING.md](../CONTRIBUTING.md#5-adding-an-area-of-life-a-church-tradition-or-a-bible-book-page).
