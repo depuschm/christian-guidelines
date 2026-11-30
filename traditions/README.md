@@ -22,9 +22,12 @@ Each church page sets out a tradition's teaching, cites its own catechisms, conf
 - [The Baptist churches](baptist.md): Scripture as final authority, believers' baptism, the gathered local church and its freedom, the priesthood of all believers, and religious liberty.
 - [The Pentecostal and charismatic churches](pentecostal.md): the experience of the Holy Spirit, baptism in the Spirit and its gifts, divine healing, holiness and mission, and the charismatic renewal in older churches.
 - [The Anabaptist churches](anabaptist.md): the Mennonite, Amish, Hutterite and Brethren churches, believers' baptism, following Jesus, peace and nonresistance, truth without oaths, and mutual aid.
+- [The Religious Society of Friends (Quakers)](quaker.md): yearly meetings from George Fox's movement, unprogrammed and programmed worship, the Inward Light, Christ and Scripture, no outward sacraments, discernment in the meeting, and the testimonies to peace, truth, equality and simplicity.
+- [The Stone-Campbell churches](stone-campbell.md): the Churches of Christ, the Christian Churches and Churches of Christ, and the Christian Church (Disciples of Christ), the Bible without creeds, Christian unity, believers' baptism by immersion, the Lord's Supper every Sunday, and congregations led by elders.
+- [The Seventh-day Adventist Church](adventist.md): one world church from the Advent movement of the 1840s, the Bible as its only creed and the 28 Fundamental Beliefs, the seventh-day Sabbath, Christ's return, the gift of prophecy in Ellen G. White's ministry, and health and religious liberty.
 - [The United and uniting churches](united.md): churches formed by uniting Lutheran, Reformed and other traditions, such as the United churches in Germany, the Church of South India and the Uniting Church in Australia, their bases of union, the Leuenberg Agreement and church fellowship.
 
-Many other churches still need pages, including the many independent churches, the Seventh-day Adventists, the Quakers and the Churches of Christ.
+Many other churches still need pages, including the Salvation Army, the Moravian Church and the many independent churches, such as the African-initiated churches.
 
 ### Movements across the churches
 
