@@ -114,6 +114,14 @@ Some traditions aren't churches but movements that run across them, such as the 
 
 Never use a movement's name as a label for people who don't use it of themselves, and never present one strand as the whole movement.
 
+### Pages for groups outside the historic creeds
+
+Some groups call themselves Christian but teach outside the historic creeds the churches share, for example on the Trinity ([ADR-0011](docs/decisions/0011-cover-churches-by-family-and-describe-groups-outside-the-creeds.md)). They get brief pages of their own, listed in a separate group of the index. Copy [`traditions/_outside-creeds-template.md`](traditions/_outside-creeds-template.md), which uses these sections: an **Overview** that says first, from the group's own statements, how its teaching differs from the creeds, and how the churches regard it, attributed; **Adopted references**; **Teaching**, a table of what the group holds in its own words; **The group and the churches**; **Differences within the group**; and **Tutorials and further reading**. These pages have no key rules and map nothing to the general rules. Describe the group in its own terms and never judge it or its members.
+
+### When a church gets a page of its own
+
+The guidelines describe church families, not every church: there are about 53,000 denominations. A church is described on its family's page, under "Differences within the tradition" where it differs, unless it has teaching or practice that no existing page describes and is either large (more than about one million members) or often asked about ([ADR-0011](docs/decisions/0011-cover-churches-by-family-and-describe-groups-outside-the-creeds.md)). To help readers find their church, add it to [Which page covers my church?](traditions/find-your-church.md), with a source that shows its family.
+
 ### Writing about Scripture and the churches
 
 Write about every church, and about Scripture, in the same neutral voice:
@@ -200,9 +208,9 @@ Fill in the empty scores, then run it again. Lists must be tight (no blank lines
 
 **A church tradition or a movement**:
 
-1. Copy [`traditions/_template.md`](traditions/_template.md) for a church family, or [`traditions/_movement-template.md`](traditions/_movement-template.md) for a movement across the churches, to `traditions/<name>.md`.
-2. Fill it in following [Church pages](#church-pages) or [Movement pages](#movement-pages) above.
-3. Add it to [traditions/README.md](traditions/README.md), under "Church families" or "Movements across the churches", and to the root [README.md](README.md). Church families are listed in alphabetical order, ignoring "The".
+1. Copy [`traditions/_template.md`](traditions/_template.md) for a church family, [`traditions/_movement-template.md`](traditions/_movement-template.md) for a movement across the churches, or [`traditions/_outside-creeds-template.md`](traditions/_outside-creeds-template.md) for a group outside the historic creeds, to `traditions/<name>.md`. First check [When a church gets a page of its own](#when-a-church-gets-a-page-of-its-own).
+2. Fill it in following [Church pages](#church-pages), [Movement pages](#movement-pages) or [Pages for groups outside the historic creeds](#pages-for-groups-outside-the-historic-creeds) above.
+3. Add it to [traditions/README.md](traditions/README.md), under "Church families", "Movements across the churches" or "Groups outside the historic creeds", and to the root [README.md](README.md). Church families are listed in alphabetical order, ignoring "The".
 
 **A Bible book page**:
 

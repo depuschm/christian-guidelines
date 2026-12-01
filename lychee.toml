@@ -58,6 +58,23 @@ exclude = [
   # challenge), though its pages load in a browser (checked 2026-12-01). The source re-check
   # (.claude/skills/reverify-sources) covers it.
   '^https://solamedia\.org/',
+  # jw.org's terms of use ask that no tools be built to collect its content automatically, so
+  # its pages are left to the source re-check (.claude/skills/reverify-sources), which opens them
+  # one at a time (checked 2026-12-01).
+  '^https://www\.jw\.org/',
+  # Brill's journal pages answer automated requests with HTTP 405 or 403 (a bot check), though
+  # they load in a browser (checked 2026-12-01). The source re-check (.claude/skills/reverify-sources)
+  # covers them.
+  '^https://brill\.com/',
+  # Encyclopaedia Britannica and the Philippine Statistics Authority answer automated requests
+  # with HTTP 403 (a bot check), though their pages load in a browser (checked 2026-12-01). The
+  # source re-check (.claude/skills/reverify-sources) covers them.
+  '^https://www\.britannica\.com/',
+  '^https://psa\.gov\.ph/',
+  # The United Methodist Church's site answers automated requests from GitHub-hosted runners with
+  # HTTP 403, though its pages load in a browser (checked 2026-12-01). The source re-check
+  # (.claude/skills/reverify-sources) covers it.
+  '^https://www\.umc\.org/',
   # This repository's own website. It's deployed after this check runs, and the strict
   # site build (.github/workflows/site.yml) already checks its links.
   '^https://depuschm\.github\.io/christian-guidelines/',
@@ -76,6 +93,7 @@ exclude_path = [
   '(^|/)specific/_template/',
   '(^|/)traditions/_template\.md',
   '(^|/)traditions/_movement-template\.md',
+  '(^|/)traditions/_outside-creeds-template\.md',
   '(^|/)bible/_template\.md',
   # The generated website (scripts/build_site.py), when built locally.
   '(^|/)build/',
