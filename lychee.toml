@@ -79,6 +79,10 @@ exclude = [
   # with HTTP 403, though its files load from elsewhere (checked 2026-12-01). The source re-check
   # (.claude/skills/reverify-sources) covers it.
   '^https://ora\.ox\.ac\.uk/',
+  # Religion Watch (Baylor University) answers automated requests with HTTP 403 (a Cloudflare
+  # challenge), though its pages load in a browser (checked 2026-12-01). The source re-check
+  # (.claude/skills/reverify-sources) covers it.
+  '^https://religionwatch\.web\.baylor\.edu/',
   # This repository's own website. It's deployed after this check runs, and the strict
   # site build (.github/workflows/site.yml) already checks its links.
   '^https://depuschm\.github\.io/christian-guidelines/',
