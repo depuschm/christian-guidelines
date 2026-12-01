@@ -139,7 +139,7 @@ These groups call themselves Christian, but their teaching stands outside the hi
 
 | Group | Where | Page | Source |
 | --- | --- | --- | --- |
-| The Church of Jesus Christ of Latter-day Saints | Worldwide; headquarters in Salt Lake City, United States | [The Church of Jesus Christ of Latter-day Saints](latter-day-saints.md) | [The Church of Jesus Christ of Latter-day Saints, Articles of Faith](https://www.churchofjesuschrist.org/study/scriptures/pgp/a-of-f/1?lang=eng#p8) |
+| The Church of Jesus Christ of Latter-day Saints, long called the "Mormon Church", a nickname the church discourages | Worldwide; headquarters in Salt Lake City, United States | [The Church of Jesus Christ of Latter-day Saints](latter-day-saints.md) | [The Church of Jesus Christ of Latter-day Saints, Articles of Faith](https://www.churchofjesuschrist.org/study/scriptures/pgp/a-of-f/1?lang=eng#p8), [Style Guide: The Name of the Church](https://newsroom.churchofjesuschrist.org/style-guide) |
 | Iglesia ni Cristo (Church of Christ) | The Philippines and worldwide | [Iglesia ni Cristo (Church of Christ)](iglesia-ni-cristo.md) | [Iglesia ni Cristo, What We Believe](https://iglesianicristo.net/beliefs/) |
 | Jehovah's Witnesses | Worldwide; headquarters in Warwick, New York, United States | [Jehovah's Witnesses](jehovahs-witnesses.md) | [Jehovah's Witnesses, What Do Jehovah's Witnesses Believe?](https://www.jw.org/en/jehovahs-witnesses/faq/jehovah-witness-beliefs/) |
 | United Pentecostal Church International, and other Oneness Pentecostal churches | Worldwide | [The Oneness Pentecostal churches](oneness-pentecostal.md) | [UPCI, Our Beliefs](https://upci.org/our-beliefs/#about-god) |
