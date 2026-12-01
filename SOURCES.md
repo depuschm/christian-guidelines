@@ -785,7 +785,6 @@ Each counts as a source with score 7, and `python3 scripts/bible_refs.py check` 
 | 7 | [Evangelical Alliance, About us](https://www.eauk.org/about-us) | [traditions/evangelical](traditions/evangelical.md) | 2026-11-30 |
 | 7 | [Evangelical Alliance, Basis of faith](https://www.eauk.org/about-us/how-we-work/basis-of-faith) | [traditions/evangelical](traditions/evangelical.md) | 2026-11-30 |
 | 7 | [Evangelical Alliance, History](https://www.eauk.org/about-us/history) | [traditions/evangelical](traditions/evangelical.md) | 2026-11-30 |
-| 7 | [Evangelical Church in Germany, Christen und Juden als Zeugen der Treue Gottes (press release, 2016)](https://www.ekd.de/pm170_2016_christen_und_juden_als_zeugen_der_treue_gottes.htm) | [specific/missions](specific/missions/README.md), [traditions/messianic](traditions/messianic.md) | 2026-11-25 |
 | 7 | [Evangelical Church in Germany, Mutual Recognition of Baptism (2007)](https://www.ekd.de/en/Mutual-Recognition-291.htm) | [traditions/united](traditions/united.md) | 2026-11-30 |
 | 7 | [Evangelical Church in Germany, Protestant Church in Germany](https://www.ekd.de/en/EKD-98.htm) | [traditions/find-your-church](traditions/find-your-church.md), [traditions/united](traditions/united.md) | 2026-11-30 |
 | 7 | [Evangelical Church in Germany, Short history](https://www.ekd.de/en/Short-history-267.htm) | [traditions/united](traditions/united.md) | 2026-11-30 |
@@ -1714,6 +1713,7 @@ Each counts as a source with score 7, and `python3 scripts/bible_refs.py check` 
 | 7 | [Stanford University, The Martin Luther King, Jr. Research and Education Institute, I Have a Dream](https://kinginstitute.stanford.edu/i-have-dream) | [bible/old-testament/amos](bible/old-testament/amos.md) | 2026-11-24 |
 | 7 | [Stanford University, The Martin Luther King, Jr. Research and Education Institute, Letter from Birmingham Jail](https://kinginstitute.stanford.edu/letter-birmingham-jail) | [traditions/black-theology](traditions/black-theology.md) | 2026-11-30 |
 | 7 | [State Council Information Office of the People's Republic of China, China's Policies and Practices on Protecting Freedom of Religious Belief (white paper, 2018)](https://english.www.gov.cn/archive/white_paper/2018/04/04/content_281476100999028.htm) | [traditions](traditions/README.md), [traditions/china](traditions/china.md) | 2026-11-30 |
+| 7 | [Synod of the Evangelical Church in Germany, A Declaration concerning Christians and Jews as Witnesses of God's Faithfulness (2016, on JCRelations)](https://www.jcrelations.net/article/he-keeps-faith-forever-psalm-1466.html) | [specific/missions](specific/missions/README.md), [traditions/messianic](traditions/messianic.md) | 2026-12-01 |
 | 7 | [Syriac Orthodox Patriarchate of Antioch, History](https://syriacpatriarchate.org/history/) | [traditions/oriental-orthodox](traditions/oriental-orthodox.md) | 2026-11-23 |
 | 7 | [Taizé Community, A lifelong commitment](https://www.taize.fr/en/a-lifelong-commitment) | [traditions/monastic](traditions/monastic.md) | 2026-11-30 |
 | 7 | [Taizé Community, History](https://www.taize.fr/en/history) | [traditions/monastic](traditions/monastic.md) | 2026-11-30 |
