@@ -9,6 +9,9 @@ When a page introduces an abbreviation that readers may not know, add a row here
 | ACT | ACT Alliance (Action by Churches Together), a global alliance of churches and church-related organisations working in humanitarian aid, development and advocacy | [Mission abroad and development](specific/missions/README.md) |
 | ADR | Architecture decision record: a short document that records one decision about this repository, with its reasons | [Decisions](docs/decisions/README.md) |
 | AIC | African-initiated, African instituted, African independent or African indigenous church: a church founded in Africa by Africans rather than by missions from outside | [The African-initiated churches](traditions/african-initiated.md) |
+| AMG | Arbeitsgemeinschaft Mennonitischer Gemeinden in Deutschland, the Association of Mennonite Congregations in Germany | [Which page covers my church?](traditions/find-your-church.md#europe) |
+| BEFG | Bund Evangelisch-Freikirchlicher Gemeinden in Deutschland, the union of Baptist free churches in Germany | [Which page covers my church?](traditions/find-your-church.md#europe) |
+| BFP | Bund Freikirchlicher Pfingstgemeinden, the Association of Pentecostal Churches in Germany | [Which page covers my church?](traditions/find-your-church.md#europe) |
 | CCC | China Christian Council, the national council of the registered Protestant churches in China, founded in 1980 | [The Protestant churches in China](traditions/china.md) |
 | CELAM | The Latin American Episcopal Council, the council of the Catholic bishops' conferences of Latin America and the Caribbean | [Liberation theology](traditions/liberation.md) |
 | CHARIS | Catholic Charismatic Renewal International Service, the body the Holy See established to serve the charismatic renewal in the Catholic Church | [The Pentecostal and charismatic churches](traditions/pentecostal.md) |
@@ -36,10 +39,12 @@ When a page introduces an abbreviation that readers may not know, add a row here
 | PCN | Progressive Christianity Network Britain, a network of local groups across Britain for Christians who call themselves progressive | [Progressive Christianity](traditions/progressive.md) |
 | SBL | Society of Biblical Literature, the largest scholarly society for the study of the Bible | [The Bible](bible/README.md) |
 | SBLGNT | SBL Greek New Testament, a free critical edition of the New Testament in Greek | [The Bible](bible/README.md) |
+| SELK | Selbständige Evangelisch-Lutherische Kirche, the Independent Evangelical-Lutheran Church in Germany, a confessional Lutheran church outside the EKD | [Which page covers my church?](traditions/find-your-church.md#europe) |
 | TSPM | Three-Self Patriotic Movement, the national body of the registered Protestant churches in China, founded in the 1950s | [The Protestant churches in China](traditions/china.md) |
 | UEK | Union of Evangelical Churches, the grouping of United and other regional churches within the Protestant Church in Germany (EKD) | [The United and uniting churches](traditions/united.md) |
 | URC | United Reformed Church, a church in the United Kingdom formed in 1972 from Presbyterian and Congregational churches | [The United and uniting churches](traditions/united.md) |
 | USCCB | United States Conference of Catholic Bishops, publisher of the NABRE and its introductions to each book | [James](bible/new-testament/james.md) |
+| VEF | Vereinigung Evangelischer Freikirchen, the Association of Evangelical Free Churches in Germany, founded in 1926 | [Which page covers my church?](traditions/find-your-church.md#europe) |
 | VELKD | United Evangelical Lutheran Church of Germany, the grouping of Lutheran regional churches within the Protestant Church in Germany (EKD) | [The United and uniting churches](traditions/united.md) |
 | WCC | World Council of Churches, a fellowship of churches whose Faith and Order Commission works towards agreement between them | [What the churches confess together](general/beliefs.md) |
 | WEBBE | World English Bible British Edition with Deuterocanon, the public domain translation that every Bible reference in these guidelines links to | [The Bible](bible/README.md) |
