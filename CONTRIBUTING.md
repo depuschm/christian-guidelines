@@ -210,7 +210,7 @@ Fill in the empty scores, then run it again. Lists must be tight (no blank lines
 
 1. Copy [`traditions/_template.md`](traditions/_template.md) for a church family, [`traditions/_movement-template.md`](traditions/_movement-template.md) for a movement across the churches, or [`traditions/_outside-creeds-template.md`](traditions/_outside-creeds-template.md) for a group outside the historic creeds, to `traditions/<name>.md`. First check [When a church gets a page of its own](#when-a-church-gets-a-page-of-its-own).
 2. Fill it in following [Church pages](#church-pages), [Movement pages](#movement-pages) or [Pages for groups outside the historic creeds](#pages-for-groups-outside-the-historic-creeds) above.
-3. Add it to [traditions/README.md](traditions/README.md), under "Church families", "Movements across the churches" or "Groups outside the historic creeds", and to the root [README.md](README.md). Church families are listed in alphabetical order, ignoring "The".
+3. Add it to [traditions/README.md](traditions/README.md), under "Church families", "Movements across the churches" or "Groups outside the historic creeds", and to the root [README.md](README.md). Church families are grouped by the bloc in which the World Christian Database counts them (Catholic, Orthodox, Protestant or Independent), and within each group the largest come first, by the figures in the size tables of [traditions/README.md](traditions/README.md#how-large-are-the-churches).
 
 **A Bible book page**:
 

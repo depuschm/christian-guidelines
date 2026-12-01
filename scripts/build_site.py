@@ -427,6 +427,18 @@ def grouped_section(index, heading):
 
     items = [toml_string(index.as_posix())]
     pieces = re.split(r"^### (.+)$", part, flags=re.M)
+    # Pages that the text before the first ### subsection links to, such as a lookup, come first.
+    for target in re.findall(r"\]\(([^)#\s]+\.md)\)", pieces[0]):
+        parts = []
+        for piece in (index.parent / target).parts:
+            if piece == ".." and parts:
+                parts.pop()
+            elif piece != ".":
+                parts.append(piece)
+        path = Path(*parts)
+        if path.parent == index.parent and (STAGE / path).exists() and path not in grouped:
+            grouped.add(path)
+            items.append(toml_string(path.as_posix()))
     for label, body in zip(pieces[1::2], pieces[2::2]):
         subpieces = re.split(r"^#### (.+)$", body, flags=re.M)
         entries = linked_pages(subpieces[0])
