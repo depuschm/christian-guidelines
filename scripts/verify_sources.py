@@ -41,11 +41,15 @@ RETIRED_TITLE = re.compile(r"\b(404|page not found|not found|no longer available
 SUSPECT_TITLE = re.compile(r"\b(deprecated|archived|retired)\b", re.IGNORECASE)
 TITLE = re.compile(r"<title[^>]*>(.*?)</title>", re.IGNORECASE | re.DOTALL)
 META = re.compile(r"<meta\b[^>]*>", re.IGNORECASE)
-# github.com answers bursts of requests with HTTP 504, so go slowly there, as lychee.toml does:
-# at most this many requests at a time, with a pause after each.
-SLOW_HOSTS = {"github.com": 2}
-SLOW_HOST_PAUSE = 0.5
-HOST_SLOTS = {host: threading.BoundedSemaphore(limit) for host, limit in SLOW_HOSTS.items()}
+# Some hosts answer bursts of requests with an error, so go slowly there: at most this many
+# requests at a time, with a pause (in seconds) after each. github.com answers bursts with
+# HTTP 504, as lychee.toml notes; oca.org, which the guidelines cite more than 60 times, answers
+# them with HTTP 429.
+SLOW_HOSTS = {"github.com": (2, 0.5), "oca.org": (1, 1.5)}
+HOST_SLOTS = {host: threading.BoundedSemaphore(limit) for host, (limit, _) in SLOW_HOSTS.items()}
+# How long to wait before retrying after HTTP 429 (too many requests), unless the site says.
+RETRY_AFTER_429 = 10
+RETRY_AFTER_429_MAX = 30
 
 
 def excluded_patterns():
@@ -86,13 +90,14 @@ def permanent_target(hops):
 @contextlib.contextmanager
 def host_slot(url):
     """Limit how many requests run at once against a slow host, and pause after each."""
-    slot = HOST_SLOTS.get(urllib.parse.urlsplit(url).netloc.lower().removeprefix("www."))
+    host = urllib.parse.urlsplit(url).netloc.lower().removeprefix("www.")
+    slot = HOST_SLOTS.get(host)
     if slot is None:
         yield
         return
     with slot:
         yield
-        time.sleep(SLOW_HOST_PAUSE)
+        time.sleep(SLOW_HOSTS[host][1])
 
 
 def fetch(url, attempts=3):
@@ -113,12 +118,23 @@ def fetch_now(url, attempts):
                 return response.status, response.geturl(), body, permanent_target(redirects.hops)
         except urllib.error.HTTPError as error:
             last = (error.code, error.geturl() or url, "", None)
+            if error.code == 429 and attempt < attempts - 1:  # too many requests: wait, then retry
+                time.sleep(retry_after(error.headers.get("Retry-After")))
+                continue
             if error.code not in (502, 503, 504):  # gateway errors are often temporary: retry them
                 return last
             time.sleep(5 * (attempt + 1))
         except Exception as error:  # timeouts, DNS, TLS
             last = (0, url, str(error), None)
     return last
+
+
+def retry_after(header):
+    """Seconds to wait after HTTP 429: the site's Retry-After in seconds if it gives one, within limits."""
+    try:
+        return min(max(int(header), 1), RETRY_AFTER_429_MAX)
+    except (TypeError, ValueError):
+        return RETRY_AFTER_429
 
 
 def classify(url):
