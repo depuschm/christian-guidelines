@@ -119,6 +119,15 @@ The tables list churches in alphabetical order within each region, ignoring "The
 | Uniting Church in Australia | Australia | [The United and uniting churches](united.md) | [World Council of Churches, Uniting Church in Australia](https://www.oikoumene.org/member-churches/uniting-church-in-australia) |
 | Yoido Full Gospel Church | Seoul, South Korea | [The Pentecostal and charismatic churches](pentecostal.md) | [Pew Research Center, Overview: Pentecostalism in Asia](https://www.pewresearch.org/religion/2006/10/05/overview-pentecostalism-in-asia/) |
 
+## Groups outside the historic creeds
+
+These groups call themselves Christian, but their teaching stands outside the historic creeds; each has a brief page of its own ([ADR-0011](../docs/decisions/0011-cover-churches-by-family-and-describe-groups-outside-the-creeds.md)).
+
+| Group | Where | Page | Source |
+| --- | --- | --- | --- |
+| The Church of Jesus Christ of Latter-day Saints | Worldwide; headquarters in Salt Lake City, United States | [The Church of Jesus Christ of Latter-day Saints](latter-day-saints.md) | [The Church of Jesus Christ of Latter-day Saints, Articles of Faith](https://www.churchofjesuschrist.org/study/scriptures/pgp/a-of-f/1?lang=eng#p8) |
+| Jehovah's Witnesses | Worldwide; headquarters in Warwick, New York, United States | [Jehovah's Witnesses](jehovahs-witnesses.md) | [Jehovah's Witnesses, What Do Jehovah's Witnesses Believe?](https://www.jw.org/en/jehovahs-witnesses/faq/jehovah-witness-beliefs/) |
+
 ## Movements across the churches
 
 A movement isn't a church, so if you see yourself as evangelical, charismatic or part of another movement that runs across the churches, read its page in the [list of movements](README.md#movements-across-the-churches) alongside the page for your church.

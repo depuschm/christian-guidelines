@@ -96,6 +96,8 @@ Each church family is described in its own terms, from its own teaching document
 
 Movements across the churches: [The evangelical movement](traditions/evangelical.md) · [The charismatic movement](traditions/charismatic.md) · [The Word of Faith movement and prosperity teaching](traditions/word-of-faith.md) · [The liturgical movement](traditions/liturgical.md) · [The contemplative tradition](traditions/contemplative.md) · [Monastic life and the new monasticism](traditions/monastic.md) · [Pietism](traditions/pietism.md) · [The ecumenical movement](traditions/ecumenical.md) · [Fundamentalism](traditions/fundamentalism.md) · [New Calvinism](traditions/new-calvinism.md) · [The Messianic Jewish movement](traditions/messianic.md) · [Post-evangelicalism](traditions/post-evangelical.md) · [Progressive Christianity](traditions/progressive.md) · [Liberation theology](traditions/liberation.md) · [Feminist and womanist theology](traditions/feminist.md) · [Black theology and the Black church tradition](traditions/black-theology.md)
 
+Groups outside the historic creeds: [The Church of Jesus Christ of Latter-day Saints](traditions/latter-day-saints.md) · [Jehovah's Witnesses](traditions/jehovahs-witnesses.md)
+
 To find the page that describes your own church, see [Which page covers my church?](traditions/find-your-church.md). How large each church family and movement is, and what share of the world's Christians it represents, is compared in [How large are the churches?](traditions/README.md#how-large-are-the-churches). Many other churches still need pages. See [traditions/README.md](traditions/README.md).
 
 ## Checklists

@@ -58,6 +58,10 @@ exclude = [
   # challenge), though its pages load in a browser (checked 2026-12-01). The source re-check
   # (.claude/skills/reverify-sources) covers it.
   '^https://solamedia\.org/',
+  # jw.org's terms of use ask that no tools be built to collect its content automatically, so
+  # its pages are left to the source re-check (.claude/skills/reverify-sources), which opens them
+  # one at a time (checked 2026-12-01).
+  '^https://www\.jw\.org/',
   # This repository's own website. It's deployed after this check runs, and the strict
   # site build (.github/workflows/site.yml) already checks its links.
   '^https://depuschm\.github\.io/christian-guidelines/',
