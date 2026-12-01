@@ -77,6 +77,7 @@ These groups call themselves Christian, but their teaching stands outside the hi
 
 - [The Church of Jesus Christ of Latter-day Saints](latter-day-saints.md): the church founded by Joseph Smith in 1830, its Articles of Faith and scriptures, its teaching on the Godhead as three separate beings and on a restoration, temples and eternal families, and how other churches regard it.
 - [Jehovah's Witnesses](jehovahs-witnesses.md): the Bible Students of Charles Taze Russell and the name taken in 1931, their teaching that Jehovah is the only true God and Jesus his Son, not part of a Trinity, God's Kingdom, preaching, neutrality and their stance on blood, and how other churches regard them.
+- [The Oneness Pentecostal churches](oneness-pentecostal.md): the Pentecostal churches, such as the United Pentecostal Church International and the Pentecostal Assemblies of the World, that teach that God is one and revealed in Jesus Christ, not three persons, and baptise in the name of Jesus, from the "New Issue" of 1913–1916 to today, and how other churches regard them.
 
 ## How large are the churches?
 
@@ -169,6 +170,7 @@ The groups outside the historic creeds count their members in their own ways; in
 | --- | --- | --- | --- |
 | [The Church of Jesus Christ of Latter-day Saints](latter-day-saints.md) | 17,887,212 members at the end of 2025, by the church's own count | Independents, in the World Christian Database's count | [2025 Statistical Report](https://newsroom.churchofjesuschrist.org/article/2025-statistical-report), [World Christian Database, glossary: Latter-day Saints](https://worldchristiandatabase.org/faq/data/wcd_glossary?search=Latter-day) |
 | [Jehovah's Witnesses](jehovahs-witnesses.md) | A peak of 9,205,326 "publishers", Witnesses who preach, in the 2025 service year, by their own count; 20,635,015 attended the yearly Memorial | Independents ("North American Independents"), in the count of the Center for the Study of Global Christianity | [2025 Grand Totals](https://www.jw.org/en/library/books/2025-Service-Year-Report-of-Jehovahs-Witnesses-Worldwide/2025-Grand-Totals/), [Quick Facts About Global Christianity](https://www.gordonconwell.edu/center-for-global-christianity/research/facts-global-christianity/) |
+| [The Oneness Pentecostal churches](oneness-pentecostal.md) | 6,000,000 constituents in 49,055 churches in 203 nations, by the UPCI's own estimate for 2026; there is no reliable count of all Oneness Pentecostals | Not counted separately: the World Christian Database counts Pentecostals and charismatics together | [UPCI, Statistics](https://upci.org/stats/), [Status of Global Christianity, 2026, line 33 (PDF)](https://worldchristiandatabase.org/static/downloads/Status-of-Global-Christianity-2026.pdf) |
 
 ### How large the movements are
 

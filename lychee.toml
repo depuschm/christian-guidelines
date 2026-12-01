@@ -62,6 +62,10 @@ exclude = [
   # its pages are left to the source re-check (.claude/skills/reverify-sources), which opens them
   # one at a time (checked 2026-12-01).
   '^https://www\.jw\.org/',
+  # Brill's journal pages answer automated requests with HTTP 405 or 403 (a bot check), though
+  # they load in a browser (checked 2026-12-01). The source re-check (.claude/skills/reverify-sources)
+  # covers them.
+  '^https://brill\.com/',
   # This repository's own website. It's deployed after this check runs, and the strict
   # site build (.github/workflows/site.yml) already checks its links.
   '^https://depuschm\.github\.io/christian-guidelines/',
