@@ -66,6 +66,11 @@ exclude = [
   # they load in a browser (checked 2026-12-01). The source re-check (.claude/skills/reverify-sources)
   # covers them.
   '^https://brill\.com/',
+  # Encyclopaedia Britannica and the Philippine Statistics Authority answer automated requests
+  # with HTTP 403 (a bot check), though their pages load in a browser (checked 2026-12-01). The
+  # source re-check (.claude/skills/reverify-sources) covers them.
+  '^https://www\.britannica\.com/',
+  '^https://psa\.gov\.ph/',
   # This repository's own website. It's deployed after this check runs, and the strict
   # site build (.github/workflows/site.yml) already checks its links.
   '^https://depuschm\.github\.io/christian-guidelines/',
