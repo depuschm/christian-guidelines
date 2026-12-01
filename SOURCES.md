@@ -40,7 +40,7 @@ Each counts as a source with score 7, and `python3 scripts/bible_refs.py check` 
 
 ## Recommended (6–8)
 
-3021 sources.
+3023 sources.
 
 | Score | Source | Used in | Verified |
 | --- | --- | --- | --- |
@@ -2012,6 +2012,8 @@ Each counts as a source with score 7, and `python3 scripts/bible_refs.py check` 
 | 7 | [Word & World, Paul R. Hinlicky, Luther on Ecclesiastes: Nature in the Light of Grace](https://wordandworld.luthersem.edu/wp-content/uploads/pdfs/36-4_Winter_2023_Word_and_World/Luther%20on%20Ecclesiastes%20Nature%20in%20the%20Light%20of%20Grace.pdf) | [bible/old-testament/ecclesiastes](bible/old-testament/ecclesiastes.md) | 2026-11-24 |
 | 7 | [Word & World, Timothy J. Wengert, Building on the One Foundation with Straw: Martin Luther and the Epistle of James](https://wordandworld.luthersem.edu/wp-content/uploads/pdfs/35-3_James/Building%20on%20the%20One%20Foundation%20with%20Straw%3B%20Martin%20Luther%20and%20the%20Epistle%20of%20James.pdf) | [bible/new-testament/james](bible/new-testament/james.md) | 2026-11-23 |
 | 7 | [World Christian Database, Glossary: entries on Catholics](https://worldchristiandatabase.org/faq/data/wcd_glossary?search=Catholics) | [traditions](traditions/README.md) | 2026-11-30 |
+| 7 | [World Christian Database, Glossary: entries on congregations](https://worldchristiandatabase.org/faq/data/wcd_glossary?search=Congregation) | [traditions](traditions/README.md) | 2026-12-01 |
+| 7 | [World Christian Database, Glossary: entries on denominations](https://worldchristiandatabase.org/faq/data/wcd_glossary?search=Denomination) | [traditions](traditions/README.md) | 2026-12-01 |
 | 7 | [World Christian Database, Glossary: entries on movements](https://worldchristiandatabase.org/faq/data/wcd_glossary?search=Movements) | [traditions](traditions/README.md) | 2026-11-30 |
 | 7 | [World Christian Database, Glossary: entries on Protestants](https://worldchristiandatabase.org/faq/data/wcd_glossary?search=Protestant) | [traditions](traditions/README.md) | 2026-11-30 |
 | 7 | [World Christian Database, Glossary: entries on the Orthodox](https://worldchristiandatabase.org/faq/data/wcd_glossary?search=Orthodox) | [traditions](traditions/README.md) | 2026-11-30 |
