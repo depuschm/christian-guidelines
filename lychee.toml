@@ -71,6 +71,10 @@ exclude = [
   # source re-check (.claude/skills/reverify-sources) covers them.
   '^https://www\.britannica\.com/',
   '^https://psa\.gov\.ph/',
+  # The United Methodist Church's site answers automated requests from GitHub-hosted runners with
+  # HTTP 403, though its pages load in a browser (checked 2026-12-01). The source re-check
+  # (.claude/skills/reverify-sources) covers it.
+  '^https://www\.umc\.org/',
   # This repository's own website. It's deployed after this check runs, and the strict
   # site build (.github/workflows/site.yml) already checks its links.
   '^https://depuschm\.github\.io/christian-guidelines/',
