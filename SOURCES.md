@@ -3297,10 +3297,13 @@ Each counts as a source with score 7, and `python3 scripts/bible_refs.py check` 
 
 ## Further reading (1–5)
 
-29 sources.
+32 sources.
 
 | Score | Source | Used in | Verified |
 | --- | --- | --- | --- |
+| 5 | [Bible Research, Michael Marlowe, The Canon of Scripture according to "The Apostolic Canons"](https://bible-researcher.com/apostolic.html) | [bible/deuterocanon/1-esdras](bible/deuterocanon/1-esdras.md) | 2026-12-01 |
+| 5 | [Bible Research, Michael Marlowe, The Council of Laodicea on the Canon of Scripture](https://bible-researcher.com/laodicea.html) | [bible/deuterocanon/1-esdras](bible/deuterocanon/1-esdras.md) | 2026-12-01 |
+| 5 | [Bible Research, Michael Marlowe, The Third Council of Carthage on the Canon of Scripture](https://bible-researcher.com/carthage.html) | [bible/deuterocanon/1-esdras](bible/deuterocanon/1-esdras.md) | 2026-12-01 |
 | 5 | [Christian Library, Joel R. Beeke, The Dutch Second Reformation (The Banner of Truth, 1991)](https://www.christianstudylibrary.org/node/37629) | [traditions/pietism](traditions/pietism.md) | 2026-11-30 |
 | 5 | [Diversity Style Guide, fundamentalism, fundamentalist](https://www.diversitystyleguide.com/glossary/fundamentalism-fundamentalist/) | [traditions/fundamentalism](traditions/fundamentalism.md) | 2026-11-30 |
 | 5 | [Durham University, Zacharia John, The liturgy of the Mar Thoma Syrian church of Malabar in the light of its history (Masters thesis, 1994)](https://etheses.durham.ac.uk/id/eprint/5839/) | [traditions/mar-thoma](traditions/mar-thoma.md) | 2026-11-30 |
