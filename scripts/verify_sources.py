@@ -121,7 +121,8 @@ def fetch_now(url, attempts):
             if error.code == 429 and attempt < attempts - 1:  # too many requests: wait, then retry
                 time.sleep(retry_after(error.headers.get("Retry-After")))
                 continue
-            if error.code not in (502, 503, 504):  # gateway errors are often temporary: retry them
+            # Gateway errors, and 508 (a shared host's resource limit), are often temporary: retry them.
+            if error.code not in (502, 503, 504, 508):
                 return last
             time.sleep(5 * (attempt + 1))
         except Exception as error:  # timeouts, DNS, TLS
