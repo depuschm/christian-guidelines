@@ -10,8 +10,10 @@ When a page introduces an abbreviation that readers may not know, add a row here
 | ADR | Architecture decision record: a short document that records one decision about this repository, with its reasons | [Decisions](docs/decisions/README.md) |
 | AIC | African-initiated, African instituted, African independent or African indigenous church: a church founded in Africa by Africans rather than by missions from outside | [The African-initiated churches](traditions/african-initiated.md) |
 | CCC | China Christian Council, the national council of the registered Protestant churches in China, founded in 1980 | [The Protestant churches in China](traditions/china.md) |
+| CELAM | The Latin American Episcopal Council, the council of the Catholic bishops' conferences of Latin America and the Caribbean | [Liberation theology](traditions/liberation.md) |
 | CHARIS | Catholic Charismatic Renewal International Service, the body the Holy See established to serve the charismatic renewal in the Catholic Church | [The Pentecostal and charismatic churches](traditions/pentecostal.md) |
 | CI | Continuous integration: the checks that run automatically on every change to this repository | [Contributing](CONTRIBUTING.md) |
+| CLADE | The Latin American Congress for Evangelization, first held by evangelicals in Bogotá in 1969 | [Liberation theology](traditions/liberation.md) |
 | CMS | Church Missionary Society, an Anglican mission society founded in 1799, now the Church Mission Society | [The Mar Thoma Syrian Church](traditions/mar-thoma.md) |
 | CPCE | Communion of Protestant Churches in Europe, the fellowship of Lutheran, Reformed, United and other churches that declared church fellowship in the Leuenberg Agreement of 1973 | [The United and uniting churches](traditions/united.md) |
 | DRC | Democratic Republic of the Congo | [The African-initiated churches](traditions/african-initiated.md) |
@@ -20,6 +22,8 @@ When a page introduces an abbreviation that readers may not know, add a row here
 | ESV | English Standard Version (2001), a widely used evangelical translation of the Bible | [Decision 0009](docs/decisions/0009-quote-and-link-one-public-domain-translation.md) |
 | GAFCON | Global Anglican Future Conference, a movement of Anglicans formed in 2008 around the Jerusalem Statement | [The Anglican churches](traditions/anglican.md) |
 | IBC | International Old Catholic Bishops' Conference, the bishops of the churches of the Union of Utrecht | [The Old Catholic churches](traditions/old-catholic.md) |
+| ISAL | Church and Society in Latin America, a Protestant network formed with the support of the World Council of Churches in 1961 | [Liberation theology](traditions/liberation.md) |
+| LALT | Latin American liberation theology, as some scholars abbreviate it | [Liberation theology](traditions/liberation.md) |
 | LCMS | Lutheran Church–Missouri Synod, a confessional Lutheran church in the United States | [Lutheran churches](traditions/lutheran.md) |
 | MADR | Markdown Architectural Decision Records, the template the decision records follow | [Decisions](docs/decisions/README.md) |
 | MCC | Mennonite Central Committee, formed in 1920, which works for relief, development and peacebuilding around the world | [The Anabaptist churches](traditions/anabaptist.md) |

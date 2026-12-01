@@ -46,6 +46,10 @@ exclude = [
   # pages load on a retry and in a browser (checked 2026-11-30). The source re-check
   # (.claude/skills/reverify-sources) covers it.
   '^https://www\.gordonconwell\.edu/',
+  # Orbis Books answers repeated automated requests with HTTP 403 (a bot check), though its pages
+  # load in a browser (checked 2026-12-01). The source re-check (.claude/skills/reverify-sources)
+  # covers it.
+  '^https://orbisbooks\.com/',
   # This repository's own website. It's deployed after this check runs, and the strict
   # site build (.github/workflows/site.yml) already checks its links.
   '^https://depuschm\.github\.io/christian-guidelines/',
