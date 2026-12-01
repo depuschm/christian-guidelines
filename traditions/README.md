@@ -10,6 +10,8 @@ Each church page sets out a tradition's teaching, cites its own catechisms, conf
 
 ## Church traditions
 
+There are about 53,000 denominations, so these pages describe church families and movements, not every church. To find the page that describes your own church, see [Which page covers my church?](find-your-church.md) ([ADR-0011](../docs/decisions/0011-cover-churches-by-family-and-describe-groups-outside-the-creeds.md)).
+
 ### Church families
 
 This list follows the World Council of Churches' list of church families, which brings together single worldwide churches, such as the Catholic Church and the Seventh-day Adventist Church, families of separate churches, such as the Lutheran and Baptist churches, and churches grouped by how they arose, such as the United and uniting churches and the African Instituted Churches ([World Council of Churches, Church families](https://www.oikoumene.org/church-families)). The pages are listed in alphabetical order.

@@ -76,6 +76,7 @@ exclude_path = [
   '(^|/)specific/_template/',
   '(^|/)traditions/_template\.md',
   '(^|/)traditions/_movement-template\.md',
+  '(^|/)traditions/_outside-creeds-template\.md',
   '(^|/)bible/_template\.md',
   # The generated website (scripts/build_site.py), when built locally.
   '(^|/)build/',

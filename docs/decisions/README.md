@@ -14,3 +14,4 @@ Decision records for this repository itself, written in [MADR](https://adr.githu
 | [0008](0008-one-descriptive-page-per-bible-book.md) | Give every book of the Bible a descriptive page, with the deuterocanon in its own section | Accepted |
 | [0009](0009-quote-and-link-one-public-domain-translation.md) | Quote and link one public domain translation of the Bible | Accepted |
 | [0010](0010-distinguish-church-families-from-movements.md) | Distinguish church families from movements across the churches, and describe teaching, not membership | Accepted |
+| [0011](0011-cover-churches-by-family-and-describe-groups-outside-the-creeds.md) | Cover the churches by family, help readers find their church, and describe groups outside the creeds on pages of their own | Accepted |
