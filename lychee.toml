@@ -92,6 +92,9 @@ exclude = [
   # The Moravian Church's Eastern West Indies Province answers HTTP 508, its host's resource
   # limit, since 1 December 2026; the statement loaded earlier that day (parked 2026-12-01).
   '^https://moravians\.net/en/news/31-latest/329-statement-on-homosexuality$',
+  # NYU Press answers HTTP 523 (Cloudflare: origin unreachable) for every page, its home page
+  # included, since 2 December 2026 (parked 2026-12-02).
+  '^https://nyupress\.org/9781479822065/the-new-heretics/$',
   # Template placeholders.
   '^https://example\.com/',
 ]
