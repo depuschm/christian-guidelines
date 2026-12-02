@@ -88,6 +88,12 @@ exclude = [
   # 2026-12-02). The source re-check (.claude/skills/reverify-sources) covers them.
   '^https://www\.icomb\.org/',
   '^https://mbherald\.com/',
+  # The Wisconsin Evangelical Lutheran Synod, the New Zealand Herald and the Dawn Christadelphians'
+  # site answer automated requests with HTTP 403 (bot checks), though their pages load in a
+  # browser (checked 2026-12-02). The source re-check (.claude/skills/reverify-sources) covers them.
+  '^https://wels\.net/',
+  '^https://www\.nzherald\.co\.nz/',
+  '^https://www\.dawncp\.co\.uk/',
   # This repository's own website. It's deployed after this check runs, and the strict
   # site build (.github/workflows/site.yml) already checks its links.
   '^https://depuschm\.github\.io/christian-guidelines/',
