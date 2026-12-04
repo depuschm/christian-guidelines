@@ -22,6 +22,7 @@ When a page introduces an abbreviation that readers may not know, add a row here
 | CLADE | The Latin American Congress for Evangelization, first held by evangelicals in Bogotá in 1969 | [Liberation theology](traditions/liberation.md) |
 | CMS | Church Missionary Society, an Anglican mission society founded in 1799, now the Church Mission Society | [The Mar Thoma Syrian Church](traditions/mar-thoma.md) |
 | CPCE | Communion of Protestant Churches in Europe, the fellowship of Lutheran, Reformed, United and other churches that declared church fellowship in the Leuenberg Agreement of 1973 | [The United and uniting churches](traditions/united.md) |
+| CUFI | Christians United for Israel, a Christian organisation in the United States, founded in 2006, that supports Israel and opposes antisemitism | [Christian Zionism](traditions/christian-zionism.md) |
 | DRC | Democratic Republic of the Congo | [The African-initiated churches](traditions/african-initiated.md) |
 | EATWOT | Ecumenical Association of Third World Theologians, an association of Catholic, Protestant and Orthodox theologians that fosters theologies for the peoples of the Third World and their struggle for liberation | [African theology](traditions/african-theology.md) |
 | EKD | Protestant Church in Germany (in German, Evangelische Kirche in Deutschland), a communion of 20 Lutheran, Reformed and United regional churches | [The United and uniting churches](traditions/united.md) |
@@ -29,6 +30,7 @@ When a page introduces an abbreviation that readers may not know, add a row here
 | ESV | English Standard Version (2001), a widely used evangelical translation of the Bible | [Decision 0009](docs/decisions/0009-quote-and-link-one-public-domain-translation.md) |
 | GAFCON | Global Anglican Future Conference, a movement of Anglicans formed in 2008 around the Jerusalem Statement | [The Anglican churches](traditions/anglican.md) |
 | IBC | International Old Catholic Bishops' Conference, the bishops of the churches of the Union of Utrecht | [The Old Catholic churches](traditions/old-catholic.md) |
+| ICEJ | International Christian Embassy Jerusalem, an evangelical Christian organisation founded in Jerusalem in 1980 that supports Israel and the Jewish people | [Christian Zionism](traditions/christian-zionism.md) |
 | ISAL | Church and Society in Latin America, a Protestant network formed with the support of the World Council of Churches in 1961 | [Liberation theology](traditions/liberation.md) |
 | LALT | Latin American liberation theology, as some scholars abbreviate it | [Liberation theology](traditions/liberation.md) |
 | LCMS | Lutheran Church–Missouri Synod, a confessional Lutheran church in the United States | [Lutheran churches](traditions/lutheran.md) |
