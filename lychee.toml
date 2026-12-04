@@ -106,6 +106,10 @@ exclude = [
   # F. F. Bruce's site times out for GitHub-hosted runners, though it loads in under a second from
   # elsewhere (checked 2026-12-04). The source re-check (.claude/skills/reverify-sources) covers it.
   '^https://www\.ffbruce\.com/',
+  # The Adventist Trans-European Division's site answers GitHub-hosted runners with HTTP 404 for
+  # the Church Manual, though the file loads from elsewhere (checked 2026-12-04). The source
+  # re-check (.claude/skills/reverify-sources) covers it.
+  '^https://ted\.adventist\.org/wp-content/uploads/2026/01/Seventh-day-Adventist-Church-Manual-2025\.pdf$',
   # This repository's own website. It's deployed after this check runs, and the strict
   # site build (.github/workflows/site.yml) already checks its links.
   '^https://depuschm\.github\.io/christian-guidelines/',
@@ -128,6 +132,9 @@ exclude = [
   '^https://www\.npr\.org/2022/05/22/1100596818/rosemary-radford-ruether-feminist-theologian-dies-at-age-85$',
   '^https://www\.umnews\.org/en/news/historic-assembly-sets-united-methodists-on-new-path$',
   '^https://www\.umnews\.org/news/group-drafts-separation-plan-for-denomination$',
+  # The CPCE's "About us" pages answer HTTP 503 on 4 December 2026, while its home and news pages
+  # load and still link to them (parked 2026-12-04).
+  '^https://www\.leuenberg\.eu/about-us/history/$',
   # Template placeholders.
   '^https://example\.com/',
 ]
