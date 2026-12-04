@@ -39,6 +39,7 @@ When a page introduces an abbreviation that readers may not know, add a row here
 | MADR | Markdown Architectural Decision Records, the template the decision records follow | [Decisions](docs/decisions/README.md) |
 | MCC | Mennonite Central Committee, formed in 1920, which works for relief, development and peacebuilding around the world | [The Anabaptist churches](traditions/anabaptist.md) |
 | NABRE | New American Bible, Revised Edition (2011), the Catholic translation published by the United States Conference of Catholic Bishops | [The Bible](bible/README.md) |
+| NAIITS | Formerly the North American Institute for Indigenous Theological Studies, an Indigenous-governed school of theology founded in 1998 | [Indigenous theologies](traditions/indigenous-theology.md) |
 | NETS | A New English Translation of the Septuagint, a scholarly translation of the Greek Old Testament | [The Bible](bible/README.md) |
 | NIV | New International Version, the most widely used evangelical translation of the Bible | [The Bible](bible/README.md) |
 | NRSVUE | New Revised Standard Version Updated Edition (2021), an ecumenical scholarly translation of the Bible that includes the deuterocanon | [The Bible](bible/README.md) |
@@ -50,6 +51,7 @@ When a page introduces an abbreviation that readers may not know, add a row here
 | SECAM | Symposium of Episcopal Conferences of Africa and Madagascar, the body of the Catholic bishops' conferences of Africa, founded in Kampala in 1969 | [African theology](traditions/african-theology.md) |
 | SELK | Selbständige Evangelisch-Lutherische Kirche, the Independent Evangelical-Lutheran Church in Germany, a confessional Lutheran church outside the EKD | [Which page covers my church?](traditions/find-your-church.md#europe) |
 | TSPM | Three-Self Patriotic Movement, the national body of the registered Protestant churches in China, founded in the 1950s | [The Protestant churches in China](traditions/china.md) |
+| UAICC | Uniting Aboriginal and Islander Christian Congress, the body of Aboriginal and Islander members of the Uniting Church in Australia, formed in 1985 | [Indigenous theologies](traditions/indigenous-theology.md) |
 | UEK | Union of Evangelical Churches, the grouping of United and other regional churches within the Protestant Church in Germany (EKD) | [The United and uniting churches](traditions/united.md) |
 | URC | United Reformed Church, a church in the United Kingdom formed in 1972 from Presbyterian and Congregational churches | [The United and uniting churches](traditions/united.md) |
 | USCCB | United States Conference of Catholic Bishops, publisher of the NABRE and its introductions to each book | [James](bible/new-testament/james.md) |
