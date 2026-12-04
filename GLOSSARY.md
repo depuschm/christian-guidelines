@@ -6,10 +6,13 @@ When a page introduces an abbreviation that readers may not know, add a row here
 
 | Abbreviation | Meaning | See |
 | --- | --- | --- |
+| AACC | All Africa Conference of Churches, the ecumenical fellowship of Protestant, Anglican, Orthodox and African-initiated churches in Africa, founded in Kampala in 1963 | [African theology](traditions/african-theology.md) |
 | ACT | ACT Alliance (Action by Churches Together), a global alliance of churches and church-related organisations working in humanitarian aid, development and advocacy | [Mission abroad and development](specific/missions/README.md) |
 | ADR | Architecture decision record: a short document that records one decision about this repository, with its reasons | [Decisions](docs/decisions/README.md) |
+| AEA | Association of Evangelicals in Africa, the evangelical body whose first African general secretary, Byang Kato, was elected in 1973 | [African theology](traditions/african-theology.md) |
 | AIC | African-initiated, African instituted, African independent or African indigenous church: a church founded in Africa by Africans rather than by missions from outside | [The African-initiated churches](traditions/african-initiated.md) |
 | AMG | Arbeitsgemeinschaft Mennonitischer Gemeinden in Deutschland, the Association of Mennonite Congregations in Germany | [Which page covers my church?](traditions/find-your-church.md#europe) |
+| ATR | African Traditional Religion, the religions and spirituality of African peoples before and alongside Christianity and Islam | [African theology](traditions/african-theology.md) |
 | BEFG | Bund Evangelisch-Freikirchlicher Gemeinden in Deutschland, the union of Baptist free churches in Germany | [Which page covers my church?](traditions/find-your-church.md#europe) |
 | BFP | Bund Freikirchlicher Pfingstgemeinden, the Association of Pentecostal Churches in Germany | [Which page covers my church?](traditions/find-your-church.md#europe) |
 | CCC | China Christian Council, the national council of the registered Protestant churches in China, founded in 1980 | [The Protestant churches in China](traditions/china.md) |
@@ -20,6 +23,7 @@ When a page introduces an abbreviation that readers may not know, add a row here
 | CMS | Church Missionary Society, an Anglican mission society founded in 1799, now the Church Mission Society | [The Mar Thoma Syrian Church](traditions/mar-thoma.md) |
 | CPCE | Communion of Protestant Churches in Europe, the fellowship of Lutheran, Reformed, United and other churches that declared church fellowship in the Leuenberg Agreement of 1973 | [The United and uniting churches](traditions/united.md) |
 | DRC | Democratic Republic of the Congo | [The African-initiated churches](traditions/african-initiated.md) |
+| EATWOT | Ecumenical Association of Third World Theologians, an association of Catholic, Protestant and Orthodox theologians that fosters theologies for the peoples of the Third World and their struggle for liberation | [African theology](traditions/african-theology.md) |
 | EKD | Protestant Church in Germany (in German, Evangelische Kirche in Deutschland), a communion of 20 Lutheran, Reformed and United regional churches | [The United and uniting churches](traditions/united.md) |
 | ELCA | Evangelical Lutheran Church in America, a Lutheran church in the United States | [Justice and the poor](general/justice.md) |
 | ESV | English Standard Version (2001), a widely used evangelical translation of the Bible | [Decision 0009](docs/decisions/0009-quote-and-link-one-public-domain-translation.md) |
@@ -39,6 +43,7 @@ When a page introduces an abbreviation that readers may not know, add a row here
 | PCN | Progressive Christianity Network Britain, a network of local groups across Britain for Christians who call themselves progressive | [Progressive Christianity](traditions/progressive.md) |
 | SBL | Society of Biblical Literature, the largest scholarly society for the study of the Bible | [The Bible](bible/README.md) |
 | SBLGNT | SBL Greek New Testament, a free critical edition of the New Testament in Greek | [The Bible](bible/README.md) |
+| SECAM | Symposium of Episcopal Conferences of Africa and Madagascar, the body of the Catholic bishops' conferences of Africa, founded in Kampala in 1969 | [African theology](traditions/african-theology.md) |
 | SELK | Selbständige Evangelisch-Lutherische Kirche, the Independent Evangelical-Lutheran Church in Germany, a confessional Lutheran church outside the EKD | [Which page covers my church?](traditions/find-your-church.md#europe) |
 | TSPM | Three-Self Patriotic Movement, the national body of the registered Protestant churches in China, founded in the 1950s | [The Protestant churches in China](traditions/china.md) |
 | UEK | Union of Evangelical Churches, the grouping of United and other regional churches within the Protestant Church in Germany (EKD) | [The United and uniting churches](traditions/united.md) |
