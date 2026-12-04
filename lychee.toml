@@ -94,6 +94,9 @@ exclude = [
   '^https://wels\.net/',
   '^https://www\.nzherald\.co\.nz/',
   '^https://www\.dawncp\.co\.uk/',
+  # Opus Dei's site answers automated requests with HTTP 403, though its pages load from elsewhere
+  # (checked 2026-12-04). The source re-check (.claude/skills/reverify-sources) covers it.
+  '^https://opusdei\.org/',
   # This repository's own website. It's deployed after this check runs, and the strict
   # site build (.github/workflows/site.yml) already checks its links.
   '^https://depuschm\.github\.io/christian-guidelines/',
