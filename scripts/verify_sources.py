@@ -34,7 +34,9 @@ from pathlib import Path
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 import rank  # noqa: E402
 
-USER_AGENT = "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0 Safari/537.36"
+# A current Chrome version: some hosts drop connections from outdated browser versions
+# (Chrome 131 and older were refused from December 2026). Keep it in step with lychee.toml.
+USER_AGENT = "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36"
 RETIRED_PATH = re.compile(r"(^|/)(deprecated|404|not-?found|page-not-found|error)(/|\.|$)", re.IGNORECASE)
 RETIRED_TITLE = re.compile(r"\b(404|page not found|not found|no longer available)\b", re.IGNORECASE)
 # Only the title is checked: many sites embed "no longer available" UI strings in every page's HTML.
