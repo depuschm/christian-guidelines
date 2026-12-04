@@ -12,7 +12,9 @@ cache = true
 max_cache_age = "2d"
 cache_exclude_status = "400.."
 
-user_agent = "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0 Safari/537.36"
+# A current Chrome version: some hosts drop connections from outdated browser versions
+# (Chrome 131 and older were refused from December 2026). Keep it in step with scripts/verify_sources.py.
+user_agent = "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36"
 
 # Some sites only complete a redirect with cookies.
 cookie_jar = ".lychee-cookies.json"
