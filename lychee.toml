@@ -106,6 +106,9 @@ exclude = [
   # F. F. Bruce's site times out for GitHub-hosted runners, though it loads in under a second from
   # elsewhere (checked 2026-12-04). The source re-check (.claude/skills/reverify-sources) covers it.
   '^https://www\.ffbruce\.com/',
+  # Marriage Care's site times out for GitHub-hosted runners, though it loads in about two seconds
+  # from elsewhere (checked 2026-12-04). The source re-check (.claude/skills/reverify-sources) covers it.
+  '^https://www\.marriagecare\.org\.uk/',
   # The Adventist Trans-European Division's site answers GitHub-hosted runners with HTTP 404 for
   # the Church Manual, though the file loads from elsewhere (checked 2026-12-04). The source
   # re-check (.claude/skills/reverify-sources) covers it.
