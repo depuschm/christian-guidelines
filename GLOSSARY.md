@@ -7,9 +7,11 @@ When a page introduces an abbreviation that readers may not know, add a row here
 | Abbreviation | Meaning | See |
 | --- | --- | --- |
 | AACC | All Africa Conference of Churches, the ecumenical fellowship of Protestant, Anglican, Orthodox and African-initiated churches in Africa, founded in Kampala in 1963 | [African theology](traditions/african-theology.md) |
+| ACHTUS | Academy of Catholic Hispanic Theologians of the United States, an association of mainly Hispanic Catholic theologians that publishes the Journal of Hispanic/Latino Theology | [Latino/a theology](traditions/latino-theology.md) |
 | ACT | ACT Alliance (Action by Churches Together), a global alliance of churches and church-related organisations working in humanitarian aid, development and advocacy | [Mission abroad and development](specific/missions/README.md) |
 | ADR | Architecture decision record: a short document that records one decision about this repository, with its reasons | [Decisions](docs/decisions/README.md) |
 | AEA | Association of Evangelicals in Africa, the evangelical body whose first African general secretary, Byang Kato, was elected in 1973 | [African theology](traditions/african-theology.md) |
+| AETH | Asociación para la Educación Teológica Hispana, an association for Hispanic theological education that Justo L. González helped to found | [Latino/a theology](traditions/latino-theology.md) |
 | AIC | African-initiated, African instituted, African independent or African indigenous church: a church founded in Africa by Africans rather than by missions from outside | [The African-initiated churches](traditions/african-initiated.md) |
 | AMG | Arbeitsgemeinschaft Mennonitischer Gemeinden in Deutschland, the Association of Mennonite Congregations in Germany | [Which page covers my church?](traditions/find-your-church.md#europe) |
 | ATA | Asia Theological Association, a network of evangelical theological schools in Asia and an associate member of the World Evangelical Alliance | [Asian theologies](traditions/asian-theology.md) |
@@ -23,6 +25,7 @@ When a page introduces an abbreviation that readers may not know, add a row here
 | CLADE | The Latin American Congress for Evangelization, first held by evangelicals in Bogotá in 1969 | [Liberation theology](traditions/liberation.md) |
 | CMS | Church Missionary Society, an Anglican mission society founded in 1799, now the Church Mission Society | [The Mar Thoma Syrian Church](traditions/mar-thoma.md) |
 | CPCE | Communion of Protestant Churches in Europe, the fellowship of Lutheran, Reformed, United and other churches that declared church fellowship in the Leuenberg Agreement of 1973 | [The United and uniting churches](traditions/united.md) |
+| CTSA | Catholic Theological Society of America, a society of Catholic theologians whose Proceedings publish the papers of its annual convention | [Latino/a theology](traditions/latino-theology.md) |
 | CUFI | Christians United for Israel, a Christian organisation in the United States, founded in 2006, that supports Israel and opposes antisemitism | [Christian Zionism](traditions/christian-zionism.md) |
 | DRC | Democratic Republic of the Congo | [The African-initiated churches](traditions/african-initiated.md) |
 | EATWOT | Ecumenical Association of Third World Theologians, an association of Catholic, Protestant and Orthodox theologians that fosters theologies for the peoples of the Third World and their struggle for liberation | [African theology](traditions/african-theology.md) |
@@ -31,6 +34,7 @@ When a page introduces an abbreviation that readers may not know, add a row here
 | ESV | English Standard Version (2001), a widely used evangelical translation of the Bible | [Decision 0009](docs/decisions/0009-quote-and-link-one-public-domain-translation.md) |
 | FABC | Federation of Asian Bishops' Conferences, the body of the Catholic bishops' conferences of Asia, born at a meeting of Asian bishops in Manila in 1970 | [Asian theologies](traditions/asian-theology.md) |
 | GAFCON | Global Anglican Future Conference, a movement of Anglicans formed in 2008 around the Jerusalem Statement | [The Anglican churches](traditions/anglican.md) |
+| HTI | Hispanic Theological Initiative, a programme to recruit and support Latino and Latina scholars in religion, launched at Emory University and based at Princeton Theological Seminary since 1999 | [Latino/a theology](traditions/latino-theology.md) |
 | IBC | International Old Catholic Bishops' Conference, the bishops of the churches of the Union of Utrecht | [The Old Catholic churches](traditions/old-catholic.md) |
 | ICEJ | International Christian Embassy Jerusalem, an evangelical Christian organisation founded in Jerusalem in 1980 that supports Israel and the Jewish people | [Christian Zionism](traditions/christian-zionism.md) |
 | ISAL | Church and Society in Latin America, a Protestant network formed with the support of the World Council of Churches in 1961 | [Liberation theology](traditions/liberation.md) |
@@ -39,12 +43,15 @@ When a page introduces an abbreviation that readers may not know, add a row here
 | MADR | Markdown Architectural Decision Records, the template the decision records follow | [Decisions](docs/decisions/README.md) |
 | MCC | Mennonite Central Committee, formed in 1920, which works for relief, development and peacebuilding around the world | [The Anabaptist churches](traditions/anabaptist.md) |
 | NABRE | New American Bible, Revised Edition (2011), the Catholic translation published by the United States Conference of Catholic Bishops | [The Bible](bible/README.md) |
+| NAE | National Association of Evangelicals, an association of evangelicals in the United States | [The evangelical movement](traditions/evangelical.md) |
 | NAIITS | Formerly the North American Institute for Indigenous Theological Studies, an Indigenous-governed school of theology founded in 1998 | [Indigenous theologies](traditions/indigenous-theology.md) |
 | NETS | A New English Translation of the Septuagint, a scholarly translation of the Greek Old Testament | [The Bible](bible/README.md) |
+| NHCLC | National Hispanic Christian Leadership Conference, a network of Hispanic Christian leaders and churches in the United States, founded by Samuel Rodríguez with others | [Latino/a theology](traditions/latino-theology.md) |
 | NIV | New International Version, the most widely used evangelical translation of the Bible | [The Bible](bible/README.md) |
 | NRSVUE | New Revised Standard Version Updated Edition (2021), an ecumenical scholarly translation of the Bible that includes the deuterocanon | [The Bible](bible/README.md) |
 | NSPCC | National Society for the Prevention of Cruelty to Children, a UK children's charity that runs a helpline for anyone worried about a child | [Safeguarding](specific/safeguarding/README.md) |
 | OAIC | Organization of African Instituted Churches, a fellowship of African-initiated churches founded in Cairo in 1978 | [The African-initiated churches](traditions/african-initiated.md) |
+| PADRES | Padres Asociados por los Derechos Religiosos, Educativos, y Sociales (Priests Associated for Religious, Educational, and Social Rights), an association of Latino Catholic priests in the United States | [Latino/a theology](traditions/latino-theology.md) |
 | PCN | Progressive Christianity Network Britain, a network of local groups across Britain for Christians who call themselves progressive | [Progressive Christianity](traditions/progressive.md) |
 | SBL | Society of Biblical Literature, the largest scholarly society for the study of the Bible | [The Bible](bible/README.md) |
 | SBLGNT | SBL Greek New Testament, a free critical edition of the New Testament in Greek | [The Bible](bible/README.md) |
