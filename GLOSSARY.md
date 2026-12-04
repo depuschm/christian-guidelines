@@ -12,6 +12,7 @@ When a page introduces an abbreviation that readers may not know, add a row here
 | AEA | Association of Evangelicals in Africa, the evangelical body whose first African general secretary, Byang Kato, was elected in 1973 | [African theology](traditions/african-theology.md) |
 | AIC | African-initiated, African instituted, African independent or African indigenous church: a church founded in Africa by Africans rather than by missions from outside | [The African-initiated churches](traditions/african-initiated.md) |
 | AMG | Arbeitsgemeinschaft Mennonitischer Gemeinden in Deutschland, the Association of Mennonite Congregations in Germany | [Which page covers my church?](traditions/find-your-church.md#europe) |
+| ATA | Asia Theological Association, a network of evangelical theological schools in Asia and an associate member of the World Evangelical Alliance | [Asian theologies](traditions/asian-theology.md) |
 | ATR | African Traditional Religion, the religions and spirituality of African peoples before and alongside Christianity and Islam | [African theology](traditions/african-theology.md) |
 | BEFG | Bund Evangelisch-Freikirchlicher Gemeinden in Deutschland, the union of Baptist free churches in Germany | [Which page covers my church?](traditions/find-your-church.md#europe) |
 | BFP | Bund Freikirchlicher Pfingstgemeinden, the Association of Pentecostal Churches in Germany | [Which page covers my church?](traditions/find-your-church.md#europe) |
@@ -28,6 +29,7 @@ When a page introduces an abbreviation that readers may not know, add a row here
 | EKD | Protestant Church in Germany (in German, Evangelische Kirche in Deutschland), a communion of 20 Lutheran, Reformed and United regional churches | [The United and uniting churches](traditions/united.md) |
 | ELCA | Evangelical Lutheran Church in America, a Lutheran church in the United States | [Justice and the poor](general/justice.md) |
 | ESV | English Standard Version (2001), a widely used evangelical translation of the Bible | [Decision 0009](docs/decisions/0009-quote-and-link-one-public-domain-translation.md) |
+| FABC | Federation of Asian Bishops' Conferences, the body of the Catholic bishops' conferences of Asia, born at a meeting of Asian bishops in Manila in 1970 | [Asian theologies](traditions/asian-theology.md) |
 | GAFCON | Global Anglican Future Conference, a movement of Anglicans formed in 2008 around the Jerusalem Statement | [The Anglican churches](traditions/anglican.md) |
 | IBC | International Old Catholic Bishops' Conference, the bishops of the churches of the Union of Utrecht | [The Old Catholic churches](traditions/old-catholic.md) |
 | ICEJ | International Christian Embassy Jerusalem, an evangelical Christian organisation founded in Jerusalem in 1980 that supports Israel and the Jewish people | [Christian Zionism](traditions/christian-zionism.md) |
