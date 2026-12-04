@@ -109,6 +109,9 @@ exclude = [
   # NYU Press answers HTTP 523 (Cloudflare: origin unreachable) for every page, its home page
   # included, since 2 December 2026 (parked 2026-12-02).
   '^https://nyupress\.org/9781479822065/the-new-heretics/$',
+  # JCRelations answers HTTP 404 for every page except its home page, even for the pages its home
+  # page links to, since 4 December 2026; the declaration loaded on 1 December (parked 2026-12-04).
+  '^https://www\.jcrelations\.net/article/he-keeps-faith-forever-psalm-1466\.html$',
   # Template placeholders.
   '^https://example\.com/',
 ]
