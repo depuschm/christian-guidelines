@@ -45,4 +45,5 @@ In an order common in Methodist teaching: authority and doctrine, the way of sal
 ## Tutorials and further reading
 
 - `7` [What is distinctive about Methodism?](https://www.methodist.org.uk/about/what-is-distinctive-about-methodism/) (Methodist Church in Britain): short introductions to the belief that all can be saved, assurance, a holy life, lay leadership, the Covenant Service, hymns, small groups, reading the Bible, the quadrilateral and the Connexion.
+- `7` [What is the history of the Walk to Emmaus and Chrysalis?](https://support.upperroom.org/en/support/solutions/articles/19000010080-what-is-the-history-of-the-walk-to-emmaus-and-chrysalis-) (The Upper Room, Discipleship Ministries of The United Methodist Church): the Walk to Emmaus, which The Upper Room adapted from the Catholic Cursillo in 1978 and has offered under that name since 1981, and Chrysalis, its youth expression; see [the Catholic Church](catholic.md#movements-and-new-communities).
 - `6` [The Wesleyan Concept of Grace](https://www.umc.org/en/content/the-wesleyan-concept-of-grace) (The United Methodist Church): a short introduction to prevenient, justifying and sanctifying grace.
