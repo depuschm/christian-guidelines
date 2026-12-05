@@ -29,6 +29,7 @@ When a page introduces an abbreviation that readers may not know, add a row here
 | CUFI | Christians United for Israel, a Christian organisation in the United States, founded in 2006, that supports Israel and opposes antisemitism | [Christian Zionism](traditions/christian-zionism.md) |
 | DRC | Democratic Republic of the Congo | [The African-initiated churches](traditions/african-initiated.md) |
 | EATWOT | Ecumenical Association of Third World Theologians, an association of Catholic, Protestant and Orthodox theologians that fosters theologies for the peoples of the Third World and their struggle for liberation | [African theology](traditions/african-theology.md) |
+| EDAN | Ecumenical Disability Advocates Network, a network of the World Council of Churches founded at its assembly in Harare in 1998 that works for the inclusion of persons with disabilities in church and society | [Disability theology](traditions/disability-theology.md) |
 | EKD | Protestant Church in Germany (in German, Evangelische Kirche in Deutschland), a communion of 20 Lutheran, Reformed and United regional churches | [The United and uniting churches](traditions/united.md) |
 | ELCA | Evangelical Lutheran Church in America, a Lutheran church in the United States | [Justice and the poor](general/justice.md) |
 | ESV | English Standard Version (2001), a widely used evangelical translation of the Bible | [Decision 0009](docs/decisions/0009-quote-and-link-one-public-domain-translation.md) |
@@ -53,6 +54,7 @@ When a page introduces an abbreviation that readers may not know, add a row here
 | OAIC | Organization of African Instituted Churches, a fellowship of African-initiated churches founded in Cairo in 1978 | [The African-initiated churches](traditions/african-initiated.md) |
 | PADRES | Padres Asociados por los Derechos Religiosos, Educativos, y Sociales (Priests Associated for Religious, Educational, and Social Rights), an association of Latino Catholic priests in the United States | [Latino/a theology](traditions/latino-theology.md) |
 | PCN | Progressive Christianity Network Britain, a network of local groups across Britain for Christians who call themselves progressive | [Progressive Christianity](traditions/progressive.md) |
+| ROCOR | Russian Orthodox Church Outside of Russia, a self-governing part of the Russian Orthodox Church whose communion with the Moscow Patriarchate was restored in 2007 | [Which page covers my church?](traditions/find-your-church.md) |
 | SBL | Society of Biblical Literature, the largest scholarly society for the study of the Bible | [The Bible](bible/README.md) |
 | SBLGNT | SBL Greek New Testament, a free critical edition of the New Testament in Greek | [The Bible](bible/README.md) |
 | SECAM | Symposium of Episcopal Conferences of Africa and Madagascar, the body of the Catholic bishops' conferences of Africa, founded in Kampala in 1969 | [African theology](traditions/african-theology.md) |
