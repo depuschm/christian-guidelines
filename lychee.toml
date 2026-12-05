@@ -141,6 +141,10 @@ exclude = [
   # The Coptic Orthodox Diocese of the Midlands' site, its home page included, timed out from
   # everywhere on 4 December 2026; the article loaded on 23 November (parked 2026-12-04).
   '^https://ukmidcopts\.org/resources/spiritual-articles/love-your-enemies/$',
+  # Progressive Christianity Network Britain's site, its home page included, timed out from GitHub-hosted
+  # runners and from elsewhere on 5 December 2026; both pages were verified on 30 November (parked 2026-12-05).
+  '^https://www\.pcnbritain\.org\.uk/about$',
+  '^https://www\.pcnbritain\.org\.uk/about/the-eight-points$',
   # Template placeholders.
   '^https://example\.com/',
 ]
