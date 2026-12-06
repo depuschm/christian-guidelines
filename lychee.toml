@@ -113,6 +113,14 @@ exclude = [
   # the Church Manual, though the file loads from elsewhere (checked 2026-12-04). The source
   # re-check (.claude/skills/reverify-sources) covers it.
   '^https://ted\.adventist\.org/wp-content/uploads/2026/01/Seventh-day-Adventist-Church-Manual-2025\.pdf$',
+  # The Christian Chronicle answers automated requests with HTTP 403 since 6 December 2026, though
+  # its pages load through a web fetch and still say what they're cited for (checked 2026-12-06).
+  # The source re-check (.claude/skills/reverify-sources) covers it.
+  '^https://christianchronicle\.org/',
+  # The Akrofi-Christaller Institute's site times out for GitHub-hosted runners, though it loads in
+  # about three seconds from elsewhere (checked 2026-12-06). The source re-check
+  # (.claude/skills/reverify-sources) covers it.
+  '^https://www\.aci\.edu\.gh/',
   # This repository's own website. It's deployed after this check runs, and the strict
   # site build (.github/workflows/site.yml) already checks its links.
   '^https://depuschm\.github\.io/christian-guidelines/',
