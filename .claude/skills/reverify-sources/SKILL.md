@@ -50,6 +50,8 @@ Never update a `verified` date without reading the page.
 
 ## 3. Finish
 
+If the batch included a World Council of Churches member page, also compare [Which page covers my church?](../../../traditions/find-your-church.md) with the Council's [list of member churches](https://www.oikoumene.org/member-churches): add a row for each new member church, and update the rows of churches that left or merged ([ADR-0012](../../../docs/decisions/0012-list-every-wcc-member-church-and-every-church-of-a-million-members.md)).
+
 ```bash
 python3 scripts/rank.py fix
 python3 scripts/check_citations.py

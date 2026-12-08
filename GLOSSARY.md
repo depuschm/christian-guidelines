@@ -18,12 +18,15 @@ When a page introduces an abbreviation that readers may not know, add a row here
 | ATR | African Traditional Religion, the religions and spirituality of African peoples before and alongside Christianity and Islam | [African theology](traditions/african-theology.md) |
 | BEFG | Bund Evangelisch-Freikirchlicher Gemeinden in Deutschland, the union of Baptist free churches in Germany | [Which page covers my church?](traditions/find-your-church.md#europe) |
 | BFP | Bund Freikirchlicher Pfingstgemeinden, the Association of Pentecostal Churches in Germany | [Which page covers my church?](traditions/find-your-church.md#europe) |
+| CBFC | Baptist Community of the Congo River, a Baptist union in the Democratic Republic of the Congo and one of the communities of the Church of Christ in Congo | [Which page covers my church?](traditions/find-your-church.md) |
 | CCC | China Christian Council, the national council of the registered Protestant churches in China, founded in 1980 | [The Protestant churches in China](traditions/china.md) |
 | CELAM | The Latin American Episcopal Council, the council of the Catholic bishops' conferences of Latin America and the Caribbean | [Liberation theology](traditions/liberation.md) |
 | CHARIS | Catholic Charismatic Renewal International Service, the body the Holy See established to serve the charismatic renewal in the Catholic Church | [The Pentecostal and charismatic churches](traditions/pentecostal.md) |
 | CI | Continuous integration: the checks that run automatically on every change to this repository | [Contributing](CONTRIBUTING.md) |
 | CLADE | The Latin American Congress for Evangelization, first held by evangelicals in Bogotá in 1969 | [Liberation theology](traditions/liberation.md) |
 | CMS | Church Missionary Society, an Anglican mission society founded in 1799, now the Church Mission Society | [The Mar Thoma Syrian Church](traditions/mar-thoma.md) |
+| COCIN | Church of Christ in Nations, formerly the Church of Christ in Nigeria, a church in Nigeria that grew from the work of the Sudan United Mission | [Which page covers my church?](traditions/find-your-church.md) |
+| COGOP | Church of God of Prophecy, a Pentecostal church in the United States | [Which page covers my church?](traditions/find-your-church.md) |
 | CPCE | Communion of Protestant Churches in Europe, the fellowship of Lutheran, Reformed, United and other churches that declared church fellowship in the Leuenberg Agreement of 1973 | [The United and uniting churches](traditions/united.md) |
 | CRCNA | Christian Reformed Church in North America, a Reformed church in the United States and Canada that Dutch immigrants founded in 1857 | [Which page covers my church?](traditions/find-your-church.md) |
 | CTSA | Catholic Theological Society of America, a society of Catholic theologians whose Proceedings publish the papers of its annual convention | [Latino/a theology](traditions/latino-theology.md) |
@@ -37,15 +40,19 @@ When a page introduces an abbreviation that readers may not know, add a row here
 | FABC | Federation of Asian Bishops' Conferences, the body of the Catholic bishops' conferences of Asia, born at a meeting of Asian bishops in Manila in 1970 | [Asian theologies](traditions/asian-theology.md) |
 | FLDS | Fundamentalist Church of Jesus Christ of Latter Day Saints, the largest of the groups that continued plural marriage after the Church of Jesus Christ of Latter-day Saints ended it | [The Church of Jesus Christ of Latter-day Saints](traditions/latter-day-saints.md#differences-within-the-group) |
 | GAFCON | Global Anglican Future Conference, a movement of Anglicans formed in 2008 around the Jerusalem Statement | [The Anglican churches](traditions/anglican.md) |
+| GBI | Gereja Bethel Indonesia, the Indonesian Bethel Church, a Pentecostal church in Indonesia | [Which page covers my church?](traditions/find-your-church.md) |
+| GPdI | Gereja Pantekosta di Indonesia, the Pentecostal Church in Indonesia | [Which page covers my church?](traditions/find-your-church.md) |
 | HTI | Hispanic Theological Initiative, a programme to recruit and support Latino and Latina scholars in religion, launched at Emory University and based at Princeton Theological Seminary since 1999 | [Latino/a theology](traditions/latino-theology.md) |
 | IBC | International Old Catholic Bishops' Conference, the bishops of the churches of the Union of Utrecht | [The Old Catholic churches](traditions/old-catholic.md) |
 | ICEJ | International Christian Embassy Jerusalem, an evangelical Christian organisation founded in Jerusalem in 1980 that supports Israel and the Jewish people | [Christian Zionism](traditions/christian-zionism.md) |
 | ICOC | International Churches of Christ, a worldwide family of congregations that grew from the Boston Church of Christ, begun in 1979, and traces its roots to the Stone-Campbell movement | [Which page covers my church?](traditions/find-your-church.md) |
+| IPHC | International Pentecostal Holiness Church, a Pentecostal church formed in 1898 with roots in the Holiness movement | [Which page covers my church?](traditions/find-your-church.md) |
 | ISAL | Church and Society in Latin America, a Protestant network formed with the support of the World Council of Churches in 1961 | [Liberation theology](traditions/liberation.md) |
 | LALT | Latin American liberation theology, as some scholars abbreviate it | [Liberation theology](traditions/liberation.md) |
 | LCMS | Lutheran Church–Missouri Synod, a confessional Lutheran church in the United States | [Lutheran churches](traditions/lutheran.md) |
 | MADR | Markdown Architectural Decision Records, the template the decision records follow | [Decisions](docs/decisions/README.md) |
 | MCC | Mennonite Central Committee, formed in 1920, which works for relief, development and peacebuilding around the world | [The Anabaptist churches](traditions/anabaptist.md) |
+| MFM | Mountain of Fire and Miracles Ministries, a Pentecostal church in Nigeria and abroad | [Which page covers my church?](traditions/find-your-church.md) |
 | NABRE | New American Bible, Revised Edition (2011), the Catholic translation published by the United States Conference of Catholic Bishops | [The Bible](bible/README.md) |
 | NAE | National Association of Evangelicals, an association of evangelicals in the United States | [The evangelical movement](traditions/evangelical.md) |
 | NAIITS | Formerly the North American Institute for Indigenous Theological Studies, an Indigenous-governed school of theology founded in 1998 | [Indigenous theologies](traditions/indigenous-theology.md) |

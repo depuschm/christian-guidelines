@@ -121,6 +121,10 @@ exclude = [
   # about three seconds from elsewhere (checked 2026-12-06). The source re-check
   # (.claude/skills/reverify-sources) covers it.
   '^https://www\.aci\.edu\.gh/',
+  # The Ukrainian Orthodox Church's news site answers GitHub-hosted runners with HTTP 403, though
+  # its pages load from elsewhere and still say what they're cited for (checked 2026-12-08). The
+  # source re-check (.claude/skills/reverify-sources) covers it.
+  '^https://news\.church\.ua/',
   # This repository's own website. It's deployed after this check runs, and the strict
   # site build (.github/workflows/site.yml) already checks its links.
   '^https://depuschm\.github\.io/christian-guidelines/',
