@@ -25,6 +25,7 @@ When a page introduces an abbreviation that readers may not know, add a row here
 | CLADE | The Latin American Congress for Evangelization, first held by evangelicals in Bogotá in 1969 | [Liberation theology](traditions/liberation.md) |
 | CMS | Church Missionary Society, an Anglican mission society founded in 1799, now the Church Mission Society | [The Mar Thoma Syrian Church](traditions/mar-thoma.md) |
 | CPCE | Communion of Protestant Churches in Europe, the fellowship of Lutheran, Reformed, United and other churches that declared church fellowship in the Leuenberg Agreement of 1973 | [The United and uniting churches](traditions/united.md) |
+| CRCNA | Christian Reformed Church in North America, a Reformed church in the United States and Canada that Dutch immigrants founded in 1857 | [Which page covers my church?](traditions/find-your-church.md) |
 | CTSA | Catholic Theological Society of America, a society of Catholic theologians whose Proceedings publish the papers of its annual convention | [Latino/a theology](traditions/latino-theology.md) |
 | CUFI | Christians United for Israel, a Christian organisation in the United States, founded in 2006, that supports Israel and opposes antisemitism | [Christian Zionism](traditions/christian-zionism.md) |
 | DRC | Democratic Republic of the Congo | [The African-initiated churches](traditions/african-initiated.md) |
@@ -34,10 +35,12 @@ When a page introduces an abbreviation that readers may not know, add a row here
 | ELCA | Evangelical Lutheran Church in America, a Lutheran church in the United States | [Justice and the poor](general/justice.md) |
 | ESV | English Standard Version (2001), a widely used evangelical translation of the Bible | [Decision 0009](docs/decisions/0009-quote-and-link-one-public-domain-translation.md) |
 | FABC | Federation of Asian Bishops' Conferences, the body of the Catholic bishops' conferences of Asia, born at a meeting of Asian bishops in Manila in 1970 | [Asian theologies](traditions/asian-theology.md) |
+| FLDS | Fundamentalist Church of Jesus Christ of Latter Day Saints, the largest of the groups that continued plural marriage after the Church of Jesus Christ of Latter-day Saints ended it | [The Church of Jesus Christ of Latter-day Saints](traditions/latter-day-saints.md#differences-within-the-group) |
 | GAFCON | Global Anglican Future Conference, a movement of Anglicans formed in 2008 around the Jerusalem Statement | [The Anglican churches](traditions/anglican.md) |
 | HTI | Hispanic Theological Initiative, a programme to recruit and support Latino and Latina scholars in religion, launched at Emory University and based at Princeton Theological Seminary since 1999 | [Latino/a theology](traditions/latino-theology.md) |
 | IBC | International Old Catholic Bishops' Conference, the bishops of the churches of the Union of Utrecht | [The Old Catholic churches](traditions/old-catholic.md) |
 | ICEJ | International Christian Embassy Jerusalem, an evangelical Christian organisation founded in Jerusalem in 1980 that supports Israel and the Jewish people | [Christian Zionism](traditions/christian-zionism.md) |
+| ICOC | International Churches of Christ, a worldwide family of congregations that grew from the Boston Church of Christ, begun in 1979, and traces its roots to the Stone-Campbell movement | [Which page covers my church?](traditions/find-your-church.md) |
 | ISAL | Church and Society in Latin America, a Protestant network formed with the support of the World Council of Churches in 1961 | [Liberation theology](traditions/liberation.md) |
 | LALT | Latin American liberation theology, as some scholars abbreviate it | [Liberation theology](traditions/liberation.md) |
 | LCMS | Lutheran Church–Missouri Synod, a confessional Lutheran church in the United States | [Lutheran churches](traditions/lutheran.md) |
@@ -59,6 +62,7 @@ When a page introduces an abbreviation that readers may not know, add a row here
 | SBLGNT | SBL Greek New Testament, a free critical edition of the New Testament in Greek | [The Bible](bible/README.md) |
 | SECAM | Symposium of Episcopal Conferences of Africa and Madagascar, the body of the Catholic bishops' conferences of Africa, founded in Kampala in 1969 | [African theology](traditions/african-theology.md) |
 | SELK | Selbständige Evangelisch-Lutherische Kirche, the Independent Evangelical-Lutheran Church in Germany, a confessional Lutheran church outside the EKD | [Which page covers my church?](traditions/find-your-church.md#europe) |
+| SSPX | Society of Saint Pius X, the priestly society founded by Archbishop Marcel Lefebvre in 1970, which Vatican documents also call the Priestly Fraternity of Saint Pius X | [The Catholic Church](traditions/catholic.md#differences-within-the-tradition) |
 | TSPM | Three-Self Patriotic Movement, the national body of the registered Protestant churches in China, founded in the 1950s | [The Protestant churches in China](traditions/china.md) |
 | UAICC | Uniting Aboriginal and Islander Christian Congress, the body of Aboriginal and Islander members of the Uniting Church in Australia, formed in 1985 | [Indigenous theologies](traditions/indigenous-theology.md) |
 | UEK | Union of Evangelical Churches, the grouping of United and other regional churches within the Protestant Church in Germany (EKD) | [The United and uniting churches](traditions/united.md) |
