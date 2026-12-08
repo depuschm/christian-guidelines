@@ -41,7 +41,7 @@ Each counts as a source with score 7, and `python3 scripts/bible_refs.py check` 
 
 ## Recommended (6–8)
 
-3984 sources.
+3986 sources.
 
 | Score | Source | Used in | Verified |
 | --- | --- | --- | --- |
@@ -862,7 +862,7 @@ Each counts as a source with score 7, and `python3 scripts/bible_refs.py check` 
 | 7 | [Church of Scotland, Act V 2000, Consolidating Act anent the Sacraments (as amended by Act IX 2003, PDF)](https://www.churchofscotland.org.uk/__data/assets/pdf_file/0008/47735/2000_act_05.pdf) | [traditions/disability-theology](traditions/disability-theology.md) | 2026-12-05 |
 | 7 | [Church of the Brethren, Beliefs](https://www.brethren.org/about/beliefs/) | [traditions/anabaptist](traditions/anabaptist.md) | 2026-11-23 |
 | 7 | [Church of the Brethren, History](https://www.brethren.org/about/history/) | [traditions/anabaptist](traditions/anabaptist.md), [traditions/brethren](traditions/brethren.md), [traditions/find-your-church](traditions/find-your-church.md), [traditions/pietism](traditions/pietism.md) | 2026-11-23 |
-| 7 | [Church of the Genuine Orthodox Christians of Greece, Official website (English)](https://sites.google.com/view/ecclesia-goc-en) | [traditions/ecumenical](traditions/ecumenical.md) | 2026-12-08 |
+| 7 | [Church of the Genuine Orthodox Christians of Greece, Official website (English)](https://sites.google.com/view/ecclesia-goc-en) | [traditions/eastern-orthodox](traditions/eastern-orthodox.md), [traditions/ecumenical](traditions/ecumenical.md), [traditions/find-your-church](traditions/find-your-church.md) | 2026-12-08 |
 | 7 | [Church of the Nazarene, BGS statement on human sexuality (2019)](https://nazarene.org/news/bgs-statement-on-human-sexuality/) | [traditions/holiness](traditions/holiness.md) | 2026-11-30 |
 | 7 | [Church of the Nazarene, Historical Statement](https://nazarene.org/historical-statement/) | [traditions/holiness](traditions/holiness.md) | 2026-11-30 |
 | 7 | [Church of the United Brethren in Christ, Our History](https://ub.org/about/history/) | [traditions/brethren](traditions/brethren.md) | 2026-12-02 |
@@ -1579,6 +1579,7 @@ Each counts as a source with score 7, and `python3 scripts/bible_refs.py check` 
 | 7 | [Orthodox Church in America, The Service of Betrothal and Crowning (marriage service, PDF)](https://www.oca.org/files/PDF/Music/Marriage/marriage-service.pdf) | [specific/marriage](specific/marriage/README.md) | 2026-11-25 |
 | 7 | [Orthodox Church in America, The Three Holy Youths: Ananias, Azarias and Misael](https://www.oca.org/saints/lives/2026/12/17/103560-the-three-holy-youths-ananias-azarias-and-misael) | [bible/deuterocanon/daniel-greek](bible/deuterocanon/daniel-greek.md), [bible/old-testament/daniel](bible/old-testament/daniel.md) | 2026-11-24 |
 | 7 | [Orthodox Church in America, Thomas Hopko, The Orthodox Faith, vol. II: Monasticism](https://www.oca.org/orthodoxy/the-orthodox-faith/worship/the-sacraments/monasticism) | [traditions/monastic](traditions/monastic.md) | 2026-11-30 |
+| 7 | [Orthodox Church in America, Thomas Hopko, The Orthodox Faith, vol. III: The Church in Greece](https://www.oca.org/orthodoxy/the-orthodox-faith/church-history/twentieth-century/the-church-in-greece) | [traditions/eastern-orthodox](traditions/eastern-orthodox.md) | 2026-12-08 |
 | 7 | [Orthodox Church in America, Troparia and kontakia for December 25 (Nativity of Christ)](https://www.oca.org/saints/troparia/2026/12/25) | [bible/old-testament/malachi](bible/old-testament/malachi.md) | 2026-11-24 |
 | 7 | [Orthodox Presbyterian Church, Reports of the Committee on Song in Worship (1946–1947)](https://opc.org/GA/song.html) | [bible/old-testament/psalms](bible/old-testament/psalms.md) | 2026-11-24 |
 | 7 | [Oxford University Research Archive, Alison G. Salvesen, Deuterocanonical and Apocryphal Books (The Oxford Handbook of the Septuagint, 2021)](https://ora.ox.ac.uk/objects/uuid:c0b7f299-a235-4af7-8540-5f9a64e0d29f/files/r8910jv51d) | [bible/deuterocanon/1-esdras](bible/deuterocanon/1-esdras.md), [bible/deuterocanon/psalm-151](bible/deuterocanon/psalm-151.md), [bible/deuterocanon/sirach](bible/deuterocanon/sirach.md) | 2026-12-01 |
@@ -1645,6 +1646,7 @@ Each counts as a source with score 7, and `python3 scripts/bible_refs.py check` 
 | 7 | [Plymouth Brethren Christian Church, Technology and Entertainment](https://www.plymouthbrethrenchristianchurch.org/way-of-life/technology-and-entertainment/) | [traditions/brethren](traditions/brethren.md) | 2026-12-02 |
 | 7 | [Porvoo Communion, What is the Porvoo Communion?](https://porvoocommunion.org/what-is-the-porvoo-communion/) | [traditions/anglican](traditions/anglican.md), [traditions/lutheran](traditions/lutheran.md) | 2026-11-23 |
 | 7 | [Post Evangelical Collective, The Invitation](https://www.postevangelicalcollective.org/the-invitation) | [traditions/post-evangelical](traditions/post-evangelical.md) | 2026-11-30 |
+| 7 | [Presa Universitară Clujeană, Radu Petre Mureșan, Old Calendarism in Romania: People, Facts, Stances (1924–2022) (2023)](https://editura.ubbcluj.ro/index.php/puc/catalog/book/2947) | [traditions/eastern-orthodox](traditions/eastern-orthodox.md), [traditions/find-your-church](traditions/find-your-church.md) | 2026-12-08 |
 | 7 | [Presbyterian Church (U.S.A.), Confessions](https://pcusa.org/confessions) | [traditions/reformed](traditions/reformed.md) | 2026-11-23 |
 | 7 | [Presbyterian Church (U.S.A.), Standards of Ethical Conduct (1998)](https://pcusa.org/sites/default/files/2026-01/standards-of-ethical-conduct.pdf) | [specific/church-leadership](specific/church-leadership/README.md) | 2026-11-25 |
 | 7 | [Presbyterian Church in America, Book of Church Order, Part 1: The Form of Government](https://www.pcaac.org/book-of-church-order/part-1-the-form-of-government/) | [bible/new-testament/1-corinthians](bible/new-testament/1-corinthians.md), [bible/new-testament/1-timothy](bible/new-testament/1-timothy.md), [bible/new-testament/titus](bible/new-testament/titus.md), [general/church](general/church.md), [traditions/reformed](traditions/reformed.md) | 2026-12-01 |
@@ -2821,7 +2823,7 @@ Each counts as a source with score 7, and `python3 scripts/bible_refs.py check` 
 | 7 | [World Council of Churches, Organization of African Instituted Churches](https://www.oikoumene.org/organization/organization-of-african-instituted-churches) | [traditions/african-initiated](traditions/african-initiated.md) | 2026-11-30 |
 | 7 | [World Council of Churches, Orthodox Autocephalous Church of Albania](https://www.oikoumene.org/member-churches/orthodox-autocephalous-church-of-albania) | [traditions/find-your-church](traditions/find-your-church.md) | 2026-12-08 |
 | 7 | [World Council of Churches, Orthodox Church in the Czech Lands and Slovakia](https://www.oikoumene.org/member-churches/orthodox-church-in-the-czech-lands-and-slovakia) | [traditions/find-your-church](traditions/find-your-church.md) | 2026-12-08 |
-| 7 | [World Council of Churches, Orthodox Church of Finland](https://www.oikoumene.org/member-churches/orthodox-church-of-finland) | [traditions/find-your-church](traditions/find-your-church.md) | 2026-12-08 |
+| 7 | [World Council of Churches, Orthodox Church of Finland](https://www.oikoumene.org/member-churches/orthodox-church-of-finland) | [traditions/eastern-orthodox](traditions/eastern-orthodox.md), [traditions/find-your-church](traditions/find-your-church.md) | 2026-12-08 |
 | 7 | [World Council of Churches, Orthodox churches (Oriental)](https://www.oikoumene.org/church-families/orthodox-churches-oriental) | [general/beliefs](general/beliefs.md), [traditions](traditions/README.md), [traditions/monastic](traditions/monastic.md), [traditions/oriental-orthodox](traditions/oriental-orthodox.md) | 2026-11-23 |
 | 7 | [World Council of Churches, Pacific Conference of Churches](https://www.oikoumene.org/organization/pacific-conference-of-churches) | [traditions/indigenous-theology](traditions/indigenous-theology.md) | 2026-12-04 |
 | 7 | [World Council of Churches, Philippine Independent Church](https://www.oikoumene.org/member-churches/philippine-independent-church) | [traditions/find-your-church](traditions/find-your-church.md) | 2026-12-02 |
