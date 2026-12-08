@@ -120,7 +120,7 @@ Some groups call themselves Christian but teach outside the historic creeds the 
 
 ### When a church gets a page of its own
 
-The guidelines describe church families, not every church: there are about 53,000 denominations. A church is described on its family's page, under "Differences within the tradition" where it differs, unless it has teaching or practice that no existing page describes and is either large (more than about one million members) or often asked about ([ADR-0011](docs/decisions/0011-cover-churches-by-family-and-describe-groups-outside-the-creeds.md)). To help readers find their church, add it to [Which page covers my church?](traditions/find-your-church.md), with a source that shows its family.
+The guidelines describe church families, not every church: there are about 53,000 denominations. A church is described on its family's page, under "Differences within the tradition" where it differs, unless it has teaching or practice that no existing page describes and is either large (more than about one million members) or often asked about ([ADR-0011](docs/decisions/0011-cover-churches-by-family-and-describe-groups-outside-the-creeds.md)). To help readers find their church, [Which page covers my church?](traditions/find-your-church.md) lists every member church of the World Council of Churches, every other church of at least about one million members, and other churches that readers often ask about, each with a source that shows its family ([ADR-0012](docs/decisions/0012-list-every-wcc-member-church-and-every-church-of-a-million-members.md)). For a member church of the Council, cite its page on the Council's website.
 
 ### Writing about Scripture and the churches
 

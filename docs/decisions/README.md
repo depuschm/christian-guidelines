@@ -15,3 +15,4 @@ Decision records for this repository itself, written in [MADR](https://adr.githu
 | [0009](0009-quote-and-link-one-public-domain-translation.md) | Quote and link one public domain translation of the Bible | Accepted |
 | [0010](0010-distinguish-church-families-from-movements.md) | Distinguish church families from movements across the churches, and describe teaching, not membership | Accepted |
 | [0011](0011-cover-churches-by-family-and-describe-groups-outside-the-creeds.md) | Cover the churches by family, help readers find their church, and describe groups outside the creeds on pages of their own | Accepted |
+| [0012](0012-list-every-wcc-member-church-and-every-church-of-a-million-members.md) | List every member church of the World Council of Churches, and every church of a million members, in the church finder | Accepted |
