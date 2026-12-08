@@ -62,6 +62,7 @@ When a page introduces an abbreviation that readers may not know, add a row here
 | SBLGNT | SBL Greek New Testament, a free critical edition of the New Testament in Greek | [The Bible](bible/README.md) |
 | SECAM | Symposium of Episcopal Conferences of Africa and Madagascar, the body of the Catholic bishops' conferences of Africa, founded in Kampala in 1969 | [African theology](traditions/african-theology.md) |
 | SELK | Selbständige Evangelisch-Lutherische Kirche, the Independent Evangelical-Lutheran Church in Germany, a confessional Lutheran church outside the EKD | [Which page covers my church?](traditions/find-your-church.md#europe) |
+| SSPX | Society of Saint Pius X, the priestly society founded by Archbishop Marcel Lefebvre in 1970, which Vatican documents also call the Priestly Fraternity of Saint Pius X | [The Catholic Church](traditions/catholic.md#differences-within-the-tradition) |
 | TSPM | Three-Self Patriotic Movement, the national body of the registered Protestant churches in China, founded in the 1950s | [The Protestant churches in China](traditions/china.md) |
 | UAICC | Uniting Aboriginal and Islander Christian Congress, the body of Aboriginal and Islander members of the Uniting Church in Australia, formed in 1985 | [Indigenous theologies](traditions/indigenous-theology.md) |
 | UEK | Union of Evangelical Churches, the grouping of United and other regional churches within the Protestant Church in Germany (EKD) | [The United and uniting churches](traditions/united.md) |
