@@ -29,11 +29,12 @@ jobs:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
         with:
           persist-credentials: false
-      # Results stay cached for two days (lychee.toml), so most runs only check new links.
-      - uses: actions/cache@55cc8345863c7cc4c66a329aec7e433d2d1c52a9 # v6.1.0
+      # Successful results stay cached for two days (lychee.toml), so most runs only check new links
+      # and the ones that failed last time. Restore the latest cache here; it's saved after the check.
+      - uses: actions/cache/restore@55cc8345863c7cc4c66a329aec7e433d2d1c52a9 # v6.1.0
         with:
           path: .lycheecache
-          key: lychee-${{ github.sha }}
+          key: lychee-${{ github.run_id }}-${{ github.run_attempt }}
           restore-keys: lychee-
       # The St Andrews Encyclopaedia of Theology (saet.ac.uk) cut off about one runner in ten from
       # 4 to 15 December 2026; each time, its 451 link addresses timed out and this job failed after
@@ -45,6 +46,15 @@ jobs:
           fail: true
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+      # Save the cache even when links fail. lychee keeps only successful results in it, so a re-run
+      # checks just the failed links (and new or expired ones), not all of them again. Until this was
+      # added on 15 December 2026, a failed run saved nothing: once the last save expired, every run
+      # re-checked about 28,000 links and some site nearly always had a moment's trouble.
+      - uses: actions/cache/save@55cc8345863c7cc4c66a329aec7e433d2d1c52a9 # v6.1.0
+        if: always()
+        with:
+          path: .lycheecache
+          key: lychee-${{ github.run_id }}-${{ github.run_attempt }}
 
   sources:
     name: Sources are alive and fresh
