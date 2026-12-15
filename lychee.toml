@@ -174,6 +174,14 @@ exclude = [
   # 4 December and the article on 5 December (parked 2026-12-15).
   '^https://openresearch-repository\.anu\.edu\.au/items/f4755017-0f6f-4e28-8339-4f63870dedff$',
   '^https://openresearch-repository\.anu\.edu\.au/bitstreams/bbf11187-3d23-42a7-bd5b-2014e0e47e05/download$',
+  # The Assyrian Church of the East's main and news sites, which share one server, can't be reached,
+  # their home page included, from GitHub-hosted runners and from elsewhere since 15 December 2026.
+  # The pages were verified on 30 November (parked 2026-12-15). Its Australian archdiocese's site loads.
+  '^https://www\.assyrianchurch\.org/about-us/$',
+  '^https://www\.assyrianchurch\.org/sacraments/$',
+  '^https://news\.assyrianchurch\.org/press-release/$',
+  '^https://news\.assyrianchurch\.org/wp-content/uploads/2024/05/1-Synodal-Decrees-English\.pdf$',
+  '^https://news\.assyrianchurch\.org/assyrian-church-of-the-east-engages-in-ecumenical-meetings-in-constantinople/$',
   # Template placeholders.
   '^https://example\.com/',
 ]
