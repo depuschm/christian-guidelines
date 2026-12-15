@@ -133,6 +133,10 @@ exclude = [
   # with HTTP 503, though its pages load from elsewhere and still say what they're cited for
   # (checked 2026-12-15). The source re-check (.claude/skills/reverify-sources) covers it.
   '^https://unitarianchristian\.org\.uk/',
+  # Belvedere Meridionale answered GitHub-hosted runners with HTTP 403 in three of eight link runs on
+  # 15 December 2026, though the article loads from elsewhere and still gives the census figures it's
+  # cited for (checked 2026-12-15). The source re-check (.claude/skills/reverify-sources) covers it.
+  '^https://www\.belvedere-meridionale\.hu/wp-content/uploads/2026/01/03_Kiss_2026_01\.pdf$',
   # This repository's own website. It's deployed after this check runs, and the strict
   # site build (.github/workflows/site.yml) already checks its links.
   '^https://depuschm\.github\.io/christian-guidelines/',
