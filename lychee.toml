@@ -182,6 +182,11 @@ exclude = [
   '^https://news\.assyrianchurch\.org/press-release/$',
   '^https://news\.assyrianchurch\.org/wp-content/uploads/2024/05/1-Synodal-Decrees-English\.pdf$',
   '^https://news\.assyrianchurch\.org/assyrian-church-of-the-east-engages-in-ecumenical-meetings-in-constantinople/$',
+  # The Organization of African Instituted Churches' site can't be reached since 15 December 2026,
+  # from GitHub-hosted runners and from elsewhere: its domain's name servers don't answer, so
+  # oaic.org doesn't resolve. Both pages were verified on 30 November (parked 2026-12-15).
+  '^https://oaic\.org/newsite/$',
+  '^https://oaic\.org/newsite/\?p=1835$',
   # Template placeholders.
   '^https://example\.com/',
 ]
