@@ -125,6 +125,14 @@ exclude = [
   # its pages load from elsewhere and still say what they're cited for (checked 2026-12-08). The
   # source re-check (.claude/skills/reverify-sources) covers it.
   '^https://news\.church\.ua/',
+  # The Moravian Church's Eastern West Indies Province answers GitHub-hosted runners with HTTP 508,
+  # its host's resource limit, though the statement loads from elsewhere and still says what it's
+  # cited for (checked 2026-12-15). The source re-check (.claude/skills/reverify-sources) covers it.
+  '^https://moravians\.net/en/news/31-latest/329-statement-on-homosexuality$',
+  # The Unitarian Christian Association's site times out for GitHub-hosted runners or answers them
+  # with HTTP 503, though its pages load from elsewhere and still say what they're cited for
+  # (checked 2026-12-15). The source re-check (.claude/skills/reverify-sources) covers it.
+  '^https://unitarianchristian\.org\.uk/',
   # This repository's own website. It's deployed after this check runs, and the strict
   # site build (.github/workflows/site.yml) already checks its links.
   '^https://depuschm\.github\.io/christian-guidelines/',
@@ -161,6 +169,11 @@ exclude = [
   # included, since 15 December 2026, while the university's main site loads. The review was
   # verified on 30 November (parked 2026-12-15).
   '^https://pubs\.ufs\.ac\.za/index\.php/tcw/article/download/550/495/1005$',
+  # The Australian National University's research repository can't be reached, from GitHub-hosted
+  # runners since 15 December 2026 and from elsewhere later that day. The thesis was verified on
+  # 4 December and the article on 5 December (parked 2026-12-15).
+  '^https://openresearch-repository\.anu\.edu\.au/items/f4755017-0f6f-4e28-8339-4f63870dedff$',
+  '^https://openresearch-repository\.anu\.edu\.au/bitstreams/bbf11187-3d23-42a7-bd5b-2014e0e47e05/download$',
   # Template placeholders.
   '^https://example\.com/',
 ]
