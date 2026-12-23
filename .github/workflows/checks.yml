@@ -1,5 +1,7 @@
 name: Checks
 
+# The checks are shared by the guidelines repositories and live in
+# https://github.com/depuschm/guidelines-tooling, which tests every change on this repository too.
 on:
   push:
   pull_request:
@@ -11,129 +13,10 @@ permissions:
   contents: read
 
 jobs:
-  citations:
-    name: Every rule has a source and a score, every Bible reference is valid
-    runs-on: ubuntu-latest
-    steps:
-      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
-        with:
-          persist-credentials: false
-      - run: python3 scripts/check_citations.py
-      - run: python3 scripts/rank.py check
-      - run: python3 scripts/bible_refs.py check
-
-  links:
-    name: Links resolve
-    runs-on: ubuntu-latest
-    steps:
-      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
-        with:
-          persist-credentials: false
-      # Successful results stay cached for two days (lychee.toml), so most runs only check new links
-      # and the ones that failed last time. Restore the latest cache here; it's saved after the check.
-      - uses: actions/cache/restore@55cc8345863c7cc4c66a329aec7e433d2d1c52a9 # v6.1.0
-        with:
-          path: .lycheecache
-          key: lychee-${{ github.run_id }}-${{ github.run_attempt }}
-          restore-keys: lychee-
-      # The St Andrews Encyclopaedia of Theology (saet.ac.uk) cut off about one runner in ten from
-      # 4 to 15 December 2026; each time, its 451 link addresses timed out and this job failed after
-      # about three hours. It's skipped here only, not in lychee.toml, so the "Sources are alive and
-      # fresh" job still checks every cited page there. Delete the --exclude to check it here again.
-      - uses: lycheeverse/lychee-action@e7477775783ea5526144ba13e8db5eec57747ce8 # v2.9.0
-        with:
-          args: --config lychee.toml --no-progress --exclude '^https://www\.saet\.ac\.uk/' './**/*.md'
-          fail: true
-        env:
-          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
-      # Save the cache even when links fail. lychee keeps only successful results in it, so a re-run
-      # checks just the failed links (and new or expired ones), not all of them again. Until this was
-      # added on 15 December 2026, a failed run saved nothing: once the last save expired, every run
-      # re-checked about 28,000 links and some site nearly always had a moment's trouble.
-      - uses: actions/cache/save@55cc8345863c7cc4c66a329aec7e433d2d1c52a9 # v6.1.0
-        if: always()
-        with:
-          path: .lycheecache
-          key: lychee-${{ github.run_id }}-${{ github.run_attempt }}
-
-  sources:
-    name: Sources are alive and fresh
-    runs-on: ubuntu-latest
-    steps:
-      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
-        with:
-          persist-credentials: false
-      - name: Detect broken and retired sources
-        run: python3 scripts/verify_sources.py
-      - name: Report sources not verified in the last year
-        if: always()
-        run: |
-          {
-            echo '## Sources not verified in the last 365 days'
-            echo '```'
-            python3 scripts/verify_sources.py --stale
-            echo '```'
-          } >> "$GITHUB_STEP_SUMMARY"
-
-  stale:
-    name: No source left unverified for a year
-    if: github.event_name == 'schedule'
-    runs-on: ubuntu-latest
-    steps:
-      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
-        with:
-          persist-credentials: false
-      - run: python3 scripts/verify_sources.py --stale --strict
-
-  report:
-    name: Open an issue when the weekly check fails
-    needs: [links, sources, stale]
-    if: failure() && github.event_name == 'schedule'
-    runs-on: ubuntu-latest
+  guidelines:
+    uses: depuschm/guidelines-tooling/.github/workflows/guideline-checks.yml@main # zizmor: ignore[unpinned-uses] our own code, always the newest
     permissions:
-      issues: write
-    steps:
-      - env:
-          GH_TOKEN: ${{ github.token }}
-          RUN_URL: ${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }}
-        run: |
-          title="Weekly source check failed"
-          # Create the label on first use; without it, gh refuses to create the issue.
-          if ! gh api "repos/$GITHUB_REPOSITORY/labels/freshness" --silent 2>/dev/null; then
-            gh label create freshness -R "$GITHUB_REPOSITORY" --color FBCA04 --description "Sources that need re-checking"
-          fi
-          existing=$(gh issue list -R "$GITHUB_REPOSITORY" --label freshness --state open --search "\"$title\" in:title" --json number -q '.[0].number')
-          body="The scheduled check found broken, retired or stale sources: $RUN_URL
-
-          Fix them with the reverify-sources skill, or see CONTRIBUTING.md (Scores, IDs and freshness)."
-          if [ -n "$existing" ]; then
-            gh issue comment "$existing" -R "$GITHUB_REPOSITORY" --body "Failed again: $RUN_URL"
-          else
-            gh issue create -R "$GITHUB_REPOSITORY" --title "$title" --label freshness --body "$body"
-          fi
-
-  workflows:
-    name: Workflows pass a security audit
-    runs-on: ubuntu-latest
-    steps:
-      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
-        with:
-          persist-credentials: false
-      # zizmor audits the workflows for unpinned actions, excessive permissions, credential
-      # persistence and template injection, as in the architecture guidelines' GitHub Actions rules.
-      - uses: zizmorcore/zizmor-action@1b4550e929643b8b26a62303c6bd64814271a4f1 # v0.9.2
-        with:
-          advanced-security: false
-
-  plugin:
-    name: Plugin manifests are valid
-    runs-on: ubuntu-latest
-    steps:
-      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
-        with:
-          persist-credentials: false
-      - uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce # v7.2.0
-        with:
-          node-version: 22
-      - run: npm install -g @anthropic-ai/claude-code # zizmor: ignore[adhoc-packages] the CLI is the tool under test, always latest
-      - run: claude plugin validate .
+      contents: read
+      issues: write # opens an issue when the weekly check fails
+    with:
+      extra-checks: python3 scripts/bible_refs.py check
