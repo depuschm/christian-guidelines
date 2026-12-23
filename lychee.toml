@@ -124,6 +124,9 @@ exclude = [
   # HTTP 403 (a Cloudflare check). The article answered the link check normally on 21 December 2026,
   # and was last read on 30 November. The source re-check (.claude/skills/reverify-sources) covers it.
   '^https://www\.galaxie\.com/article/bsac172-685-02$',
+  # Enter the Bible (Luther Seminary) answers GitHub-hosted runners with HTTP 403, though a page opened in the owner's
+  # browser (checked 2026-12-23). The source re-check (.claude/skills/reverify-sources) covers it.
+  '^https://enterthebible\.org/',
   # The St Andrews Encyclopaedia of Theology (saet.ac.uk) cut off about one runner in ten from
   # 4 to 15 December 2026; each time, its 451 link addresses timed out and the link check failed after
   # about three hours. scripts/verify_sources.py still checks every cited page there (still_checked in
@@ -135,6 +138,9 @@ exclude = [
   # Temporarily unavailable: pages that disappeared but may come back. They stay cited, and
   # the source re-check (.claude/skills/reverify-sources) looks at them again each time and
   # removes them from this list once they're back. Give each the date and the reason.
+  # The University of Glasgow's repository stopped answering GitHub-hosted runners on 23 December 2026 around noon (UTC),
+  # and drops connections from elsewhere too. Until that morning, the page answered every check (parked 2026-12-23).
+  '^https://eprints\.gla\.ac\.uk/291295/$',
   # NPR and UM News answered every automated request with HTTP 403 (NPR also with 503) on
   # 4 December 2026, and the pages couldn't be checked by hand that day. They were verified on
   # 30 November, and the first UM News page on 23 November (parked 2026-12-04).
