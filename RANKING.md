@@ -41,7 +41,7 @@ Then pick the score whose description fits best:
 
 A reference entry (in "Adopted references", "Open questions", "How the churches read it", "Tutorials and further reading" or the reading list) shows the score of its **first link**.
 
-**Bible passages.** Every Bible reference links to the same public domain edition, the World English Bible British Edition with Deuterocanon ([ADR-0009](docs/decisions/0009-quote-and-link-one-public-domain-translation.md)). Passages aren't listed in [sources.csv](sources.csv): each counts as a source with score **7**, a link to one section of a text, whatever the book. `scripts/rank.py` applies that score, and `scripts/bible_refs.py check` checks that each reference links to the right chapter and verse.
+**Bible passages.** Every Bible reference links to the same public domain edition, the World English Bible British Edition with Deuterocanon ([ADR-0009](docs/decisions/0009-quote-and-link-one-public-domain-translation.md)). Passages aren't listed in [sources.csv](sources.csv): each counts as a source with score **7**, a link to one section of a text, whatever the book. `scripts/rank_extras.py` sets that score, and `scripts/bible_refs.py check` checks that each reference links to the right chapter and verse.
 
 Rules of thumb, adopted from the [architecture guidelines'](https://depuschm.github.io/architecture-guidelines/RANKING/) calibration rounds:
 
