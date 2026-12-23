@@ -26,3 +26,4 @@ Follow [CONTRIBUTING.md](CONTRIBUTING.md). The rules that matter most:
 6. **Score every new entry** following [RANKING.md](RANKING.md): sources in `sources.csv`, rules inline. Then run `python3 scripts/rank.py fix`, which assigns rule IDs. Never edit or reuse rule IDs by hand.
 7. Run `python3 scripts/check_citations.py`, `python3 scripts/rank.py check` and `python3 scripts/bible_refs.py check` after editing guideline files.
 8. When adding an area folder, update the indexes in `README.md` and `specific/README.md`. When adding a church page, update `traditions/README.md` and `README.md`. A new Bible book page is linked from `bible/README.md` by `rank.py fix`.
+9. **Don't edit files in `tooling/`.** It's a downloaded copy of [guidelines-tooling](https://github.com/depuschm/guidelines-tooling), which other guidelines repositories use too, and it's updated automatically. Change shared scripts and workflows there, and this repository's settings in `guidelines.toml`.

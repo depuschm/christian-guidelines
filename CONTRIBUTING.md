@@ -228,14 +228,17 @@ python3 scripts/rank.py check                          # scores, IDs, sort order
 python3 scripts/bible_refs.py check                    # every Bible reference links to the right chapter and verse
 python3 scripts/verify_sources.py                      # no broken or retired sources (needs network)
 python3 scripts/verify_sources.py --stale              # sources not verified in the last year
-lychee --config lychee.toml './**/*.md'                # links resolve (https://lychee.cli.rs/)
+lychee --config tooling/lychee.toml --config lychee.toml './**/*.md'   # links resolve (https://lychee.cli.rs/)
 claude plugin validate .                               # plugin and marketplace manifests are valid
 zizmor .                                               # workflow security audit (https://docs.zizmor.sh/)
 ```
 
+`check_citations.py`, `verify_sources.py`, the shared link settings and the CI workflows are used by several guidelines repositories. They live in [guidelines-tooling](https://github.com/depuschm/guidelines-tooling). The two scripts download its newest version into `tooling/`, which git ignores, and update it before each use. For lychee and the website, do that yourself first with `python3 scripts/shared.py`. To change something shared, change it in that repository. This repository's own settings are in [`guidelines.toml`](guidelines.toml).
+
 To preview the website, install the generator once and build or serve it:
 
 ```bash
+python3 scripts/shared.py                # downloads the shared settings into tooling/
 pip install -r requirements.txt
 python3 scripts/build_site.py            # builds build/site/ in strict mode, like CI
 python3 scripts/build_site.py --serve    # live preview at http://localhost:8000
@@ -247,7 +250,7 @@ CI runs the same checks on every push and pull request, and weekly to catch link
 
 ### Sites that block automated link checks
 
-Some sites return `403` to bots even when the page exists. They are listed in [`lychee.toml`](lychee.toml) under `exclude`. Check those links by hand, and only add a domain to the list after confirming in a browser that the page works.
+Some sites return `403` to bots even when the page exists. They are listed in [`lychee.toml`](lychee.toml) under `exclude`. Check those links by hand, and only add a domain to the list after confirming in a browser that the page works. Don't try to get past a block with a scraping service, a changed client name or an archive copy.
 
 ### Pages that move or disappear
 

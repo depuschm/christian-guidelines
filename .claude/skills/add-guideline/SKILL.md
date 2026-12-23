@@ -76,7 +76,7 @@ Score every new source and rule from 1 to 10 using the criteria tables in [RANKI
 python3 scripts/check_citations.py
 python3 scripts/rank.py check
 python3 scripts/bible_refs.py check
-lychee --config lychee.toml './**/*.md'   # if lychee is installed
+lychee --config tooling/lychee.toml --config lychee.toml './**/*.md'   # if lychee is installed
 ```
 
 Fix any failures. Then summarise what you added and list every new source URL.

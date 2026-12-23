@@ -1,26 +1,13 @@
-# Link checker configuration for lychee: https://lychee.cli.rs/
-# Run locally: lychee --config lychee.toml './**/*.md'
-
-max_concurrency = 8
-max_retries = 3
-retry_wait_time = 5
-timeout = 30
-
-# Cache successful results for two days (CI restores .lycheecache between runs), so each
-# run only re-checks links that are new, due, or failed last time. Failures aren't cached.
-cache = true
-max_cache_age = "2d"
-cache_exclude_status = "400.."
+# This repository's settings of the link checker lychee (https://lychee.cli.rs/), on top of the shared
+# tooling/lychee.toml. The lists below add to the shared ones, and any other setting here wins.
+# Run locally: lychee --config tooling/lychee.toml --config lychee.toml './**/*.md'
 
 # A current Chrome version: some hosts drop connections from outdated browser versions
-# (Chrome 131 and older were refused from December 2026). Keep it in step with scripts/verify_sources.py.
+# (Chrome 131 and older were refused from December 2026). scripts/verify_sources.py sends it too.
 user_agent = "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36"
 
 # Some sites only complete a redirect with cookies.
 cookie_jar = ".lychee-cookies.json"
-
-# 429 = rate limited (e.g. YouTube, GitHub); the page exists.
-accept = ["200..=299", "429"]
 
 exclude = [
   # Sites that answer automated requests with 403 even though the pages exist.
@@ -141,6 +128,11 @@ exclude = [
   # HTTP 403 (a Cloudflare check). The article answered the link check normally on 21 December 2026,
   # and was last read on 30 November. The source re-check (.claude/skills/reverify-sources) covers it.
   '^https://www\.galaxie\.com/article/bsac172-685-02$',
+  # The St Andrews Encyclopaedia of Theology (saet.ac.uk) cut off about one runner in ten from
+  # 4 to 15 December 2026; each time, its 451 link addresses timed out and the link check failed after
+  # about three hours. scripts/verify_sources.py still checks every cited page there (still_checked in
+  # guidelines.toml). Delete both lines to check it here again.
+  '^https://www\.saet\.ac\.uk/',
   # This repository's own website. It's deployed after this check runs, and the strict
   # site build (.github/workflows/site.yml) already checks its links.
   '^https://depuschm\.github\.io/christian-guidelines/',
@@ -211,26 +203,16 @@ exclude = [
   # 23 December 2026, without a notice; search engines still list them. The note was verified on
   # 24 November (parked 2026-12-23).
   '^https://www\.biblegateway\.com/resources/reformation-study-bible/2Chr\.33\.11$',
-  # Template placeholders.
-  '^https://example\.com/',
 ]
 
 exclude_path = [
-  '(^|/)specific/_template/',
   '(^|/)traditions/_template\.md',
   '(^|/)traditions/_movement-template\.md',
   '(^|/)traditions/_outside-creeds-template\.md',
   '(^|/)bible/_template\.md',
-  # The generated website (scripts/build_site.py), when built locally.
-  '(^|/)build/',
 ]
 
 # Host settings go last: in TOML, every key after a [table] header belongs to that table.
-
-# github.com answers bursts of requests with HTTP 503, so go slowly there.
-[hosts."github.com"]
-concurrency = 2
-request_interval = "500ms"
 
 # Every Bible reference links a chapter page on ebible.org (scripts/bible_refs.py), so there are many
 # of them: be gentle with the site.
