@@ -137,6 +137,10 @@ exclude = [
   # 15 December 2026, though the article loads from elsewhere and still gives the census figures it's
   # cited for (checked 2026-12-15). The source re-check (.claude/skills/reverify-sources) covers it.
   '^https://www\.belvedere-meridionale\.hu/wp-content/uploads/2026/01/03_Kiss_2026_01\.pdf$',
+  # Galaxie (the journal library that carries Bibliotheca Sacra) answers many automated requests with
+  # HTTP 403 (a Cloudflare check). The article answered the link check normally on 21 December 2026,
+  # and was last read on 30 November. The source re-check (.claude/skills/reverify-sources) covers it.
+  '^https://www\.galaxie\.com/article/bsac172-685-02$',
   # This repository's own website. It's deployed after this check runs, and the strict
   # site build (.github/workflows/site.yml) already checks its links.
   '^https://depuschm\.github\.io/christian-guidelines/',
@@ -191,6 +195,22 @@ exclude = [
   # oaic.org doesn't resolve. Both pages were verified on 30 November (parked 2026-12-15).
   '^https://oaic\.org/newsite/$',
   '^https://oaic\.org/newsite/\?p=1835$',
+  # The European Continental Province's site (ebu.de) sends a certificate that can't be verified,
+  # from GitHub-hosted runners and from elsewhere, since 21 December 2026. No other copy of the 2023
+  # Church Order was found: the Northern Province's site has the 2016 edition. Both PDFs were
+  # verified on 30 November (parked 2026-12-23).
+  '^https://www\.ebu\.de/fileadmin/media/unitaet/KO/Church_Order_2023_single_pages\.pdf$',
+  '^https://www\.ebu\.de/fileadmin/media/Dokumente/Keti_Koti/Keti_Koti_-_Declaration_of_the_Provincial_Board_en-US\.pdf$',
+  # Agenzia Fides launched a new website, fides.va, on 22 December 2026. fides.org redirects there,
+  # but these older articles aren't on it yet (HTTP 404), and neither are others of that time; the
+  # yearly statistics are. All three were verified by 2 December (parked 2026-12-23).
+  '^https://fides\.org/en/news/75435$',
+  '^https://www\.fides\.org/en/news/67440-ASIA_IRAQ_Assyrian_Patriarch_Mar_Gewargis_III_withdraws_from_the_patriarchal_office$',
+  '^https://www\.fides\.org/en/news/71646-ASIA_IRAQ_Farewell_to_Mar_Addai_II_Patriarch_of_the_Ancient_Church_of_the_East$',
+  # Bible Gateway answers every page of its Reformation Study Bible notes with HTTP 404 since
+  # 23 December 2026, without a notice; search engines still list them. The note was verified on
+  # 24 November (parked 2026-12-23).
+  '^https://www\.biblegateway\.com/resources/reformation-study-bible/2Chr\.33\.11$',
   # Template placeholders.
   '^https://example\.com/',
 ]
