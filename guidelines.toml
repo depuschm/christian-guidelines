@@ -7,8 +7,8 @@ guideline_dirs = ["general", "specific", "traditions", "bible"]
 # Sites that lychee.toml excludes only because they're unreliable from GitHub-hosted runners.
 # verify_sources.py still checks them: a timeout doesn't fail there, while a missing or retired page does.
 still_checked = ["https://www.saet.ac.uk/"]
-# Gateway errors, and 508 (a shared host's resource limit), are often temporary: ask again.
-retry_statuses = [502, 503, 504, 508]
+# Server errors (500), gateway errors, and 508 (a shared host's resource limit) are often temporary: ask again.
+retry_statuses = [500, 502, 503, 504, 508]
 # After HTTP 429 (too many requests), wait as long as the site asks, then try again.
 wait_when_rate_limited = true
 
