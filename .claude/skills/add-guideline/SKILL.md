@@ -66,7 +66,7 @@ Score every new source and rule from 1 to 10 using the criteria tables in [RANKI
 
 - `README.md`: the general, areas or church traditions table or list.
 - `general/README.md`, `specific/README.md` or `traditions/README.md`.
-- For a new area: an icon in `NAV_ICONS` in `scripts/build_site.py`.
+- For a new area: an icon in `NAV_ICONS` in `scripts/site_extras.py`.
 - Bible book pages need no manual index update: `rank.py fix` links them from `bible/README.md`.
 - New abbreviations: `GLOSSARY.md`.
 

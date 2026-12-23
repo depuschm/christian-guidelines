@@ -15,3 +15,15 @@ wait_when_rate_limited = true
 [sources.slow_hosts]
 # oca.org, which the guidelines cite more than 60 times, answers bursts of requests with HTTP 429.
 "oca.org" = { requests = 1, pause = 1.5 }
+
+[ranking]
+# The pages start with several paragraphs, and the line on scores belongs after them.
+legend_after_introduction = true
+highest_rule_level = "Fundamental"
+lowest_rule_level = "Situational"
+tools_section = "How to apply"
+tools_label = "Supported by"
+tools_note = "*Supported by* lists practices and tools from the files' \"How to apply\" sections that help you follow the rule."
+cite_note = "Cite rules by ID in studies, reviews, decision records and discussions, for example `LOVE-1`."
+checklist_note = "Use this list for your own reflection, in a small group, or to review a church's life and practice, and tick what applies."
+checklist_tools_note = "*Supported by* names practices and tools that help you follow the rule (see the file's \"How to apply\" section)."
